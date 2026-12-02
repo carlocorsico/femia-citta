@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pontvieux — Femia</title>
+<style>
+html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
+#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
+#tela{position:absolute;left:0;top:0;transform-origin:0 0}
+#tela img{display:block;user-select:none;-webkit-user-drag:none}
+#tela svg{position:absolute;left:0;top:0}
+.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
+.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
+.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
+#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
+#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
+#scheda p{line-height:1.45;font-size:15px}
+body.anteprima #barra,body.anteprima #scheda{display:none!important}
+</style></head><body>
+<div id="vista"><div id="tela"><img src="img/Pontvieux.webp" width="2759" height="2549" alt="Pontvieux"><svg width="2759" height="2549" viewBox="0 0 2759 2549"><polygon class="q" data-i="0" points="918.8,768.2 1397.7,428.3 1495.4,676.8 1642.0,902.3 1858.3,1102.4 2124.1,1289.6 1850.4,1556.5 1544.2,1727.2 1214.5,1730.7 1313.8,1259.6 1125.3,1023.6"/><polygon class="q" data-i="1" points="1544.2,1727.2 1850.4,1556.5 2124.1,1289.6 2448.2,1194.0 2312.1,1700.3 1986.1,1841.8 2067.0,2151.2 1553.1,2098.2"/><polygon class="q" data-i="2" points="1397.7,428.3 1960.8,275.3 2023.7,644.0 2330.8,717.9 2448.2,1194.0 2124.1,1289.6 1858.3,1102.4 1642.0,902.3 1495.4,676.8"/><polygon class="q" data-i="3" points="1313.8,1259.6 1214.5,1730.7 898.2,1170.2 1125.3,1023.6"/></svg></div></div>
+<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Pontvieux&amp;population=500&amp;size=10&amp;seed=6389366960389&amp;river=1&amp;coast=0&amp;farms=1&amp;citadel=0&amp;urban_castle=0&amp;hub=0&amp;plaza=0&amp;greens=0&amp;temple=0&amp;walls=0&amp;shantytown=0&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
+<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
+<script>
+const Q={"q": [{"nome": "Place du Marché", "desc": ""}, {"nome": "Anse du Bois", "desc": ""}, {"nome": "Rive du Sel", "desc": ""}, {"nome": "Source Perlée", "desc": ""}], "l": []};
+const V=document.getElementById('vista'),T=document.getElementById('tela'),W=2759,H=2549;
+let s=1,x=0,y=0;
+function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
+function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
+adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
+if(window.top!==window.self) document.body.classList.add('anteprima');
+V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
+let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
+addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
+addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
+function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
+document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
+document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
+ const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
+document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
+document.getElementById('lista').onclick=()=>scheda('<h2>Pontvieux</h2><p>500 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
+document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
+</script></body></html>
