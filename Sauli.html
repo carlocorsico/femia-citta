@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sauli&#x27; — Femia</title>
+<style>
+html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
+#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
+#tela{position:absolute;left:0;top:0;transform-origin:0 0}
+#tela img{display:block;user-select:none;-webkit-user-drag:none}
+#tela svg{position:absolute;left:0;top:0}
+.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
+.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
+.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
+#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
+#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
+#scheda p{line-height:1.45;font-size:15px}
+body.anteprima #barra,body.anteprima #scheda{display:none!important}
+</style></head><body>
+<div id="vista"><div id="tela"><img src="img/Sauli.webp" width="3000" height="2793" alt="Sauli&#x27;"><svg width="3000" height="2793" viewBox="0 0 3000 2793"><polygon class="q" data-i="0" points="1031.2,1518.4 1180.5,1457.1 1340.7,1226.5 1228.7,1123.4 1439.6,1057.1 1621.8,1080.5 1579.9,1183.3 1782.5,1155.6 1834.9,1065.5 1924.2,964.4 1923.7,1145.8 1898.0,1314.3 1848.4,1471.2 1744.4,1469.0 1556.7,1562.6 1428.7,1495.7 1312.3,1425.4 1257.6,1543.1 1232.5,1645.3"/><polygon class="q" data-i="1" points="1232.5,1645.3 1257.6,1543.1 1312.3,1425.4 1428.7,1495.7 1556.7,1562.6 1744.4,1469.0 1848.4,1471.2 1964.6,1472.8 2117.2,1458.0 2305.3,1422.4 2313.7,1608.8 2262.1,1767.2 2178.9,1894.2 2074.3,1992.5 2013.2,1879.0 1950.1,1784.2 1879.4,1728.5 1796.1,1717.5 1698.0,1732.4 1588.6,1750.8 1554.9,1840.7 1409.2,1789.2 1285.7,1726.6"/><polygon class="q" data-i="2" points="848.7,1734.8 871.2,1578.6 893.7,1422.4 945.5,1281.6 1000.9,1152.1 1180.5,1457.1 1031.2,1518.4 1232.5,1645.3 1285.7,1726.6 1409.2,1789.2 1554.9,1840.7 1588.6,1750.8 1698.0,1732.4 1796.1,1717.5 1879.4,1728.5 1950.1,1784.2 2013.2,1879.0 2074.3,1992.5 1951.5,2069.2 1815.9,2134.7 1673.8,2194.2 1527.4,2223.5 1381.0,2252.7 1238.9,2208.3 1106.5,2114.0 986.7,1999.0 892.9,1875.3"/><polygon class="q" data-i="3" points="1261.5,680.1 1420.3,657.3 1599.2,658.4 1586.5,790.7 1734.7,759.1 1896.1,718.1 2021.5,838.6 2149.8,961.2 2241.2,1079.4 2296.8,1235.9 2305.3,1422.4 2117.2,1458.0 1964.6,1472.8 1848.4,1471.2 1898.0,1314.3 1923.7,1145.8 1924.2,964.4 1834.9,1065.5 1782.5,1155.6 1579.9,1183.3 1621.8,1080.5 1439.6,1057.1 1447.6,869.2 1350.4,784.1"/><polygon class="q" data-i="4" points="1896.1,718.1 1734.7,759.1 1586.5,790.7 1599.2,658.4 1808.2,493.8 1922.1,556.4"/><polygon class="q" data-i="5" points="1046.8,543.1 1138.8,369.8 1399.3,444.5 1479.4,355.2 1445.6,-14.9 1643.0,-128.6 1754.9,-28.4 1797.2,71.3 2280.2,303.6 2538.6,429.1 2875.7,686.9 2585.1,862.9 2567.1,1052.0 2758.9,1216.4 2941.3,1468.1 2891.4,1588.6 2767.7,1653.3 2618.5,1815.8 2325.9,2004.3 2335.1,2186.1 2164.3,2289.3 2230.4,2586.0 1958.0,2700.7 1795.4,2560.4 1579.3,2611.4 1448.7,2481.6 1128.9,2656.8 1051.1,2416.0 1238.9,2208.3 1381.0,2252.7 1527.4,2223.5 1673.8,2194.2 1815.9,2134.7 1951.5,2069.2 2074.3,1992.5 2178.9,1894.2 2262.1,1767.2 2313.7,1608.8 2305.3,1422.4 2296.8,1235.9 2241.2,1079.4 2149.8,961.2 2021.5,838.6 1896.1,718.1 1922.1,556.4 1808.2,493.8 1599.2,658.4 1420.3,657.3 1261.5,680.1 1140.8,754.9"/><polygon class="q" data-i="6" points="804.0,1088.8 868.0,814.1 1074.0,873.8 1140.8,754.9 1261.5,680.1 1350.4,784.1 1447.6,869.2 1439.6,1057.1 1228.7,1123.4 1340.7,1226.5 1180.5,1457.1 1000.9,1152.1 945.5,1281.6"/><polygon class="q" data-i="7" points="-104.6,384.8 637.8,400.1 749.6,438.7 868.0,814.1 804.0,1088.8 945.5,1281.6 893.7,1422.4 871.2,1578.6 848.7,1734.8 892.9,1875.3 986.7,1999.0 757.0,2205.6 586.3,2167.7 601.5,1807.2 353.7,1785.7 201.0,1500.3 316.8,962.4 109.5,722.8"/></svg></div></div>
+<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Sauli%27&amp;population=20000&amp;size=40&amp;seed=6389366960313&amp;river=0&amp;coast=0&amp;farms=0&amp;citadel=1&amp;urban_castle=0&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=1&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
+<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
+<script>
+const Q={"q": [{"nome": "Suq d'Oro", "desc": ""}, {"nome": "Valle dell'Alba", "desc": ""}, {"nome": "Nodo dei Contrabbandieri", "desc": ""}, {"nome": "Acqua dei Cacciatori", "desc": ""}, {"nome": "Rocca di Sauli'", "desc": ""}, {"nome": "Baracche del Nord", "desc": ""}, {"nome": "Porta dell'Alba", "desc": ""}, {"nome": "Muro degli Olmi", "desc": ""}], "l": []};
+const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3000,H=2793;
+let s=1,x=0,y=0;
+function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
+function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
+adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
+if(window.top!==window.self) document.body.classList.add('anteprima');
+V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
+let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
+addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
+addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
+function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
+document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
+document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
+ const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
+document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
+document.getElementById('lista').onclick=()=>scheda('<h2>Sauli&#x27;</h2><p>20.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
+document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
+</script></body></html>

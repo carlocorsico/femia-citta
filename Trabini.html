@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trabini — Femia</title>
+<style>
+html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
+#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
+#tela{position:absolute;left:0;top:0;transform-origin:0 0}
+#tela img{display:block;user-select:none;-webkit-user-drag:none}
+#tela svg{position:absolute;left:0;top:0}
+.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
+.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
+.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
+#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
+#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
+#scheda p{line-height:1.45;font-size:15px}
+body.anteprima #barra,body.anteprima #scheda{display:none!important}
+</style></head><body>
+<div id="vista"><div id="tela"><img src="img/Trabini.webp" width="3846" height="3800" alt="Trabini"><svg width="3846" height="3800" viewBox="0 0 3846 3800"><polygon class="q" data-i="0" points="2086.5,1408.8 2129.0,1407.6 2159.0,1426.3 2185.8,1462.3 2207.8,1505.2 2229.0,1551.2 2247.3,1595.6 2243.4,1637.9 2153.3,1617.5 2159.5,1579.0 2156.5,1548.6 2151.9,1521.8 2132.6,1487.6 2122.3,1478.7 2100.8,1450.6"/><polygon class="q" data-i="1" points="2159.5,1579.0 2153.3,1617.5 2139.4,1670.0 2048.6,1603.5 2102.8,1561.0 2156.5,1548.6"/><polygon class="q" data-i="2" points="2102.8,1561.0 2048.6,1603.5 1993.9,1545.1 2016.2,1490.4 2058.2,1509.3"/><polygon class="q" data-i="3" points="1203.8,1642.7 1217.0,1565.4 1239.0,1470.8 1266.6,1358.6 1326.0,1216.8 1385.3,1075.0 1547.7,915.4 1710.1,755.7 1741.8,860.1 1753.8,963.9 1779.8,1070.1 1798.6,1174.8 1820.3,1239.1 1881.3,1265.3 1967.0,1311.6 2026.6,1366.3 2051.9,1400.0 2086.5,1408.8 2100.8,1450.6 2122.3,1478.7 2132.6,1487.6 2151.9,1521.8 2156.5,1548.6 2102.8,1561.0 2058.2,1509.3 2016.2,1490.4 1993.9,1545.1 2048.6,1603.5 2139.4,1670.0 2153.3,1617.5 2243.4,1637.9 2225.5,1683.6 2225.3,1746.6 2277.6,1796.9 2352.0,1823.9 2396.1,1874.8 2421.2,1939.5 2312.8,1967.8 2209.7,1991.9 2111.4,2012.4 2112.3,1921.1 2003.5,1950.8 1945.4,2005.1 1909.2,2059.1 1849.1,2075.6 1769.2,2055.4 1625.2,2012.0 1558.0,1891.6 1444.5,1809.8 1314.2,1850.3 1249.4,1766.2 1212.2,1705.4"/><polygon class="q" data-i="4" points="974.0,1972.9 1112.0,1871.5 1249.4,1766.2 1314.2,1850.3 1444.5,1809.8 1558.0,1891.6 1625.2,2012.0 1637.4,2136.5 1598.0,2259.1 1503.7,2119.9 1329.9,2178.5 1132.6,2186.4"/><polygon class="q" data-i="5" points="1132.6,2186.4 1329.9,2178.5 1503.7,2119.9 1598.0,2259.1 1683.3,2359.5 1377.5,2510.1 1332.9,2560.6 1279.2,2616.9 1205.1,2537.4"/><polygon class="q" data-i="6" points="1598.0,2259.1 1637.4,2136.5 1625.2,2012.0 1769.2,2055.4 1849.1,2075.6 1909.2,2059.1 2110.8,2126.8 2128.8,2249.9 2271.5,2242.6 2378.9,2283.0 2276.9,2343.1 2416.0,2505.9 2514.5,2707.2 2573.1,2949.5 2363.7,2944.5 2314.3,3174.3 2016.8,2982.8 2218.7,2750.2 2108.1,2636.1 1966.7,2608.6 1780.0,2406.6 1683.3,2359.5"/><polygon class="q" data-i="7" points="1945.4,2005.1 2003.5,1950.8 2112.3,1921.1 2111.4,2012.4 2209.7,1991.9 2312.8,1967.8 2421.2,1939.5 2454.1,2006.1 2525.4,2076.2 2630.4,2097.5 2713.1,2072.1 2783.8,2039.0 2895.0,2423.6 3044.8,2522.4 2991.0,2691.3 2935.1,2751.2 2747.9,2687.7 2685.7,2961.0 2573.1,2949.5 2514.5,2707.2 2416.0,2505.9 2276.9,2343.1 2378.9,2283.0 2271.5,2242.6 2128.8,2249.9 2110.8,2126.8 1909.2,2059.1"/><polygon class="q" data-i="8" points="-20.9,452.8 274.8,489.1 577.4,418.7 743.6,446.0 861.7,58.9 969.7,73.7 1071.8,187.1 1206.2,142.2 1403.7,210.2 1421.7,224.2 1587.6,395.0 1623.0,529.5 1676.5,644.2 1710.1,755.7 1547.7,915.4 1385.3,1075.0 1326.0,1216.8 1266.6,1358.6 1239.0,1470.8 1217.0,1565.4 1203.8,1642.7 1212.2,1705.4 1249.4,1766.2 1112.0,1871.5 974.0,1972.9 890.1,1824.8 872.9,1568.3 931.0,1400.3 819.4,1343.5 710.9,1219.6 515.3,1224.2 550.3,1025.9 351.3,802.6 109.2,967.2 -12.6,875.6"/></svg></div></div>
+<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Trabini&amp;population=40000&amp;size=52&amp;seed=6389366960314&amp;river=0&amp;coast=1&amp;farms=0&amp;citadel=0&amp;urban_castle=0&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=1&amp;style=natural&amp;sea=0.11" target="_blank">✏ Apri in watabou</a></div>
+<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
+<script>
+const Q={"q": [{"nome": "Medina Vecchia", "desc": ""}, {"nome": "Colle della Mezzaluna", "desc": ""}, {"nome": "Giardini di Bağlar", "desc": ""}, {"nome": "Valle dei Ladri", "desc": ""}, {"nome": "Bab al-Kahraman", "desc": ""}, {"nome": "Trabini del Sud", "desc": ""}, {"nome": "Via di Taşyol", "desc": ""}, {"nome": "Porta dei Djinn", "desc": ""}, {"nome": "Karakaya", "desc": ""}], "l": []};
+const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3846,H=3800;
+let s=1,x=0,y=0;
+function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
+function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
+adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
+if(window.top!==window.self) document.body.classList.add('anteprima');
+V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
+let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
+addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
+addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
+function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
+document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
+document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
+ const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
+document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
+document.getElementById('lista').onclick=()=>scheda('<h2>Trabini</h2><p>40.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
+document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
+</script></body></html>

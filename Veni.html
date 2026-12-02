@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veni — Femia</title>
+<style>
+html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
+#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
+#tela{position:absolute;left:0;top:0;transform-origin:0 0}
+#tela img{display:block;user-select:none;-webkit-user-drag:none}
+#tela svg{position:absolute;left:0;top:0}
+.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
+.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
+.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
+#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
+#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
+#scheda p{line-height:1.45;font-size:15px}
+body.anteprima #barra,body.anteprima #scheda{display:none!important}
+</style></head><body>
+<div id="vista"><div id="tela"><img src="img/Veni.webp" width="3000" height="2257" alt="Veni"><svg width="3000" height="2257" viewBox="0 0 3000 2257"><polygon class="q" data-i="0" points="1534.2,858.0 1694.1,719.8 1790.6,729.8 1927.4,702.9 2085.6,667.5 2063.1,745.2 2038.1,806.7 2055.5,906.8 2042.4,987.9 1995.8,938.3 1936.2,966.8 1897.1,1019.3 1837.8,1072.7 1846.1,899.5 1782.0,896.3 1720.7,904.0 1643.8,893.8"/><polygon class="q" data-i="1" points="1507.8,1205.2 1580.1,1046.9 1643.8,893.8 1720.7,904.0 1782.0,896.3 1846.1,899.5 1837.8,1072.7 1897.1,1019.3 1936.2,966.8 1995.8,938.3 2042.4,987.9 2055.5,906.8 2038.1,806.7 2063.1,745.2 2128.9,818.2 2183.3,890.2 2244.6,1000.8 2168.8,1068.3 2095.6,1160.5 2074.8,1059.3 1932.9,1107.4 1977.4,1208.8 1751.9,1128.6 1636.8,1166.1"/><polygon class="q" data-i="2" points="1389.2,1288.2 1507.8,1205.2 1636.8,1166.1 1751.9,1128.6 1977.4,1208.8 1932.9,1107.4 2074.8,1059.3 2095.6,1160.5 2168.8,1068.3 2244.6,1000.8 2315.1,989.0 2368.0,1032.6 2403.4,1104.0 2249.0,1147.0 2229.0,1317.1 2354.3,1341.8 2235.6,1439.3 2101.9,1497.9 1968.3,1556.5 1794.9,1563.0 1622.3,1511.8 1480.4,1411.4"/><polygon class="q" data-i="3" points="1572.3,549.2 1719.5,423.9 1878.2,358.7 2030.3,351.0 2171.9,375.8 2289.7,435.0 2407.4,494.3 2483.3,599.1 2533.3,741.8 2562.4,916.0 2548.8,1094.3 2473.0,1244.2 2403.4,1104.0 2368.0,1032.6 2315.1,989.0 2244.6,1000.8 2183.3,890.2 2128.9,818.2 2063.1,745.2 2085.6,667.5 1927.4,702.9 1790.6,729.8 1694.1,719.8 1630.0,653.4"/><polygon class="q" data-i="4" points="1649.2,250.5 1728.9,-72.4 1990.9,18.8 2226.5,126.4 2453.5,312.2 2769.1,564.3 2483.3,599.1 2407.4,494.3 2289.7,435.0 2171.9,375.8 2030.3,351.0 1878.2,358.7 1719.5,423.9"/><polygon class="q" data-i="5" points="2229.0,1317.1 2249.0,1147.0 2403.4,1104.0 2473.0,1244.2 2354.3,1341.8"/><polygon class="q" data-i="6" points="1794.9,1563.0 1968.3,1556.5 2101.9,1497.9 2235.6,1439.3 2354.3,1341.8 2473.0,1244.2 2548.8,1094.3 2562.4,916.0 2863.1,797.6 2929.0,1068.1 2853.6,1179.1 2867.2,1302.6 3047.1,1601.4 2688.3,1801.7 2627.6,2059.4 2289.6,2140.6 2046.5,1887.9 1846.6,1929.7"/><polygon class="q" data-i="7" points="1131.3,880.2 1267.3,754.8 1463.6,697.6 1572.3,549.2 1630.0,653.4 1694.1,719.8 1534.2,858.0 1643.8,893.8 1580.1,1046.9 1507.8,1205.2 1389.2,1288.2 1298.0,1165.0 1292.9,1049.7"/><polygon class="q" data-i="8" points="910.6,910.1 916.2,553.9 973.0,301.4 1110.0,265.0 1309.0,339.5 1572.3,549.2 1463.6,697.6 1267.3,754.8 1131.3,880.2"/><polygon class="q" data-i="9" points="-53.4,635.1 314.0,576.2 179.0,241.6 451.9,101.3 574.6,238.1 554.5,583.8 916.2,553.9 910.6,910.1 1131.3,880.2 1292.9,1049.7 1298.0,1165.0 1389.2,1288.2 1480.4,1411.4 1078.6,1459.5 720.7,1645.9 333.3,1321.3 131.1,1009.3"/><g class="l" data-i="0"><circle cx="469" cy="1015" r="26"/><text x="469" y="1015">🌾</text></g></svg></div></div>
+<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Veni&amp;population=15000&amp;size=36&amp;seed=6389366960320&amp;river=0&amp;coast=0&amp;farms=1&amp;citadel=0&amp;urban_castle=0&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=1&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
+<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
+<script>
+const Q={"q": [{"nome": "Piazza dei Mercanti", "desc": ""}, {"nome": "Ansa Grigia", "desc": ""}, {"nome": "Ombra dei Pescatori", "desc": ""}, {"nome": "Passeggio Bianco", "desc": ""}, {"nome": "Scala di Rame", "desc": ""}, {"nome": "Giardino d'Ambra", "desc": ""}, {"nome": "Quartiere dei Ramai", "desc": ""}, {"nome": "Via del Vespro", "desc": ""}, {"nome": "Baracche d'Occidente", "desc": ""}, {"nome": "Tempio di Terra Madre", "desc": ""}], "l": [{"nome": "Tempio di Terra Madre", "icona": "🌾", "desc": "Al centro della città, costruito in pietra chiara e legno intrecciato: qui si celebrano i Riti del Ciclo, cerimonie che onorano la nascita, la crescita, il raccolto e il riposo della natura.", "quartiere": "Tempio di Terra Madre"}]};
+const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3000,H=2257;
+let s=1,x=0,y=0;
+function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
+function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
+adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
+if(window.top!==window.self) document.body.classList.add('anteprima');
+V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
+let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
+addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
+addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
+function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
+document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
+document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
+ const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
+document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
+document.getElementById('lista').onclick=()=>scheda('<h2>Veni</h2><p>15.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
+document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
+</script></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prug&#x27;n — Femia</title>
+<style>
+html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
+#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
+#tela{position:absolute;left:0;top:0;transform-origin:0 0}
+#tela img{display:block;user-select:none;-webkit-user-drag:none}
+#tela svg{position:absolute;left:0;top:0}
+.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
+.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
+.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
+#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
+#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
+#scheda p{line-height:1.45;font-size:15px}
+body.anteprima #barra,body.anteprima #scheda{display:none!important}
+</style></head><body>
+<div id="vista"><div id="tela"><img src="img/Prugn.webp" width="3000" height="2995" alt="Prug&#x27;n"><svg width="3000" height="2995" viewBox="0 0 3000 2995"><polygon class="q" data-i="0" points="1164.3,1330.1 1207.6,1208.1 1282.7,1216.0 1342.0,1144.4 1390.7,1077.3 1446.6,1019.0 1525.8,969.1 1641.6,927.0 1655.3,1001.0 1697.2,1072.1 1637.2,1131.6 1662.7,1196.2 1535.4,1244.6 1451.5,1262.2 1385.8,1309.4 1336.8,1390.1"/><polygon class="q" data-i="1" points="1641.6,927.0 1661.0,798.0 1729.3,873.3 1799.0,944.7 1655.3,1001.0"/><polygon class="q" data-i="2" points="1518.6,785.3 1543.3,595.1 1596.1,709.0 1661.0,798.0 1641.6,927.0 1525.8,969.1"/><polygon class="q" data-i="3" points="1262.4,1496.5 1336.8,1390.1 1385.8,1309.4 1451.5,1262.2 1535.4,1244.6 1662.7,1196.2 1637.2,1131.6 1697.2,1072.1 1740.3,1160.1 1767.7,1274.6 1842.4,1299.1 1921.7,1310.1 2014.2,1311.3 2090.8,1430.6 2217.5,1509.9 2124.7,1631.7 2004.9,1708.9 1865.8,1744.5 1730.6,1755.3 1614.1,1759.7 1629.2,1615.7 1584.7,1517.3 1478.6,1457.9 1455.3,1529.7"/><polygon class="q" data-i="4" points="1655.3,1001.0 1799.0,944.7 1872.1,1011.9 1949.2,1062.8 2034.8,1086.9 2141.9,1324.4 2014.2,1311.3 1921.7,1310.1 1842.4,1299.1 1767.7,1274.6 1740.3,1160.1 1697.2,1072.1"/><polygon class="q" data-i="5" points="822.9,1020.2 858.7,927.6 959.1,816.4 1096.4,672.9 1262.1,487.0 1427.7,301.1 1494.6,457.3 1543.3,595.1 1518.6,785.3 1525.8,969.1 1446.6,1019.0 1390.7,1077.3 1342.0,1144.4 1282.7,1216.0 1207.6,1208.1 1164.3,1330.1 1100.4,1423.7 1036.3,1546.8 935.2,1483.5 892.3,1399.4 900.0,1295.1 894.3,1193.1 851.9,1104.7"/><polygon class="q" data-i="6" points="900.0,1295.1 892.3,1399.4 851.9,1104.7 894.3,1193.1"/><polygon class="q" data-i="7" points="660.9,537.8 701.3,385.3 1015.1,368.3 1116.3,244.5 1205.8,173.5 1336.8,126.0 1427.7,301.1 1262.1,487.0 1096.4,672.9 959.1,816.4 858.7,927.6 853.7,626.8"/><polygon class="q" data-i="8" points="2014.2,1311.3 2141.9,1324.4 2034.8,1086.9 2136.1,1102.4 2254.8,1142.6 2391.6,1211.0 2550.0,1270.0 2726.5,1277.9 2795.7,1581.6 2634.6,1760.3 2124.7,1631.7 2217.5,1509.9 2090.8,1430.6"/><polygon class="q" data-i="9" points="1392.9,2013.7 1319.1,1760.3 1234.3,1693.7 1467.6,1630.7 1455.3,1529.7 1478.6,1457.9 1584.7,1517.3 1629.2,1615.7 1614.1,1759.7 1730.6,1755.3 1865.8,1744.5 2004.9,1708.9 2124.7,1631.7 2284.1,1831.1 2485.9,1967.1 2476.5,2125.3 2357.8,2224.3 2072.1,2483.1 2113.3,2688.5 1675.1,2849.8 1378.7,2723.9 1264.0,2587.7 1196.3,2409.1 1500.6,2267.2"/><polygon class="q" data-i="10" points="-29.4,2482.3 -12.6,1982.2 181.1,1952.7 375.1,1791.1 615.5,1759.9 530.9,1427.2 640.1,1361.3 892.3,1399.4 935.2,1483.5 1036.3,1546.8 1100.4,1423.7 1164.3,1330.1 1336.8,1390.1 1262.4,1496.5 1455.3,1529.7 1467.6,1630.7 1234.3,1693.7 1319.1,1760.3 1392.9,2013.7 1500.6,2267.2 1196.3,2409.1 999.7,2400.5 694.1,2683.2 604.4,2641.1 419.7,2776.2 150.9,2388.6"/></svg></div></div>
+<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Prug%27n&amp;population=25000&amp;size=44&amp;seed=6389366960330&amp;river=0&amp;coast=1&amp;farms=0&amp;citadel=0&amp;urban_castle=0&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=1&amp;style=natural&amp;sea=0.32" target="_blank">✏ Apri in watabou</a></div>
+<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
+<script>
+const Q={"q": [{"nome": "Mercato di Prug'n", "desc": ""}, {"nome": "Il Prato", "desc": ""}, {"nome": "Moli del Nord", "desc": ""}, {"nome": "Orto delle Galline", "desc": ""}, {"nome": "Moli Nuovi", "desc": ""}, {"nome": "Corti della Luce", "desc": ""}, {"nome": "Prug'n d'Occidente", "desc": ""}, {"nome": "Vie Profonde", "desc": ""}, {"nome": "Porta dei Ciliegi", "desc": ""}, {"nome": "Porta di Mezzo", "desc": ""}, {"nome": "Via di Corteccianera", "desc": ""}], "l": []};
+const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3000,H=2995;
+let s=1,x=0,y=0;
+function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
+function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
+adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
+if(window.top!==window.self) document.body.classList.add('anteprima');
+V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
+let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
+addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
+addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
+function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
+document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
+document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
+ const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
+document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
+document.getElementById('lista').onclick=()=>scheda('<h2>Prug&#x27;n</h2><p>25.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
+document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
+</script></body></html>
