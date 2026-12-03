@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario di Femia</title>
+<style>
+  :root {
+    --bg: #17140f; --panel: #221d16; --panel2: #2b251c; --line: #4a3f2e;
+    --ink: #eadfc8; --muted: #a89a80; --gold: #d9b46a; --gold2: #f0d79a;
+    --today: #e0a33a; --sel: #6fa8dc; --event: #c86b5a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 14px/1.4 "Segoe UI", system-ui, sans-serif; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; margin: 0; color: var(--gold2); }
+  button, select, input { font: inherit; color: var(--ink); background: var(--panel2);
+    border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
+  button { cursor: pointer; }
+  button:hover { border-color: var(--gold); }
+  button.primary { background: #4a3a1c; border-color: var(--gold); }
+  input[type=number] { width: 5.5em; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 12px; display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px; gap: 12px; }
+  header.top { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+  header.top h1 { font-size: 22px; }
+  .oggi-line { color: var(--muted); }
+  .oggi-line b { color: var(--today); font-weight: 600; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+  .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+  .nav .title { flex: 1; text-align: center; min-width: 200px; }
+  .nav .title h2 { font-size: 24px; }
+  .nav .title .sub { color: var(--muted); font-size: 13px; }
+  .season-chip { display: inline-block; padding: 0 8px; border-radius: 10px; color: #1a1610; font-weight: 600; font-size: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(var(--cols, 10), minmax(0, 1fr)); gap: 3px; }
+  .wd { text-align: center; color: var(--gold); font-size: 12px; padding: 2px 0 4px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .day { position: relative; min-height: 62px; background: var(--panel2); border: 1px solid transparent;
+    border-radius: 6px; padding: 3px 4px; cursor: pointer; overflow: hidden; }
+  .day::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--season, transparent); opacity: .8; }
+  .day:hover { border-color: var(--line); }
+  .day .n { font-weight: 600; }
+  .day .moon { position: absolute; top: 4px; right: 4px; width: 16px; height: 16px; }
+  .day .ev { display: block; margin-top: 2px; font-size: 11px; line-height: 1.2; color: #f1c9bf;
+    background: rgba(200,107,90,.22); border-radius: 3px; padding: 1px 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .day .ev.era { color: var(--gold2); background: rgba(217,180,106,.18); }
+  .day .ev.segreto { outline: 1px dashed #c86b5a; }
+  .day.today { border-color: var(--today); box-shadow: inset 0 0 0 1px var(--today); }
+  .day.today .n { color: var(--today); }
+  .day.sel { border-color: var(--sel); box-shadow: inset 0 0 0 1px var(--sel); }
+  .day.today.sel { box-shadow: inset 0 0 0 1px var(--today), 0 0 0 2px var(--sel); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .side { display: flex; flex-direction: column; gap: 12px; }
+  .side h3 { font-size: 16px; margin-bottom: 6px; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; }
+  .kv dt { color: var(--muted); } .kv dd { margin: 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+  .muted { color: var(--muted); font-size: 12px; }
+  ul.evlist { list-style: none; padding: 0; margin: 0; max-height: 320px; overflow: auto; }
+  ul.evlist li { padding: 4px 0; border-bottom: 1px solid #332b20; }
+  ul.evlist li .y { color: var(--gold); font-variant-numeric: tabular-nums; margin-right: 6px; cursor: pointer; }
+  ul.evlist li .y:hover { text-decoration: underline; }
+  ul.evlist li.segreto { color: #f1c9bf; }
+  .tag { font-size: 11px; color: var(--muted); }
+  .bigmoon { float: right; width: 54px; height: 54px; margin-left: 8px; }
+  .msg { color: #f1c9bf; font-size: 12px; }
+  details summary { cursor: pointer; color: var(--gold); }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .day { min-height: 46px; } .day .ev { display: none; } .day.has-ev::after { content: "•"; position: absolute; bottom: 0; left: 4px; color: var(--event); font-size: 18px; line-height: 1; }
+    .day .ev.era { display: none; }
+  }
+  /* Vista compatta (es. anteprima in Azgaar): ?compatto=1 */
+  body.compatto .side, body.compatto header.top .oggi-line ~ * { display: none; }
+  body.compatto .wrap { grid-template-columns: 1fr; padding: 6px; }
+  body.compatto .day { min-height: 40px; }
+  body.compatto .nav button { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Calendario di Femia</h1>
+    <span class="oggi-line" id="oggiLine"></span>
+  </header>
+
+  <main class="panel">
+    <div class="nav">
+      <button id="prevYear" title="Anno precedente">&laquo; anno</button>
+      <button id="prevMonth" title="Mese precedente">&lsaquo; mese</button>
+      <div class="title">
+        <h2 id="monthTitle"></h2>
+        <div class="sub" id="monthSub"></div>
+      </div>
+      <button id="nextMonth" title="Mese successivo">mese &rsaquo;</button>
+      <button id="nextYear" title="Anno successivo">anno &raquo;</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="legend" id="legend"></div>
+  </main>
+
+  <aside class="side">
+    <section class="panel">
+      <h3>Giorno selezionato</h3>
+      <div id="dayInfo"></div>
+    </section>
+
+    <section class="panel">
+      <h3>Vai a una data</h3>
+      <div class="row">
+        <input type="number" id="jDay" min="1" title="Giorno">
+        <select id="jMonth" title="Mese"></select>
+        <input type="number" id="jYear" title="Anno">
+      </div>
+      <div class="row">
+        <button class="primary" id="jGo">Vai</button>
+        <button id="goToday">Torna a oggi</button>
+      </div>
+      <div class="row">
+        <button data-jump="2228">2228 (Atto I)</button>
+        <button data-jump="2512">2512 (Atto II)</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Giorno corrente</h3>
+      <div class="row">
+        <button id="setTodaySel" title="Usa come oggi il giorno selezionato">Oggi = giorno selezionato</button>
+      </div>
+      <div class="row">
+        <span class="muted">Avanza oggi:</span>
+        <button data-adv="-1">&minus;1</button>
+        <button data-adv="1">+1</button>
+        <button data-adv="10">+10</button>
+        <button data-adv="40">+40</button>
+      </div>
+      <div class="row">
+        <button data-preset="2228">Atto I</button>
+        <button data-preset="2512">Atto II</button>
+        <button id="resetToday" title="Torna alla data salvata nel file del calendario">Ripristina</button>
+      </div>
+      <div class="row">
+        <button id="copyLink">Copia link con questa data</button>
+      </div>
+      <div class="muted" id="todaySource"></div>
+    </section>
+
+    <section class="panel">
+      <h3>Eventi</h3>
+      <div class="row">
+        <label><input type="radio" name="evscope" value="anno" checked> dell'anno</label>
+        <label><input type="radio" name="evscope" value="tutti"> tutta la cronologia</label>
+      </div>
+      <div class="row" id="secretRow" hidden>
+        <label><input type="checkbox" id="showSecret"> mostra i segreti del master</label>
+      </div>
+      <ul class="evlist" id="evList"></ul>
+    </section>
+
+    <section class="panel">
+      <details>
+        <summary>Come funziona</summary>
+        <p class="muted">Dati da <code>calendario-femiano.json</code> (export di Calendarium) ed <code>eventi-femia.json</code>, nella stessa cartella della pagina. Per aggiornare il calendario basta sostituire quei file.</p>
+        <p class="muted">Il giorno corrente si sceglie qui sopra e resta salvato in questo browser. Nel link si può fissare con <code>?oggi=23-maggio-2512</code> oppure <code>?oggi=2512</code>.</p>
+        <p class="muted">Fasi lunari, giorni della settimana, stagioni ed ere sono calcolati con le stesse regole del plugin Calendarium.</p>
+        <p class="msg" id="loadMsg"></p>
+      </details>
+    </section>
+  </aside>
+</div>
+
+<script type="application/json" id="fallbackCalendar">{"name":"Calendario Femiano","description":"Il Calendario di Femia","id":"ID_2a49cbe939ba","showIntercalarySeparately":true,"static":{"incrementDay":false,"firstWeekDay":0,"overflow":true,"weekdays":[{"type":"day","name":"Nettudi'","id":"ID_2b1b782a28e8"},{"type":"day","name":"Martedi'","id":"ID_1a4b98e8fa6a"},{"type":"day","name":"Mercoledi'","id":"ID_49299b4a296a"},{"type":"day","name":"Giopvedi'","id":"ID_482b9a39b838"},{"type":"day","name":"Venerdi'","id":"ID_783ab9587a7a"},{"type":"day","name":"Satudi'","id":"ID_489b997acbfb"},{"type":"day","name":"Uradi'","id":"ID_a9393baa9b78"},{"type":"day","name":"Pludi'","id":"ID_cabaa87bfb78"},{"type":"day","name":"Terrado","id":"ID_2ae93b3908e8"},{"type":"day","name":"Solica","id":"ID_5bbaf82ba919"}],"months":[{"type":"month","name":"Marzo","length":40,"id":"ID_eb99eae8e8f9","interval":1,"offset":0},{"type":"month","name":"Aprile","length":40,"id":"ID_69f93b5828b8","interval":1,"offset":0},{"type":"month","name":"Maggio","length":40,"id":"ID_2a0819cbfbda","interval":1,"offset":0},{"type":"month","name":"Giugno","length":40,"id":"ID_d8b8aa1adb7b","interval":1,"offset":0},{"type":"month","name":"Luglio","length":40,"id":"ID_38996b2b3818","interval":1,"offset":0},{"type":"month","name":"Agosto","length":40,"id":"ID_ab9969499ae8","interval":1,"offset":0},{"type":"month","name":"Settembre","length":40,"id":"ID_59e9685b5b4b","interval":1,"offset":0},{"type":"month","name":"Ottobre","length":40,"id":"ID_6919a9b9398b","interval":1,"offset":0},{"type":"month","name":"Novembre","length":40,"id":"ID_49f968497a48","interval":1,"offset":0},{"type":"month","name":"Dicembre","length":40,"id":"ID_69daeb5a787b","interval":1,"offset":0}],"moons":[{"name":"Ma","cycle":27,"offset":0,"faceColor":"#ffffff","shadowColor":"#000","id":"ID_79b9eb9a8a9a"}],"displayMoons":true,"displayDayNumber":false,"leapDays":[],"eras":[{"id":"ID_5afa6a2ba919","type":"era","name":"Era della notte","description":"","format":"{{era_name}}","endsYear":true,"isEvent":false,"category":null,"isStartingEra":false,"date":{"day":37,"month":6,"year":0},"end":{"day":32,"month":9,"year":1999}},{"id":"ID_e96a19abdb8b","type":"era","name":"Era dell'Alba","description":"","format":"{{era_name}}","endsYear":false,"isEvent":false,"category":null,"isStartingEra":false,"date":{"day":33,"month":9,"year":1999},"end":{"day":22,"month":5,"year":2500}},{"id":"ID_8bda4b79d8a8","type":"era","name":"Era dell'Eclissi","description":"","format":"{{era_name}}","endsYear":false,"isEvent":false,"category":null,"isStartingEra":false,"date":{"day":23,"month":5,"year":2500}}],"padMonths":2,"padDays":2},"seasonal":{"seasons":[{"id":"ID_aacbb9099a28","name":"Primavera","type":"Periodic","color":"#7dbc67","duration":100,"peak":0,"weatherOffset":56,"weatherPeak":5,"kind":"Spring"},{"id":"ID_b94b4a698bea","name":"Estate","type":"Periodic","color":"#d6d48f","duration":100,"peak":0,"weatherOffset":56,"weatherPeak":5,"kind":"Summer"},{"id":"ID_4aa8abdbeb78","name":"Autunno","type":"Periodic","color":"#e68675","duration":100,"peak":0,"weatherOffset":56,"weatherPeak":5,"kind":"Autumn"},{"id":"ID_3bd82b6b68a9","name":"Inverno","type":"Periodic","color":"#a8def5","duration":100,"peak":0,"weatherOffset":56,"weatherPeak":5,"kind":"Winter"}],"offset":0,"type":"Periodic","displayColors":true,"interpolateColors":true,"weather":{"enabled":true,"seed":1006726115,"tempUnits":"Metric","windUnits":"Metric","primaryWindDirection":"E","freezingPoint":0}},"locations":{"locations":[],"defaultLocation":""},"current":{"day":23,"month":2,"year":2228},"events":[],"categories":[],"path":[],"supportInlineEvents":true,"inlineEventTag":"#evento","dateFormat":"DD-MM-YYY","hideEra":true}</script>
+<script type="application/json" id="fallbackEvents">{
+  "nota": "Eventi della cronologia di Femia mostrati dal calendario. Campi: anno (obbligatorio), fino (anno di fine, per i periodi), giorno e mese (nome del mese, solo se la data esatta è nota), titolo, approssimata (true/false), segreto (true = solo per il master). Fonte: 07 Cronologia Femia.md del 03/12/2026.",
+  "eventi": [
+    { "anno": -2546, "titolo": "Comparsa dei Dragonoidi", "approssimata": true },
+    { "anno": 0, "titolo": "Anno 0: il Grandrago Nero uccide il Grandrago Bianco" },
+    { "anno": 0, "titolo": "Annientamento dell'Impero Elfico, nascita delle ZACM e della Fibrosi arcana" },
+    { "anno": 0, "fino": 1999, "titolo": "Era della Notte (IV Era)" },
+    { "anno": 0, "titolo": "Ordo invia gli Angeli Argentati; il Grandrago Nero si ritira", "approssimata": true },
+    { "anno": 0, "fino": 1999, "titolo": "Persecuzione degli Angeli Argentati e nascita degli Angeli Caduti", "approssimata": true },
+    { "anno": 0, "fino": 2000, "titolo": "Guerre ricorrenti tra Terre del Sole/Regno Solare e Grelia/Grezia", "approssimata": true },
+    { "anno": 0, "fino": 1999, "titolo": "La giungla arcana inghiotte l'antico Impero Elfico", "approssimata": true },
+    { "anno": 0, "fino": 1999, "titolo": "Nascita dei Custodi del Sigillo di Verità", "approssimata": true },
+    { "anno": 53, "titolo": "Il Taccuino dell'Eroe: prima pagina datata anno 53" },
+    { "anno": 592, "titolo": "Fondazione del Regno Solare" },
+    { "anno": 758, "titolo": "Grelia diventa il Granducato di Grezia" },
+    { "anno": 1326, "titolo": "Fondazione dell'Impero ZACM" },
+    { "anno": 2000, "fino": 2500, "titolo": "Era dell'Alba (V Era)" },
+    { "anno": 2000, "titolo": "Patto di Non Belligeranza tra Regno Solare e Grezia" },
+    { "anno": 2000, "fino": 2500, "titolo": "Rivoluzione industriale: motore a vapore e motore magico", "approssimata": true },
+    { "anno": 2158, "titolo": "Abbandono del castello sotto la sabbia e fondazione di Ino Ino", "approssimata": true },
+    { "anno": 2212, "titolo": "Nascita di Jamail Penin", "approssimata": true },
+    { "anno": 2220, "titolo": "Jamail Penin sale al trono del Regno Solare" },
+    { "anno": 2227, "fino": 2228, "titolo": "Atto I, capitoli 1-8: le prime avventure della Gilda dei Fornai", "approssimata": true },
+    { "anno": 2227, "fino": 2228, "titolo": "Ritrovamento del Taccuino dell'Eroe a Ino Ino", "approssimata": true },
+    { "anno": 2227, "fino": 2228, "titolo": "Quarantena di Grezia per la piaga verde", "approssimata": true },
+    { "anno": 2227, "fino": 2228, "titolo": "Govie: smascherato l'agente ZACM Samuel Baspetta", "approssimata": true },
+    { "anno": 2228, "giorno": 23, "mese": "Maggio", "titolo": "La Gilda dei Fornai nel Mercato Nero di Soleil" },
+    { "anno": 2228, "giorno": 25, "mese": "Maggio", "titolo": "Incursione a Villa Esteross e arresto della Gilda dei Fornai" },
+    { "anno": 2228, "titolo": "Processo alla Gilda dei Fornai a Soleil" },
+    { "anno": 2228, "titolo": "Morte di Welliu Esteross in prigione" },
+    { "anno": 2228, "titolo": "Colpo al caveau della Cava Valterin" },
+    { "anno": 2228, "titolo": "Imboscata delle Anime Nere: Blexalglix salva lo Scettro" }
+  ]
+}</script>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  if (params.get("compatto") === "1") document.body.classList.add("compatto");
+  const MASTER = params.get("master") === "1";
+
+  let CAL, EVENTS = [];
+  let months, weekdays, W, eras, moons, seasons, seasonOffset, interpolate = true;
+  let view = { year: 0, month: 0 };      // mese mostrato
+  let sel = null;                        // {year, month, day}
+  let today = null, todaySource = "";
+  let calendarDefault = null;
+
+  // ---------- caricamento dati ----------
+  async function loadJSON(url, fallbackId) {
+    try {
+      const r = await fetch(url, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      return { data: await r.json(), fromFile: true };
+    } catch (e) {
+      const txt = $(fallbackId).textContent;
+      return { data: JSON.parse(txt), fromFile: false };
+    }
+  }
+
+  // ---------- regole del calendario (come Calendarium) ----------
+  const mod = (a, b) => ((a % b) + b) % b;
+  const fullYearDays = () => months.reduce((s, m) => s + m.length, 0);
+
+  // Un'era con "endsYear" chiude il suo anno di partenza dopo il proprio mese.
+  function monthsOfYear(y) {
+    const cut = eras.find((e) => e.endsYear && e.date.year === y);
+    let list = months.map((m, i) => ({ ...m, index: i }));
+    if (cut) list = list.slice(0, cut.date.month + 1);
+    return list;
+  }
+  function yearBaseDays(y) {               // giorni prima dell'anno (funzione yp di Calendarium)
+    if (y === 1) return 0;
+    const a = y >= 1 ? y : y + 1;
+    return Math.abs(a - 1) * fullYearDays();
+  }
+  function daysBeforeMonth(y, m) {
+    let s = 0;
+    for (const mm of monthsOfYear(y)) { if (mm.index >= m) break; s += mm.length; }
+    return s;
+  }
+  function daysBefore(d) { return yearBaseDays(d.year) + daysBeforeMonth(d.year, d.month) + d.day - 1; }
+  // Conteggio lineare (per "tra N giorni"): l'anno 0 ha solo i mesi fino all'inizio dell'era successiva.
+  function linearDays(d) {
+    const len0 = monthsOfYear(0).reduce((s, m) => s + m.length, 0);
+    const base = d.year > 0 ? len0 + (d.year - 1) * fullYearDays() : d.year * fullYearDays();
+    return base + daysBeforeMonth(d.year, d.month) + d.day - 1;
+  }
+  function firstWeekdayOfYear(y) {
+    const st = CAL.static;
+    if (!st.overflow) return 0;
+    let o = y;
+    for (let i = eras.length - 1; i >= 0; i--) {
+      const e = eras[i];
+      if (e.isStartingEra) break;
+      if (e.endsYear && !(e.date.year >= y)) o = y - e.date.year;
+    }
+    if (o === 1) return st.firstWeekDay || 0;
+    const s = o < 0 ? -1 : 1;
+    return mod(s * (yearBaseDays(o) % W + s * (st.firstWeekDay || 0) + s * (st.offset || 0)), W);
+  }
+  function weekdayOf(d) {
+    if (!CAL.static.overflow) return mod(d.day - 1, W);
+    return mod(firstWeekdayOfYear(d.year) + daysBeforeMonth(d.year, d.month) + d.day - 1, W);
+  }
+  const PHASES8 = ["Luna nuova", "Luna crescente", "Primo quarto", "Gibbosa crescente",
+                   "Luna piena", "Gibbosa calante", "Ultimo quarto", "Luna calante"];
+  function moonPhase(moon, d) {
+    const u = (daysBefore(d) - (moon.offset || 0)) / moon.cycle;
+    const f = ((u - Math.floor(u)) * 24) % 24;
+    const idx24 = mod(Math.round(f), 24);
+    return { idx24, frac: idx24 / 24, name: PHASES8[Math.round(idx24 / 3) % 8], dayInCycle: Math.floor(mod(daysBefore(d) - (moon.offset || 0), moon.cycle)) + 1 };
+  }
+  function hexMix(a, b, t) {
+    const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    if (!/^#[0-9a-f]{6}$/i.test(a) || !/^#[0-9a-f]{6}$/i.test(b)) return a;
+    const A = p(a), B = p(b); t = Math.max(0, Math.min(1, t));
+    return "#" + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, "0")).join("");
+  }
+  // Stagioni periodiche: stessa formula di Calendarium (resto JS, confine incluso).
+  function seasonOf(d) {
+    if (!seasons.length) return null;
+    const total = seasons.reduce((s, x) => s + x.duration + (x.peak || 0), 0);
+    let s = (daysBefore(d) - seasonOffset) % total;
+    const first = s;
+    for (let i = 0; i < seasons.length; i++) {
+      const c = seasons[i], span = c.duration + (c.peak || 0);
+      if (s - span <= 0) {
+        const next = seasons[(i + 1) % seasons.length];
+        const t = (s - (c.peak || 0)) / c.duration;
+        const color = interpolate && s > (c.peak || 0) ? hexMix(c.color, next.color, t) : c.color;
+        return { ...c, color, base: c.color, dayIn: i === 0 && first === s ? Math.max(s, 0) + 1 : s };
+      }
+      s -= span;
+    }
+    return { ...seasons[0], base: seasons[0].color, dayIn: 1 };
+  }
+  const cmp = (a, b) => (a.year - b.year) || (a.month - b.month) || (a.day - b.day);
+  function eraOf(d) {
+    let found = null;
+    for (const e of eras) if (cmp(e.date, d) <= 0 && (!found || cmp(e.date, found.date) > 0)) found = e;
+    return found;
+  }
+  function eraName(d) { const e = eraOf(d); return e ? e.name : "Era del Crepuscolo"; }
+  function monthLength(y, m) { const mm = monthsOfYear(y).find((x) => x.index === m); return mm ? mm.length : 0; }
+  function validDate(d) { return Number.isInteger(d.year) && d.month >= 0 && d.day >= 1 && d.day <= monthLength(d.year, d.month); }
+  function clampDate(d) {
+    const ms = monthsOfYear(d.year);
+    let m = Math.min(d.month, ms[ms.length - 1].index);
+    return { year: d.year, month: m, day: Math.min(Math.max(1, d.day), monthLength(d.year, m)) };
+  }
+  function addDays(d, n) {
+    let r = { ...d }, step = n > 0 ? 1 : -1;
+    for (let i = 0; i < Math.abs(n); i++) {
+      r.day += step;
+      if (r.day > monthLength(r.year, r.month)) { r = shiftMonth({ ...r, day: 1 }, 1); r.day = 1; }
+      else if (r.day < 1) { r = shiftMonth({ ...r, day: 1 }, -1); r.day = monthLength(r.year, r.month); }
+    }
+    return r;
+  }
+  function shiftMonth(d, n) {
+    let { year, month } = d;
+    const step = n > 0 ? 1 : -1;
+    for (let i = 0; i < Math.abs(n); i++) {
+      const ms = monthsOfYear(year).map((x) => x.index);
+      const pos = ms.indexOf(month) + step;
+      if (pos >= ms.length) { year++; month = monthsOfYear(year)[0].index; }
+      else if (pos < 0) { year--; const l = monthsOfYear(year); month = l[l.length - 1].index; }
+      else month = ms[pos];
+    }
+    return { year, month, day: d.day };
+  }
+  const fmt = (d) => `${d.day} ${months[d.month].name} ${d.year}`;
+  const monthIndexByName = (name) => months.findIndex((m) => m.name.toLowerCase() === String(name).toLowerCase());
+
+  // ---------- giorno corrente ----------
+  function parseOggi(s) {
+    if (!s) return null;
+    s = s.trim();
+    if (/^-?\d+$/.test(s)) return { year: +s, month: calendarDefault.month, day: calendarDefault.day };
+    const p = s.split(/[-\/ ]+/);
+    if (p.length !== 3) return null;
+    let m = /^\d+$/.test(p[1]) ? +p[1] - 1 : monthIndexByName(p[1]);
+    const d = { day: +p[0], month: m, year: +p[2] };
+    return validDate(d) ? d : null;
+  }
+  function presetFor(year) { return clampDate({ year, month: calendarDefault.month, day: calendarDefault.day }); }
+  function initToday() {
+    const fromUrl = parseOggi(params.get("oggi"));
+    if (fromUrl) { today = fromUrl; todaySource = "Fissato dal link (?oggi=…)."; return; }
+    try {
+      const saved = JSON.parse(localStorage.getItem("femia-oggi") || "null");
+      if (saved && validDate(saved)) { today = saved; todaySource = "Scelto da te e salvato in questo browser."; return; }
+    } catch (e) {}
+    today = { ...calendarDefault }; todaySource = "Data del file del calendario.";
+  }
+  function setToday(d, save = true) {
+    today = { ...d };
+    if (save) { try { localStorage.setItem("femia-oggi", JSON.stringify(today)); } catch (e) {} todaySource = "Scelto da te e salvato in questo browser."; }
+    render();
+  }
+
+  // ---------- eventi ----------
+  function eventsForYear(y) {
+    return EVENTS.filter((e) => e.anno <= y && (e.fino ?? e.anno) >= y);
+  }
+  function visibleEvents(list) { return list.filter((e) => !e.segreto || $("showSecret").checked); }
+  function eventsOnDay(d) {
+    const out = [];
+    for (const e of eras) if (cmp(e.date, d) === 0) out.push({ titolo: "Inizio " + e.name, era: true });
+    for (const e of visibleEvents(EVENTS)) {
+      if (e.giorno && e.mese && e.anno === d.year && e.giorno === d.day && monthIndexByName(e.mese) === d.month) out.push(e);
+    }
+    return out;
+  }
+
+  // ---------- disegno ----------
+  function moonSVG(p, cls) {
+    const r = 10, cx = 12, cy = 12;
+    const waxing = p < 0.5;
+    const x = r * Math.cos(2 * Math.PI * p);
+    const rx = Math.abs(x).toFixed(2);
+    const face = (moons[0] && moons[0].faceColor) || "#fff";
+    let lit;
+    if (p === 0) lit = "";
+    else if (Math.abs(p - 0.5) < 1e-9) lit = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${face}"/>`;
+    else {
+      const outer = waxing ? `A${r} ${r} 0 0 1 ${cx} ${cy + r}` : `A${r} ${r} 0 0 0 ${cx} ${cy + r}`;
+      const crescent = x > 0;
+      const sweep = waxing ? (crescent ? 0 : 1) : (crescent ? 1 : 0);
+      lit = `<path d="M${cx} ${cy - r} ${outer} A${rx} ${r} 0 0 ${sweep} ${cx} ${cy - r}Z" fill="${face}"/>`;
+    }
+    return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="${cx}" cy="${cy}" r="${r}" fill="#3a3a44" stroke="#777" stroke-width=".6"/>${lit}</svg>`;
+  }
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function render() {
+    const { year, month } = view;
+    const len = monthLength(year, month);
+    const first = { year, month, day: 1 };
+    const s0 = seasonOf(first), sN = seasonOf({ year, month, day: len });
+    $("monthTitle").textContent = `${months[month].name} ${year}`;
+    let seasonTxt = s0 ? `<span class="season-chip" style="background:${s0.base}">${esc(s0.name)}</span>` : "";
+    if (sN && s0 && sN.name !== s0.name) seasonTxt += ` &rarr; <span class="season-chip" style="background:${sN.base}">${esc(sN.name)}</span>`;
+    const e0 = eraName(first), eN = eraName({ year, month, day: len });
+    $("monthSub").innerHTML = `${esc(e0)}${eN !== e0 ? " &rarr; " + esc(eN) : ""} · ${seasonTxt}`;
+
+    const g = $("grid");
+    g.style.setProperty("--cols", W);
+    let html = weekdays.map((w) => `<div class="wd" title="${esc(w.name)}">${esc(w.name)}</div>`).join("");
+    const startWd = weekdayOf(first);
+    for (let i = 0; i < startWd; i++) html += `<div></div>`;
+    for (let day = 1; day <= len; day++) {
+      const d = { year, month, day };
+      const ph = moons[0] ? moonPhase(moons[0], d) : null;
+      const se = seasonOf(d);
+      const evs = eventsOnDay(d);
+      const cls = ["day"];
+      if (today && cmp(d, today) === 0) cls.push("today");
+      if (sel && cmp(d, sel) === 0) cls.push("sel");
+      if (evs.length) cls.push("has-ev");
+      html += `<div class="${cls.join(" ")}" data-day="${day}" style="--season:${se ? se.color : "transparent"}" title="${esc(weekdays[weekdayOf(d)].name)} ${fmt(d)}${ph ? " · " + ph.name : ""}">` +
+        `<span class="n">${day}</span>` + (ph ? moonSVG(ph.frac, "moon") : "") +
+        evs.map((e) => `<span class="ev${e.era ? " era" : ""}${e.segreto ? " segreto" : ""}">${esc(e.titolo)}</span>`).join("") +
+        `</div>`;
+    }
+    g.innerHTML = html;
+    $("legend").innerHTML = (moons.length ? `<span>Luna ${esc(moons[0].name)}: ciclo di ${moons[0].cycle} giorni</span>` : "") +
+      seasons.map((s) => `<span><span class="season-chip" style="background:${s.color}">${esc(s.name)}</span> ${s.duration} gg</span>`).join("") +
+      `<span>Anno di ${fullYearDays()} giorni, settimana di ${W}</span>`;
+
+    $("oggiLine").innerHTML = today ? `Oggi: <b>${esc(weekdays[weekdayOf(today)].name)} ${fmt(today)}</b> · ${esc(eraName(today))}` : "";
+    $("todaySource").textContent = todaySource;
+    renderDayInfo();
+    renderEvents();
+    syncJump();
+  }
+
+  function renderDayInfo() {
+    const d = sel || today;
+    if (!d) { $("dayInfo").textContent = ""; return; }
+    const se = seasonOf(d);
+    const diff = today ? linearDays(d) - linearDays(today) : 0;
+    const diffTxt = diff === 0 ? "è oggi" : (diff > 0 ? `tra ${diff} giorni` : `${-diff} giorni fa`);
+    const doy = daysBeforeMonth(d.year, d.month) + d.day;
+    let h = moons[0] ? moonSVG(moonPhase(moons[0], d).frac, "bigmoon") : "";
+    h += `<dl class="kv">
+      <dt>Data</dt><dd><b>${esc(weekdays[weekdayOf(d)].name)} ${fmt(d)}</b></dd>
+      <dt>Era</dt><dd>${esc(eraName(d))}</dd>
+      <dt>Stagione</dt><dd>${se ? `<span class="season-chip" style="background:${se.base}">${esc(se.name)}</span> giorno ${se.dayIn}` : "-"}</dd>`;
+    for (const m of moons) { const p = moonPhase(m, d); h += `<dt>Luna ${esc(m.name)}</dt><dd>${p.name} (giorno ${p.dayInCycle} di ${m.cycle})</dd>`; }
+    h += `<dt>Giorno dell'anno</dt><dd>${doy}</dd><dt>Rispetto a oggi</dt><dd>${diffTxt}</dd></dl>`;
+    const evs = eventsOnDay(d);
+    if (evs.length) h += `<div class="row">${evs.map((e) => `<span class="ev">${esc(e.titolo)}</span>`).join("<br>")}</div>`;
+    $("dayInfo").innerHTML = h;
+  }
+
+  function renderEvents() {
+    const scope = document.querySelector('input[name="evscope"]:checked').value;
+    const list = visibleEvents(scope === "anno" ? eventsForYear(view.year) : EVENTS);
+    const ul = $("evList");
+    if (!list.length) { ul.innerHTML = `<li class="muted">Nessun evento ${scope === "anno" ? "nell'anno " + view.year : ""}.</li>`; return; }
+    ul.innerHTML = list.map((e) => {
+      const when = (e.giorno && e.mese ? `${e.giorno} ${e.mese} ` : "") + e.anno + (e.fino != null && e.fino !== e.anno ? "–" + e.fino : "");
+      return `<li class="${e.segreto ? "segreto" : ""}"><span class="y" data-y="${e.anno}" data-g="${e.giorno || ""}" data-m="${esc(e.mese || "")}">${esc(when)}</span>${esc(e.titolo)}` +
+        `${e.approssimata ? ' <span class="tag">(approssimata)</span>' : ""}${e.segreto ? ' <span class="tag">🔒</span>' : ""}</li>`;
+    }).join("");
+  }
+
+  function syncJump() {
+    const d = sel || today || { year: view.year, month: view.month, day: 1 };
+    $("jDay").value = d.day; $("jMonth").value = view.month; $("jYear").value = view.year;
+  }
+
+  function goTo(d, select = true) {
+    d = clampDate(d);
+    view = { year: d.year, month: d.month };
+    if (select) sel = d;
+    render();
+  }
+
+  // ---------- eventi UI ----------
+  function wire() {
+    $("jMonth").innerHTML = months.map((m, i) => `<option value="${i}">${esc(m.name)}</option>`).join("");
+    $("prevMonth").onclick = () => { view = shiftMonth({ ...view, day: 1 }, -1); render(); };
+    $("nextMonth").onclick = () => { view = shiftMonth({ ...view, day: 1 }, 1); render(); };
+    $("prevYear").onclick = () => goTo({ year: view.year - 1, month: view.month, day: 1 }, false);
+    $("nextYear").onclick = () => goTo({ year: view.year + 1, month: view.month, day: 1 }, false);
+    $("grid").onclick = (ev) => {
+      const c = ev.target.closest(".day"); if (!c) return;
+      sel = { year: view.year, month: view.month, day: +c.dataset.day }; render();
+    };
+    $("jGo").onclick = () => {
+      const y = parseInt($("jYear").value, 10); if (isNaN(y)) return;
+      goTo({ year: y, month: +$("jMonth").value, day: parseInt($("jDay").value, 10) || 1 });
+    };
+    ["jDay", "jYear"].forEach((id) => $(id).addEventListener("keydown", (e) => { if (e.key === "Enter") $("jGo").click(); }));
+    $("goToday").onclick = () => { sel = null; goTo(today, false); };
+    document.querySelectorAll("[data-jump]").forEach((b) => b.onclick = () => goTo(presetFor(+b.dataset.jump)));
+    document.querySelectorAll("[data-preset]").forEach((b) => b.onclick = () => { const d = presetFor(+b.dataset.preset); setToday(d); sel = null; goTo(d, false); });
+    document.querySelectorAll("[data-adv]").forEach((b) => b.onclick = () => { const d = addDays(today, +b.dataset.adv); setToday(d); goTo(d, false); });
+    $("setTodaySel").onclick = () => { if (sel) setToday(sel); };
+    $("resetToday").onclick = () => {
+      try { localStorage.removeItem("femia-oggi"); } catch (e) {}
+      today = { ...calendarDefault }; todaySource = "Data del file del calendario."; sel = null; goTo(today, false);
+    };
+    $("copyLink").onclick = async () => {
+      const u = new URL(location.href);
+      u.search = ""; u.searchParams.set("oggi", `${today.day}-${months[today.month].name.toLowerCase()}-${today.year}`);
+      try { await navigator.clipboard.writeText(u.toString()); $("copyLink").textContent = "Link copiato!"; }
+      catch (e) { prompt("Copia questo link:", u.toString()); }
+      setTimeout(() => $("copyLink").textContent = "Copia link con questa data", 1800);
+    };
+    document.querySelectorAll('input[name="evscope"]').forEach((r) => r.onchange = renderEvents);
+    $("showSecret").onchange = render;
+    $("evList").onclick = (ev) => {
+      const y = ev.target.closest(".y"); if (!y) return;
+      const m = y.dataset.m ? monthIndexByName(y.dataset.m) : 0;
+      goTo({ year: +y.dataset.y, month: m < 0 ? 0 : m, day: +y.dataset.g || 1 }, !!y.dataset.g);
+    };
+    document.addEventListener("keydown", (e) => {
+      if (e.target.matches("input, select")) return;
+      if (e.key === "ArrowLeft") $("prevMonth").click();
+      if (e.key === "ArrowRight") $("nextMonth").click();
+    });
+  }
+
+  // ---------- avvio ----------
+  (async function main() {
+    const [c, e] = await Promise.all([
+      loadJSON("calendario-femiano.json", "fallbackCalendar"),
+      loadJSON("eventi-femia.json", "fallbackEvents"),
+    ]);
+    CAL = c.data;
+    EVENTS = (e.data.eventi || []).slice().sort((a, b) => a.anno - b.anno);
+    if (!c.fromFile || !e.fromFile) $("loadMsg").textContent = "Nota: file JSON non raggiungibili (pagina aperta in locale?): uso la copia incorporata nella pagina.";
+    months = CAL.static.months.filter((m) => m.type !== "intercalary");
+    weekdays = CAL.static.weekdays; W = weekdays.length;
+    eras = (CAL.static.eras || []).slice().sort((a, b) => cmp(a.date, b.date));
+    moons = CAL.static.displayMoons === false ? [] : (CAL.static.moons || []);
+    seasons = (CAL.seasonal && CAL.seasonal.seasons) || []; seasonOffset = (CAL.seasonal && CAL.seasonal.offset) || 0; interpolate = !(CAL.seasonal && CAL.seasonal.interpolateColors === false);
+    calendarDefault = { ...CAL.current };
+    if (EVENTS.some((x) => x.segreto)) {
+      $("secretRow").hidden = !MASTER;
+      $("showSecret").checked = MASTER && params.get("segreti") !== "0";
+    }
+    initToday();
+    wire();
+    const start = parseOggi(params.get("vai"));
+    goTo(start || today, !!start);
+    if (!start) { sel = null; render(); }
+  })();
+})();
+</script>
+</body>
+</html>
