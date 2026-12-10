@@ -1,43 +1,5 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Satrunn — Femia</title>
-<style>
-html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
-#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
-#tela{position:absolute;left:0;top:0;transform-origin:0 0}
-#tela img{display:block;user-select:none;-webkit-user-drag:none}
-#tela svg{position:absolute;left:0;top:0}
-.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
-.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
-.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
-#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
-#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
-#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
-#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
-#scheda p{line-height:1.45;font-size:15px}
-body.anteprima #barra,body.anteprima #scheda{display:none!important}
-</style></head><body>
-<div id="vista"><div id="tela"><img src="img/Satrunn.webp" width="3000" height="1779" alt="Satrunn"><svg width="3000" height="1779" viewBox="0 0 3000 1779"><polygon class="q" data-i="0" points="1475.4,805.8 1507.4,700.0 1569.0,613.2 1630.6,526.4 1724.1,454.0 1762.0,513.3 1750.3,690.0 1717.7,827.3 1805.7,833.9 2011.2,812.1 1982.3,899.6 1925.5,973.2 1824.5,910.0 1772.9,950.9 1723.6,1005.7 1683.5,1084.8 1657.0,941.8 1640.4,786.9"/><polygon class="q" data-i="1" points="1659.3,1178.3 1683.5,1084.8 1723.6,1005.7 1772.9,950.9 1824.5,910.0 1925.5,973.2 1982.3,899.6 2057.2,915.8 2013.0,1036.4 2032.4,1154.8 1817.0,1177.8"/><polygon class="q" data-i="2" points="1404.0,1357.5 1549.5,1197.3 1492.6,1068.5 1468.0,930.0 1475.4,805.8 1640.4,786.9 1657.0,941.8 1683.5,1084.8 1659.3,1178.3 1817.0,1177.8 2032.4,1154.8 2133.1,1276.0 1990.9,1321.4 1858.3,1344.9 1737.1,1337.0 1701.8,1538.8 1554.1,1471.6"/><polygon class="q" data-i="3" points="1717.7,827.3 1750.3,690.0 1831.1,674.9 1912.0,659.9 1924.3,560.7 1762.0,513.3 1724.1,454.0 1844.1,402.9 1984.4,395.2 2037.8,514.7 2140.0,627.4 2061.8,724.9 2196.6,882.5 2125.6,909.9 2057.2,915.8 1982.3,899.6 2011.2,812.1 1805.7,833.9"/><polygon class="q" data-i="4" points="1831.1,674.9 1750.3,690.0 1762.0,513.3 1924.3,560.7 1912.0,659.9"/><polygon class="q" data-i="5" points="2032.4,1154.8 2013.0,1036.4 2057.2,915.8 2125.6,909.9 2196.6,882.5 2284.8,873.2 2429.5,690.6 2488.6,799.4 2486.2,921.5 2483.8,1043.6 2403.2,1143.5 2277.8,1217.7 2133.1,1276.0"/><polygon class="q" data-i="6" points="1984.4,395.2 2122.6,438.0 2397.8,246.0 2430.7,341.5 2344.3,597.5 2429.5,690.6 2284.8,873.2 2196.6,882.5 2061.8,724.9 2140.0,627.4 2037.8,514.7"/><polygon class="q" data-i="7" points="2483.8,1043.6 2486.2,921.5 2488.6,799.4 2792.8,683.7 2839.0,736.0 2802.4,1022.4"/><polygon class="q" data-i="8" points="1275.1,599.7 1337.9,420.4 1406.5,311.0 1630.6,526.4 1569.0,613.2 1507.4,700.0"/><g class="l" data-i="0"><circle cx="1531" cy="1400" r="26"/><text x="1531" y="1400">🚪</text></g><g class="l" data-i="1"><circle cx="1826" cy="665" r="26"/><text x="1826" y="665">📜</text></g><g class="l" data-i="2"><circle cx="2741" cy="946" r="26"/><text x="2741" y="946">🕯️</text></g></svg></div></div>
-<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Satrunn&amp;population=8000&amp;size=28&amp;seed=6389366960326&amp;river=1&amp;coast=0&amp;farms=0&amp;citadel=1&amp;urban_castle=1&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=0&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
-<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
-<script>
-const Q={"q": [{"nome": "Satrunn Vecchia", "desc": "Il nucleo antico, di case di pietra grigia strette attorno alla piazza."}, {"nome": "Pozzo delle Mele", "desc": "Quartiere di sidrerie attorno a un antico pozzo: i frutteti non ci sono più, ma le mele arrivano dalla campagna e il sidro di Satrunn è ancora il migliore della regione."}, {"nome": "Porta degli Antichi", "desc": "Le vecchie torri della porta, un tempo varco delle carovane elfiche, oggi sentinelle di pietra rivolte alle terre del nord."}, {"nome": "Sala Sottofiore", "desc": "Il quartiere attorno alla sala delle feste, coperta da un pergolato di glicini."}, {"nome": "Rocca dei Codici di Confine", "desc": "Nei sotterranei della rocca, custoditi da un antico ordine di archivisti guerrieri, riposano i Codici di Confine: pergamene e mappe anteriori all'Anno Zero."}, {"nome": "Lato Notte", "desc": "Il lato in ombra della città, dove le case sono sempre fresche e un po' umide."}, {"nome": "Porta Verde", "desc": "La porta verso le foreste di abeti e le rovine elfiche del nord."}, {"nome": "Passeggio Basso", "desc": "Il quartiere del silenzio. Qui sorge il monumento ai caduti della Fibrosi Arcana e agli ultimi elfi che arrivarono a Satrunn in fuga, dopo l'esplosione del Grandrago Bianco, e qui morirono. Si cammina piano e si parla sottovoce."}, {"nome": "Satrunn d'Occidente", "desc": "Il quartiere più nuovo, di boscaioli e segherie."}], "l": [{"nome": "Porta degli Antichi", "icona": "🚪", "desc": "Le vecchie torri della porta, un tempo varco delle carovane elfiche, oggi sentinelle di pietra rivolte alle terre del nord.", "quartiere": "Porta degli Antichi"}, {"nome": "Rocca dei Codici di Confine", "icona": "📜", "desc": "Nei sotterranei della rocca, custoditi da un antico ordine di archivisti guerrieri, riposano i Codici di Confine: pergamene e mappe anteriori all'Anno Zero.", "quartiere": "Rocca dei Codici di Confine"}, {"nome": "Monumento del Silenzio", "icona": "🕯️", "desc": "Il monumento ai caduti della Fibrosi Arcana e agli ultimi elfi morti a Satrunn dopo l'esplosione del Grandrago Bianco.", "quartiere": "Passeggio Basso"}]};
-const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3000,H=1779;
-let s=1,x=0,y=0;
-function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
-function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
-adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
-if(window.top!==window.self) document.body.classList.add('anteprima');
-V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
-let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
-addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
-addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
-const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
-function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
-document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
-document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
- const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
-document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
-document.getElementById('lista').onclick=()=>scheda('<h2>Satrunn</h2><p>8.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
-document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
-</script></body></html>
+<link rel="stylesheet" href="visore/visore.css"></head>
+<body data-citta="Satrunn"><noscript>Per vedere la pianta serve JavaScript.</noscript>
+<script src="visore/visore.js"></script></body></html>

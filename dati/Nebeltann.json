@@ -1,0 +1,127 @@
+{
+ "versione": 1,
+ "nome": "Nebeltann",
+ "abitanti": "250 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Nebeltann.webp",
+  "larghezza": 2805,
+  "altezza": 2022
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Nebeltann&population=250&size=8&seed=6389366960385&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Nebeltann",
+   "descrizione": "Villaggio tra gli abeti nella nebbia.",
+   "poligoni": [
+    [
+     [
+      910.4,
+      1092.3
+     ],
+     [
+      1181.3,
+      801.4
+     ],
+     [
+      1031.2,
+      645.7
+     ],
+     [
+      1591.6,
+      432.8
+     ],
+     [
+      2168.6,
+      428.5
+     ],
+     [
+      2079.6,
+      703.9
+     ],
+     [
+      1752.8,
+      822.0
+     ],
+     [
+      1511.6,
+      1031.1
+     ],
+     [
+      1982.1,
+      966.7
+     ],
+     [
+      1834.4,
+      1157.4
+     ],
+     [
+      2006.4,
+      1458.8
+     ],
+     [
+      1712.1,
+      1696.1
+     ],
+     [
+      1440.5,
+      1390.2
+     ],
+     [
+      1270.5,
+      1482.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Viehturm",
+   "descrizione": "La torre del bestiame.",
+   "poligoni": [
+    [
+     [
+      1511.6,
+      1031.1
+     ],
+     [
+      1752.8,
+      822.0
+     ],
+     [
+      2079.6,
+      703.9
+     ],
+     [
+      2168.6,
+      428.5
+     ],
+     [
+      2584.2,
+      573.8
+     ],
+     [
+      2607.8,
+      1115.3
+     ],
+     [
+      2283.6,
+      1065.0
+     ],
+     [
+      2006.4,
+      1458.8
+     ],
+     [
+      1834.4,
+      1157.4
+     ],
+     [
+      1982.1,
+      966.7
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

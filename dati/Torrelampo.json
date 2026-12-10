@@ -1,0 +1,63 @@
+{
+ "versione": 1,
+ "nome": "Torrelampo",
+ "abitanti": "146 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Torrelampo.webp",
+  "larghezza": 2231,
+  "altezza": 2744
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Torrelampo&population=146&size=6&seed=6389366960342&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=1&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Torrelampo",
+   "descrizione": "Villaggio sotto una torre colpita spesso dai fulmini.",
+   "poligoni": [
+    [
+     [
+      509.1,
+      935.6
+     ],
+     [
+      838.7,
+      244.4
+     ],
+     [
+      1197.7,
+      634.7
+     ],
+     [
+      1249.0,
+      426.8
+     ],
+     [
+      1662.8,
+      793.5
+     ],
+     [
+      1804.3,
+      573.8
+     ],
+     [
+      1814.8,
+      1063.5
+     ],
+     [
+      1738.5,
+      1553.1
+     ],
+     [
+      1233.4,
+      1538.7
+     ],
+     [
+      643.0,
+      1225.4
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

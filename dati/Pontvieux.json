@@ -1,0 +1,175 @@
+{
+ "versione": 1,
+ "nome": "Pontvieux",
+ "abitanti": "500 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Pontvieux.webp",
+  "larghezza": 2759,
+  "altezza": 2549
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Pontvieux&population=500&size=10&seed=6389366960389&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Piazza du Marché",
+   "descrizione": "La piazza del mercato.",
+   "poligoni": [
+    [
+     [
+      918.8,
+      768.2
+     ],
+     [
+      1397.7,
+      428.3
+     ],
+     [
+      1495.4,
+      676.8
+     ],
+     [
+      1642.0,
+      902.3
+     ],
+     [
+      1858.3,
+      1102.4
+     ],
+     [
+      2124.1,
+      1289.6
+     ],
+     [
+      1850.4,
+      1556.5
+     ],
+     [
+      1544.2,
+      1727.2
+     ],
+     [
+      1214.5,
+      1730.7
+     ],
+     [
+      1313.8,
+      1259.6
+     ],
+     [
+      1125.3,
+      1023.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Ansa du Bois",
+   "descrizione": "L'ansa del bosco.",
+   "poligoni": [
+    [
+     [
+      1544.2,
+      1727.2
+     ],
+     [
+      1850.4,
+      1556.5
+     ],
+     [
+      2124.1,
+      1289.6
+     ],
+     [
+      2448.2,
+      1194.0
+     ],
+     [
+      2312.1,
+      1700.3
+     ],
+     [
+      1986.1,
+      1841.8
+     ],
+     [
+      2067.0,
+      2151.2
+     ],
+     [
+      1553.1,
+      2098.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Riva del Sel",
+   "descrizione": "La riva del sale.",
+   "poligoni": [
+    [
+     [
+      1397.7,
+      428.3
+     ],
+     [
+      1960.8,
+      275.3
+     ],
+     [
+      2023.7,
+      644.0
+     ],
+     [
+      2330.8,
+      717.9
+     ],
+     [
+      2448.2,
+      1194.0
+     ],
+     [
+      2124.1,
+      1289.6
+     ],
+     [
+      1858.3,
+      1102.4
+     ],
+     [
+      1642.0,
+      902.3
+     ],
+     [
+      1495.4,
+      676.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Sorgente Perlée",
+   "descrizione": "La sorgente perlata.",
+   "poligoni": [
+    [
+     [
+      1313.8,
+      1259.6
+     ],
+     [
+      1214.5,
+      1730.7
+     ],
+     [
+      898.2,
+      1170.2
+     ],
+     [
+      1125.3,
+      1023.6
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

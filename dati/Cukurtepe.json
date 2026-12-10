@@ -1,0 +1,75 @@
+{
+ "versione": 1,
+ "nome": "Çukurtepe",
+ "abitanti": "300 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Cukurtepe.webp",
+  "larghezza": 2299,
+  "altezza": 2190
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=%C3%87ukurtepe&population=300&size=8&seed=6389366960394&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Çukurtepe",
+   "descrizione": "Villaggio nella conca tra le colline.",
+   "poligoni": [
+    [
+     [
+      383.8,
+      1164.6
+     ],
+     [
+      698.7,
+      884.5
+     ],
+     [
+      401.3,
+      793.8
+     ],
+     [
+      947.5,
+      383.8
+     ],
+     [
+      1413.0,
+      336.3
+     ],
+     [
+      1491.5,
+      686.9
+     ],
+     [
+      1915.1,
+      692.5
+     ],
+     [
+      1959.8,
+      1108.2
+     ],
+     [
+      1722.2,
+      1145.0
+     ],
+     [
+      1417.9,
+      1545.2
+     ],
+     [
+      1107.6,
+      1805.9
+     ],
+     [
+      818.3,
+      1453.4
+     ],
+     [
+      630.2,
+      1546.2
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

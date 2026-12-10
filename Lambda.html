@@ -1,43 +1,5 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>L&#x27;ambda — Femia</title>
-<style>
-html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
-#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
-#tela{position:absolute;left:0;top:0;transform-origin:0 0}
-#tela img{display:block;user-select:none;-webkit-user-drag:none}
-#tela svg{position:absolute;left:0;top:0}
-.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
-.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
-.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
-#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
-#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
-#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
-#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
-#scheda p{line-height:1.45;font-size:15px}
-body.anteprima #barra,body.anteprima #scheda{display:none!important}
-</style></head><body>
-<div id="vista"><div id="tela"><img src="img/Lambda.webp" width="2671" height="3000" alt="L&#x27;ambda"><svg width="2671" height="3000" viewBox="0 0 2671 3000"><polygon class="q" data-i="0" points="341.5,1616.4 399.7,1334.2 583.6,1329.3 790.7,1248.6 848.9,1347.4 1103.5,1197.3 1388.7,1171.0 1356.8,1279.4 1298.5,1357.3 1421.1,1466.3 1542.8,1549.6 1666.7,1594.1 1769.4,1570.5 1818.7,1451.3 1825.7,1263.3 1967.5,1088.3 2101.1,1245.5 2153.8,1440.8 2143.6,1668.9 2060.1,1895.9 1976.7,2123.0 1792.1,2291.1 1607.6,2459.3 1364.1,2458.9 1120.7,2458.5 890.3,2309.5 669.1,2094.3 447.8,1879.2"/><polygon class="q" data-i="1" points="1270.8,1544.4 1394.4,1629.0 1377.7,1730.2 1101.1,1809.5 1112.4,1619.9 1188.7,1575.7"/><polygon class="q" data-i="2" points="101.2,1171.1 437.7,768.9 296.5,494.3 611.9,488.6 893.4,826.1 1170.2,758.8 1168.9,903.5 1123.1,1048.4 1103.5,1197.3 848.9,1347.4 790.7,1248.6 583.6,1329.3 399.7,1334.2"/><polygon class="q" data-i="3" points="611.9,488.6 934.9,167.1 1055.6,453.1 1331.4,6.7 1725.4,370.9 1447.0,691.5 1170.2,758.8 893.4,826.1"/><polygon class="q" data-i="4" points="1103.5,1197.3 1123.1,1048.4 1168.9,903.5 1170.2,758.8 1447.0,691.5 1725.4,370.9 1979.6,593.1 2286.6,950.1 2101.1,1245.5 1967.5,1088.3 1825.7,1263.3 1818.7,1451.3 1769.4,1570.5 1666.7,1594.1 1542.8,1549.6 1421.1,1466.3 1298.5,1357.3 1356.8,1279.4 1388.7,1171.0"/><polygon class="q" data-i="5" points="136.2,2197.9 447.8,1879.2 669.1,2094.3 890.3,2309.5 1120.7,2458.5 590.3,2523.7 169.2,2362.8"/><polygon class="q" data-i="6" points="1084.7,3130.4 1120.7,2458.5 1364.1,2458.9 1607.6,2459.3 1792.1,2291.1 1976.7,2123.0 2241.4,2528.6 1960.8,2705.3 1954.7,3089.8 1537.6,3243.9 1301.4,3103.8"/><polygon class="q" data-i="7" points="1976.7,2123.0 2060.1,1895.9 2143.6,1668.9 2153.8,1440.8 2514.3,1487.0 2610.3,1752.2 2473.2,1926.3 2705.2,2356.4 2467.1,2629.1 2241.4,2528.6"/><g class="l" data-i="0"><circle cx="1187" cy="1719" r="26"/><text x="1187" y="1719">🏰</text></g><g class="l" data-i="1"><circle cx="2266" cy="2148" r="26"/><text x="2266" y="2148">🧵</text></g><g class="l" data-i="2"><circle cx="711" cy="1048" r="26"/><text x="711" y="1048">🐂</text></g></svg></div></div>
-<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=L%27ambda&amp;population=12000&amp;size=33&amp;seed=6389366960312&amp;river=0&amp;coast=0&amp;farms=1&amp;citadel=1&amp;urban_castle=1&amp;hub=1&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=0&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
-<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
-<script>
-const Q={"q": [{"nome": "Passo dell'Alba", "desc": "Il quartiere sul passo da cui si vede sorgere il sole sulle steppe."}, {"nome": "Castello di L'ambda", "desc": "Il castello del governatore, una delle ultime piazzeforti prima del deserto."}, {"nome": "Via delle Mandrie", "desc": "La via larga dove transitano le mandrie verso i mercati di Grezia."}, {"nome": "Quartiere del Vento", "desc": "Il quartiere più esposto, con case basse e mulini a vento."}, {"nome": "Porta di Pietra", "desc": "La porta principale, intagliata nella roccia viva."}, {"nome": "L'ambda del Sud", "desc": "Il quartiere meridionale, di orti irrigati dal ramo del fiume."}, {"nome": "Orto dei Pesci", "desc": "Vasche e canali dove si allevano i pesci per il mercato."}, {"nome": "Corte della Seta", "desc": "La corte dei tessitori di seta, che lavorano per le famiglie nobili di Grezia."}], "l": [{"nome": "Castello di L'ambda", "icona": "🏰", "desc": "Una delle ultime piazzeforti del Granducato prima del deserto.", "quartiere": "Castello di L'ambda"}, {"nome": "Tessitoria della Seta", "icona": "🧵", "desc": "La tessitoria che produce le sete per le famiglie nobili di Grezia.", "quartiere": "Corte della Seta"}, {"nome": "Mercato delle Mandrie", "icona": "🐂", "desc": "Il grande mercato del bestiame delle steppe.", "quartiere": "Via delle Mandrie"}]};
-const V=document.getElementById('vista'),T=document.getElementById('tela'),W=2671,H=3000;
-let s=1,x=0,y=0;
-function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
-function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
-adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
-if(window.top!==window.self) document.body.classList.add('anteprima');
-V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
-let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
-addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
-addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
-const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
-function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
-document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
-document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
- const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
-document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
-document.getElementById('lista').onclick=()=>scheda('<h2>L&#x27;ambda</h2><p>12.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
-document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
-</script></body></html>
+<link rel="stylesheet" href="visore/visore.css"></head>
+<body data-citta="Lambda"><noscript>Per vedere la pianta serve JavaScript.</noscript>
+<script src="visore/visore.js"></script></body></html>

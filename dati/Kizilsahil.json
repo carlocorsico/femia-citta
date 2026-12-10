@@ -1,0 +1,151 @@
+{
+ "versione": 1,
+ "nome": "Kızılsahil",
+ "abitanti": "350 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Kizilsahil.webp",
+  "larghezza": 2220,
+  "altezza": 2381
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=K%C4%B1z%C4%B1lsahil&population=350&size=9&seed=6389366960403&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural&sea=1.42",
+ "quartieri": [
+  {
+   "nome": "Kızılsahil",
+   "descrizione": "Il villaggio sulla costa rossa.",
+   "poligoni": [
+    [
+     [
+      372.2,
+      1168.0
+     ],
+     [
+      461.2,
+      902.1
+     ],
+     [
+      854.7,
+      752.8
+     ],
+     [
+      762.2,
+      935.8
+     ],
+     [
+      779.7,
+      1209.4
+     ],
+     [
+      1151.3,
+      1296.5
+     ],
+     [
+      974.4,
+      1622.6
+     ],
+     [
+      999.6,
+      1759.9
+     ],
+     [
+      826.1,
+      1827.9
+     ],
+     [
+      564.3,
+      1705.3
+     ],
+     [
+      391.7,
+      1445.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Scala Bruciata",
+   "descrizione": "La scalinata annerita.",
+   "poligoni": [
+    [
+     [
+      762.2,
+      935.8
+     ],
+     [
+      854.7,
+      752.8
+     ],
+     [
+      1100.8,
+      712.5
+     ],
+     [
+      1385.7,
+      806.4
+     ],
+     [
+      1597.4,
+      998.8
+     ],
+     [
+      1743.0,
+      1230.5
+     ],
+     [
+      1468.4,
+      1295.9
+     ],
+     [
+      1151.3,
+      1296.5
+     ],
+     [
+      779.7,
+      1209.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Via del Drago",
+   "descrizione": "La via verso il fiordo.",
+   "poligoni": [
+    [
+     [
+      974.4,
+      1622.6
+     ],
+     [
+      1151.3,
+      1296.5
+     ],
+     [
+      1468.4,
+      1295.9
+     ],
+     [
+      1743.0,
+      1230.5
+     ],
+     [
+      1891.3,
+      1427.3
+     ],
+     [
+      1715.9,
+      1989.3
+     ],
+     [
+      1515.4,
+      2017.9
+     ],
+     [
+      999.6,
+      1759.9
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

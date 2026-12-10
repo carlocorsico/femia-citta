@@ -1,0 +1,139 @@
+{
+ "versione": 1,
+ "nome": "Eisenbach",
+ "abitanti": "550 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Eisenbach.webp",
+  "larghezza": 2151,
+  "altezza": 2248
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Eisenbach&population=550&size=10&seed=6389366960383&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Altstadt",
+   "descrizione": "Il centro antico.",
+   "poligoni": [
+    [
+     [
+      429.9,
+      920.9
+     ],
+     [
+      677.3,
+      813.3
+     ],
+     [
+      1021.7,
+      820.7
+     ],
+     [
+      1369.4,
+      839.6
+     ],
+     [
+      1226.0,
+      1040.0
+     ],
+     [
+      1177.6,
+      1352.3
+     ],
+     [
+      1095.6,
+      1667.0
+     ],
+     [
+      770.0,
+      1353.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Torre Weiß",
+   "descrizione": "La torre bianca.",
+   "poligoni": [
+    [
+     [
+      492.8,
+      577.7
+     ],
+     [
+      970.9,
+      309.6
+     ],
+     [
+      1502.8,
+      165.6
+     ],
+     [
+      1652.6,
+      477.1
+     ],
+     [
+      1886.7,
+      378.8
+     ],
+     [
+      1772.0,
+      941.9
+     ],
+     [
+      1369.4,
+      839.6
+     ],
+     [
+      1021.7,
+      820.7
+     ],
+     [
+      677.3,
+      813.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Piazza Fern",
+   "descrizione": "La piazza lontana.",
+   "poligoni": [
+    [
+     [
+      1095.6,
+      1667.0
+     ],
+     [
+      1177.6,
+      1352.3
+     ],
+     [
+      1226.0,
+      1040.0
+     ],
+     [
+      1369.4,
+      839.6
+     ],
+     [
+      1772.0,
+      941.9
+     ],
+     [
+      1927.2,
+      991.1
+     ],
+     [
+      1755.3,
+      1519.6
+     ],
+     [
+      1503.9,
+      1868.8
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

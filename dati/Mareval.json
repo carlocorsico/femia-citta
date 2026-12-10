@@ -1,0 +1,175 @@
+{
+ "versione": 1,
+ "nome": "Maréval",
+ "abitanti": "400 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Mareval.webp",
+  "larghezza": 2103,
+  "altezza": 2347
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Mar%C3%A9val&population=400&size=9&seed=6389366960386&river=1&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural&sea=0.99",
+ "quartieri": [
+  {
+   "nome": "Riva Pluvieuse",
+   "descrizione": "La riva piovosa.",
+   "poligoni": [
+    [
+     [
+      728.3,
+      962.0
+     ],
+     [
+      1003.2,
+      984.6
+     ],
+     [
+      1283.1,
+      993.7
+     ],
+     [
+      1496.3,
+      1013.0
+     ],
+     [
+      1715.1,
+      1080.1
+     ],
+     [
+      1505.3,
+      1562.5
+     ],
+     [
+      1692.2,
+      1674.9
+     ],
+     [
+      1466.4,
+      2056.9
+     ],
+     [
+      1078.9,
+      1958.1
+     ],
+     [
+      1069.9,
+      1784.4
+     ],
+     [
+      811.3,
+      1436.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Bordobasso",
+   "descrizione": "Il quartiere basso.",
+   "poligoni": [
+    [
+     [
+      920.4,
+      388.4
+     ],
+     [
+      1439.6,
+      346.2
+     ],
+     [
+      1484.6,
+      683.9
+     ],
+     [
+      1964.5,
+      606.8
+     ],
+     [
+      2051.7,
+      1150.7
+     ],
+     [
+      1715.1,
+      1080.1
+     ],
+     [
+      1496.3,
+      1013.0
+     ],
+     [
+      1283.1,
+      993.7
+     ],
+     [
+      1003.2,
+      984.6
+     ],
+     [
+      970.6,
+      671.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Quai dell'Alba",
+   "descrizione": "Il molo dell'alba.",
+   "poligoni": [
+    [
+     [
+      811.3,
+      1436.5
+     ],
+     [
+      624.1,
+      1523.5
+     ],
+     [
+      318.8,
+      1068.7
+     ],
+     [
+      538.3,
+      924.1
+     ],
+     [
+      728.3,
+      962.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Moldovest",
+   "descrizione": "Il molo ovest.",
+   "poligoni": [
+    [
+     [
+      1003.2,
+      984.6
+     ],
+     [
+      728.3,
+      962.0
+     ],
+     [
+      538.3,
+      924.1
+     ],
+     [
+      388.4,
+      663.9
+     ],
+     [
+      920.4,
+      388.4
+     ],
+     [
+      970.6,
+      671.1
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

@@ -1,0 +1,139 @@
+{
+ "versione": 1,
+ "nome": "Goldfeld",
+ "abitanti": "700 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Goldfeld.webp",
+  "larghezza": 2759,
+  "altezza": 2323
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Goldfeld&population=700&size=11&seed=6389366960377&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Marktplatz",
+   "descrizione": "La piazza del mercato del grano.",
+   "poligoni": [
+    [
+     [
+      366.9,
+      1280.1
+     ],
+     [
+      428.3,
+      1097.9
+     ],
+     [
+      765.6,
+      1002.8
+     ],
+     [
+      965.6,
+      796.8
+     ],
+     [
+      843.8,
+      650.0
+     ],
+     [
+      1377.8,
+      495.8
+     ],
+     [
+      1578.6,
+      768.3
+     ],
+     [
+      1807.9,
+      1034.3
+     ],
+     [
+      1596.8,
+      1113.9
+     ],
+     [
+      1896.3,
+      1381.4
+     ],
+     [
+      2213.6,
+      1643.7
+     ],
+     [
+      1926.9,
+      2098.0
+     ],
+     [
+      1457.9,
+      1894.7
+     ],
+     [
+      1214.0,
+      1545.7
+     ],
+     [
+      1075.5,
+      1599.3
+     ],
+     [
+      905.2,
+      1710.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Quartiere Tiefental",
+   "descrizione": "Le case nella valle.",
+   "poligoni": [
+    [
+     [
+      1578.6,
+      768.3
+     ],
+     [
+      1377.8,
+      495.8
+     ],
+     [
+      1367.2,
+      274.6
+     ],
+     [
+      1876.7,
+      194.7
+     ],
+     [
+      1973.4,
+      428.3
+     ],
+     [
+      2314.4,
+      534.8
+     ],
+     [
+      2428.8,
+      1037.9
+     ],
+     [
+      2213.6,
+      1643.7
+     ],
+     [
+      1896.3,
+      1381.4
+     ],
+     [
+      1596.8,
+      1113.9
+     ],
+     [
+      1807.9,
+      1034.3
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

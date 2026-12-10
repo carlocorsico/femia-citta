@@ -1,0 +1,127 @@
+{
+ "versione": 1,
+ "nome": "Yaylakoz",
+ "abitanti": "250 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Yaylakoz.webp",
+  "larghezza": 2167,
+  "altezza": 2086
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Yaylakoz&population=250&size=8&seed=6389366960400&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Pascoli Alti",
+   "descrizione": "Le case dei pastori sui prati d'alta quota.",
+   "poligoni": [
+    [
+     [
+      873.3,
+      954.1
+     ],
+     [
+      1159.9,
+      780.2
+     ],
+     [
+      1468.2,
+      627.3
+     ],
+     [
+      1461.0,
+      858.4
+     ],
+     [
+      1694.8,
+      1134.2
+     ],
+     [
+      2039.5,
+      1063.6
+     ],
+     [
+      1745.7,
+      1613.1
+     ],
+     [
+      1425.6,
+      1231.3
+     ],
+     [
+      1206.1,
+      1249.7
+     ],
+     [
+      1004.2,
+      1192.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Gradoni del Vento",
+   "descrizione": "Case a terrazze scavate nel pendio, battute dal vento.",
+   "poligoni": [
+    [
+     [
+      371.0,
+      1057.1
+     ],
+     [
+      699.6,
+      772.1
+     ],
+     [
+      499.6,
+      641.5
+     ],
+     [
+      953.1,
+      371.0
+     ],
+     [
+      1526.3,
+      344.6
+     ],
+     [
+      1468.2,
+      627.3
+     ],
+     [
+      1159.9,
+      780.2
+     ],
+     [
+      873.3,
+      954.1
+     ],
+     [
+      1004.2,
+      1192.1
+     ],
+     [
+      1206.1,
+      1249.7
+     ],
+     [
+      1425.6,
+      1231.3
+     ],
+     [
+      1069.4,
+      1714.5
+     ],
+     [
+      794.8,
+      1336.4
+     ],
+     [
+      618.8,
+      1426.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

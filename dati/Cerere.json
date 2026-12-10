@@ -1,0 +1,419 @@
+{
+ "versione": 1,
+ "nome": "Cerere",
+ "abitanti": "6.000 abitanti",
+ "descrizione": "Situata a sud del Regno Solare, Cerere è considerata la porta verso l'emisfero meridionale. Per secoli fu il punto di partenza delle grandi spedizioni esplorative finanziate dalla corona e ancora oggi conserva una forte identità marinara.\n\nLa sua città principale domina una vasta baia naturale da cui partono navi mercantili, baleniere e spedizioni scientifiche dirette verso le regioni più remote del mondo. Molte delle mappe moderne di Femia vennero realizzate proprio da navigatori partiti da Cerere.\n\nL'isola ospita numerosi fari, osservatori astronomici e accademie nautiche. Le sue taverne sono frequentate da marinai veterani, cartografi e avventurieri che si preparano ad affrontare viaggi verso terre ancora poco conosciute.\n\nNonostante la presenza costante del mare, l'interno dell'isola è sorprendentemente fertile. Vigneti, agrumeti e uliveti ricoprono gran parte delle colline, contribuendo a rendere Cerere una delle regioni più prospere del Regno Solare.\n\nMolti abitanti amano definirsi \"più vicini all'orizzonte che alla terraferma\", e forse nessun altro luogo di Femia incarna altrettanto bene il desiderio umano di esplorare ciò che si trova oltre il confine delle mappe.",
+ "immagine": {
+  "file": "img/Cerere.webp",
+  "larghezza": 3000,
+  "altezza": 2089
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Cerere&population=6000&size=26&seed=6389366960317&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural&sea=0.53",
+ "quartieri": [
+  {
+   "nome": "Fonte Nera",
+   "descrizione": "Una fonte dall'acqua scura e ferrosa che, secondo i locali, allunga la vita.",
+   "poligoni": [
+    [
+     [
+      1044.7,
+      438.1
+     ],
+     [
+      1096.6,
+      357.9
+     ],
+     [
+      1165.4,
+      355.0
+     ],
+     [
+      1187.6,
+      468.5
+     ],
+     [
+      1137.0,
+      535.6
+     ],
+     [
+      1081.9,
+      442.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Moli di Levante",
+   "descrizione": "I moli orientali, dove attraccano le navi del Regno.",
+   "poligoni": [
+    [
+     [
+      1187.6,
+      468.5
+     ],
+     [
+      1165.4,
+      355.0
+     ],
+     [
+      1228.3,
+      386.4
+     ],
+     [
+      1303.8,
+      439.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Moli della Notte",
+   "descrizione": "I moli dove le navi scaricano dopo il tramonto, lontano dagli occhi dei doganieri.",
+   "poligoni": [
+    [
+     [
+      1081.9,
+      442.2
+     ],
+     [
+      1137.0,
+      535.6
+     ],
+     [
+      1110.5,
+      631.0
+     ],
+     [
+      1013.2,
+      556.0
+     ],
+     [
+      1044.7,
+      438.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rione d'Ambra",
+   "descrizione": "Il rione delle case dai tetti color ambra, abitato da pescatori di perle e mercanti di conchiglie.",
+   "poligoni": [
+    [
+     [
+      766.7,
+      934.9
+     ],
+     [
+      825.2,
+      811.2
+     ],
+     [
+      888.8,
+      711.5
+     ],
+     [
+      964.5,
+      631.9
+     ],
+     [
+      1013.2,
+      556.0
+     ],
+     [
+      1110.5,
+      631.0
+     ],
+     [
+      1137.0,
+      535.6
+     ],
+     [
+      1187.6,
+      468.5
+     ],
+     [
+      1303.8,
+      439.7
+     ],
+     [
+      1432.5,
+      469.0
+     ],
+     [
+      1629.7,
+      459.4
+     ],
+     [
+      1869.3,
+      421.3
+     ],
+     [
+      2003.6,
+      620.8
+     ],
+     [
+      1749.8,
+      845.8
+     ],
+     [
+      1549.4,
+      895.8
+     ],
+     [
+      1381.7,
+      955.5
+     ],
+     [
+      1180.4,
+      1118.6
+     ],
+     [
+      1019.2,
+      1025.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Lato della Chiesa",
+   "descrizione": "Il quartiere attorno alla chiesa dei marinai, piena di ex voto.",
+   "poligoni": [
+    [
+     [
+      638.7,
+      1019.7
+     ],
+     [
+      766.7,
+      934.9
+     ],
+     [
+      1019.2,
+      1025.3
+     ],
+     [
+      1180.4,
+      1118.6
+     ],
+     [
+      1381.7,
+      955.5
+     ],
+     [
+      1549.4,
+      895.8
+     ],
+     [
+      1749.8,
+      845.8
+     ],
+     [
+      2003.6,
+      620.8
+     ],
+     [
+      2249.7,
+      803.8
+     ],
+     [
+      2196.1,
+      968.9
+     ],
+     [
+      2142.4,
+      1134.0
+     ],
+     [
+      2016.0,
+      1298.2
+     ],
+     [
+      1827.6,
+      1408.2
+     ],
+     [
+      1624.5,
+      1453.3
+     ],
+     [
+      1433.2,
+      1461.2
+     ],
+     [
+      1250.8,
+      1463.5
+     ],
+     [
+      1063.9,
+      1468.7
+     ],
+     [
+      850.4,
+      1444.4
+     ],
+     [
+      949.5,
+      1225.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Bosco delle Tempeste",
+   "descrizione": "Un bosco di pini piegati dal vento sulla punta dell'isola.",
+   "poligoni": [
+    [
+     [
+      638.7,
+      1019.7
+     ],
+     [
+      949.5,
+      1225.1
+     ],
+     [
+      850.4,
+      1444.4
+     ],
+     [
+      637.0,
+      1420.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Borgata degli Spiriti",
+   "descrizione": "Borgata isolata dove si tengono strani riti nelle notti senza luna.",
+   "poligoni": [
+    [
+     [
+      637.0,
+      1420.1
+     ],
+     [
+      850.4,
+      1444.4
+     ],
+     [
+      1063.9,
+      1468.7
+     ],
+     [
+      920.5,
+      1732.0
+     ],
+     [
+      854.4,
+      1904.9
+     ],
+     [
+      678.6,
+      2070.6
+     ],
+     [
+      647.6,
+      1825.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Santuario della Perla",
+   "descrizione": "Il santuario dei pescatori di perle, dedicato ad Aqua.",
+   "poligoni": [
+    [
+     [
+      638.7,
+      1019.7
+     ],
+     [
+      637.0,
+      1420.1
+     ],
+     [
+      431.5,
+      1303.9
+     ],
+     [
+      257.3,
+      1119.5
+     ],
+     [
+      450.6,
+      1048.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta del Faro",
+   "descrizione": "La porta verso il faro e l'osservatorio.",
+   "poligoni": [
+    [
+     [
+      2003.6,
+      620.8
+     ],
+     [
+      1869.3,
+      421.3
+     ],
+     [
+      2083.4,
+      352.8
+     ],
+     [
+      2289.7,
+      331.2
+     ],
+     [
+      2522.8,
+      289.3
+     ],
+     [
+      2432.5,
+      494.3
+     ],
+     [
+      2658.2,
+      764.7
+     ],
+     [
+      2862.5,
+      1335.2
+     ],
+     [
+      2537.8,
+      1130.8
+     ],
+     [
+      2142.4,
+      1134.0
+     ],
+     [
+      2196.1,
+      968.9
+     ],
+     [
+      2249.7,
+      803.8
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Santuario della Perla",
+   "icona": "🐚",
+   "immagine": "",
+   "quartiere": "Santuario della Perla",
+   "descrizione": "Il santuario dei pescatori di perle, dedicato ad Aqua.",
+   "posizione": [
+    431.0,
+    1239.0
+   ]
+  }
+ ]
+}

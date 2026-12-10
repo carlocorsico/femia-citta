@@ -1,0 +1,433 @@
+{
+ "versione": 1,
+ "nome": "Ureen",
+ "abitanti": "12.000 abitanti",
+ "descrizione": "Parte della Regione di Roochia\n\nSorella di Veni e custode delle vie meridionali, Ureen sorge lungo una delle principali rotte commerciali che collegano Govie alla capitale Soleil. È una cittadina rurale ma fortificata, costruita in pietra e legno, con mura basse che proteggono più l’orgoglio dei suoi abitanti che la loro sicurezza reale.\n\nCentro di passaggio e di incontro, Ureen vive del continuo andare e venire di carovane, pellegrini e viaggiatori. Le sue locande sono famose per l’ospitalità e per la birra scura del Mulino Rosso, prodotta con cereali locali e spezie importate dall'est. Ogni settimana, il grande mercato di Ureen anima la piazza centrale: mercanti e contadini vendono bestiame, stoffe e prodotti delle campagne, mentre menestrelli e ciarlatani offrono intrattenimento ai passanti.\n\nSebbene priva della grandiosità delle grandi città del Regno Solare, Ureen conserva una dignità fiera e un ritmo di vita tutto suo. È governata da uno sceriffo locale, che amministra la giustizia dal vecchio Palazzo del Ponte, affacciato sul fiume che attraversa la città. Intorno alle mura si estendono campi fertili e villaggi minori che la riforniscono di grano, latte e lana, mantenendo vivo quel fragile equilibrio tra civiltà e campagna che da sempre la definisce.",
+ "immagine": {
+  "file": "img/Ureen.webp",
+  "larghezza": 2510,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Ureen&population=12000&size=33&seed=6389366960323&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Piazza del Mercato",
+   "descrizione": "Ogni settimana il grande mercato di Ureen anima la piazza: bestiame, stoffe e prodotti delle campagne, menestrelli e ciarlatani.",
+   "poligoni": [
+    [
+     [
+      642.1,
+      2000.8
+     ],
+     [
+      872.4,
+      1657.1
+     ],
+     [
+      1124.5,
+      1860.2
+     ],
+     [
+      1159.1,
+      1722.0
+     ],
+     [
+      1175.8,
+      1598.5
+     ],
+     [
+      993.0,
+      1562.2
+     ],
+     [
+      1089.1,
+      1349.8
+     ],
+     [
+      1243.2,
+      1308.6
+     ],
+     [
+      1221.1,
+      1231.3
+     ],
+     [
+      1355.8,
+      1296.4
+     ],
+     [
+      1485.2,
+      1415.3
+     ],
+     [
+      1607.2,
+      1423.9
+     ],
+     [
+      1697.8,
+      1253.4
+     ],
+     [
+      1826.7,
+      1115.0
+     ],
+     [
+      1993.4,
+      1008.0
+     ],
+     [
+      2051.6,
+      1219.9
+     ],
+     [
+      2046.0,
+      1431.8
+     ],
+     [
+      2009.8,
+      1621.4
+     ],
+     [
+      1931.0,
+      1755.6
+     ],
+     [
+      1852.2,
+      1889.7
+     ],
+     [
+      1718.6,
+      1968.5
+     ],
+     [
+      1573.0,
+      2050.8
+     ],
+     [
+      1427.4,
+      2133.1
+     ],
+     [
+      1243.1,
+      2235.2
+     ],
+     [
+      1022.1,
+      2206.5
+     ],
+     [
+      801.1,
+      2177.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Palazzo del Ponte",
+   "descrizione": "Il vecchio palazzo affacciato sul fiume da cui lo sceriffo amministra la giustizia.",
+   "poligoni": [
+    [
+     [
+      461.6,
+      1448.9
+     ],
+     [
+      468.1,
+      1272.9
+     ],
+     [
+      504.9,
+      1101.9
+     ],
+     [
+      594.4,
+      953.7
+     ],
+     [
+      744.2,
+      828.2
+     ],
+     [
+      932.7,
+      723.6
+     ],
+     [
+      1131.5,
+      658.5
+     ],
+     [
+      1322.1,
+      660.2
+     ],
+     [
+      1512.7,
+      661.8
+     ],
+     [
+      1694.1,
+      717.6
+     ],
+     [
+      1863.8,
+      831.1
+     ],
+     [
+      1993.4,
+      1008.0
+     ],
+     [
+      1826.7,
+      1115.0
+     ],
+     [
+      1697.8,
+      1253.4
+     ],
+     [
+      1607.2,
+      1423.9
+     ],
+     [
+      1485.2,
+      1415.3
+     ],
+     [
+      1355.8,
+      1296.4
+     ],
+     [
+      1221.1,
+      1231.3
+     ],
+     [
+      1243.2,
+      1308.6
+     ],
+     [
+      1089.1,
+      1349.8
+     ],
+     [
+      993.0,
+      1562.2
+     ],
+     [
+      1175.8,
+      1598.5
+     ],
+     [
+      1159.1,
+      1722.0
+     ],
+     [
+      1124.5,
+      1860.2
+     ],
+     [
+      872.4,
+      1657.1
+     ],
+     [
+      642.1,
+      2000.8
+     ],
+     [
+      539.3,
+      1803.2
+     ],
+     [
+      481.5,
+      1621.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Il Verde",
+   "descrizione": "Il parco dove sorgeva l'antico mulino fortificato attorno al quale nacque Ureen. Oggi è stato demolito: ne restano le fondamenta tra l'erba, un laghetto e i salici.",
+   "poligoni": [
+    [
+     [
+      1382.1,
+      1015.6
+     ],
+     [
+      1144.6,
+      1039.3
+     ],
+     [
+      1168.4,
+      922.1
+     ],
+     [
+      1244.5,
+      794.2
+     ],
+     [
+      1406.3,
+      915.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Fiera Azzurra",
+   "descrizione": "La piazza della fiera mensile, così chiamata per le tende azzurre dei mercanti.",
+   "poligoni": [
+    [
+     [
+      1131.5,
+      658.5
+     ],
+     [
+      1211.9,
+      282.4
+     ],
+     [
+      1391.3,
+      214.5
+     ],
+     [
+      1512.7,
+      661.8
+     ],
+     [
+      1322.1,
+      660.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "L'Arco",
+   "descrizione": "Quartiere attorno al grande arco di pietra che segna l'ingresso alla città.",
+   "poligoni": [
+    [
+     [
+      1243.1,
+      2235.2
+     ],
+     [
+      1427.4,
+      2133.1
+     ],
+     [
+      1573.0,
+      2050.8
+     ],
+     [
+      1718.6,
+      1968.5
+     ],
+     [
+      1757.9,
+      2261.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Ureen di Sotto",
+   "descrizione": "Il quartiere basso lungo il fiume, di pescatori, conciatori e birrai.",
+   "poligoni": [
+    [
+     [
+      669.2,
+      2706.2
+     ],
+     [
+      801.1,
+      2177.8
+     ],
+     [
+      1022.1,
+      2206.5
+     ],
+     [
+      1243.1,
+      2235.2
+     ],
+     [
+      1459.7,
+      2664.1
+     ],
+     [
+      1027.8,
+      2851.9
+     ],
+     [
+      1027.4,
+      2559.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Baracche d'Oriente",
+   "descrizione": "Le baracche lungo la strada est, verso il Mulino Rosso.",
+   "poligoni": [
+    [
+     [
+      1852.2,
+      1889.7
+     ],
+     [
+      1931.0,
+      1755.6
+     ],
+     [
+      2009.8,
+      1621.4
+     ],
+     [
+      2359.5,
+      1676.9
+     ],
+     [
+      2370.6,
+      2029.0
+     ],
+     [
+      2128.7,
+      1915.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Palazzo del Ponte",
+   "icona": "🏛",
+   "immagine": "",
+   "quartiere": "Palazzo del Ponte",
+   "descrizione": "Il vecchio palazzo affacciato sul fiume da cui lo sceriffo amministra la giustizia.",
+   "posizione": [
+    769.0,
+    1219.0
+   ]
+  },
+  {
+   "nome": "Piazza del Mercato",
+   "icona": "🛒",
+   "immagine": "",
+   "quartiere": "Piazza del Mercato",
+   "descrizione": "Ogni settimana il grande mercato di Ureen anima la piazza: bestiame, stoffe e prodotti delle campagne, menestrelli e ciarlatani.",
+   "posizione": [
+    1481.0,
+    1795.0
+   ]
+  },
+  {
+   "nome": "Fiera Azzurra",
+   "icona": "🎪",
+   "immagine": "",
+   "quartiere": "Fiera Azzurra",
+   "descrizione": "La fiera mensile sotto le tende azzurre, dove arrivano mercanti da tutto il Regno.",
+   "posizione": [
+    1386.0,
+    570.0
+   ]
+  }
+ ]
+}

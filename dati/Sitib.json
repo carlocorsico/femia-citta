@@ -1,0 +1,399 @@
+{
+ "versione": 1,
+ "nome": "Sitib",
+ "abitanti": "4.500 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Sitib.webp",
+  "larghezza": 3000,
+  "altezza": 2778
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Sitib&population=4500&size=23&seed=6389366960333&river=0&coast=0&farms=1&citadel=1&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Vie degli Spiriti",
+   "descrizione": "Vie strette dove la magia della foresta fa muovere le ombre da sole.",
+   "poligoni": [
+    [
+     [
+      1161.2,
+      2074.8
+     ],
+     [
+      1325.5,
+      1890.7
+     ],
+     [
+      1460.9,
+      1714.5
+     ],
+     [
+      1552.2,
+      1538.0
+     ],
+     [
+      1610.0,
+      1352.9
+     ],
+     [
+      1801.4,
+      1123.2
+     ],
+     [
+      1750.4,
+      1011.6
+     ],
+     [
+      1710.3,
+      876.5
+     ],
+     [
+      1945.4,
+      796.1
+     ],
+     [
+      2116.3,
+      668.3
+     ],
+     [
+      2292.0,
+      807.0
+     ],
+     [
+      2444.8,
+      977.8
+     ],
+     [
+      2113.1,
+      1060.4
+     ],
+     [
+      2038.1,
+      1184.3
+     ],
+     [
+      2142.2,
+      1407.6
+     ],
+     [
+      1996.9,
+      1528.0
+     ],
+     [
+      1917.7,
+      1426.9
+     ],
+     [
+      1798.1,
+      1483.7
+     ],
+     [
+      1800.0,
+      1632.6
+     ],
+     [
+      1815.9,
+      1849.6
+     ],
+     [
+      1832.3,
+      2165.1
+     ],
+     [
+      1567.7,
+      2237.7
+     ],
+     [
+      1352.7,
+      2211.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Colle Rosso",
+   "descrizione": "Colle di terra rossa con le case dei notabili.",
+   "poligoni": [
+    [
+     [
+      2142.2,
+      1407.6
+     ],
+     [
+      2038.1,
+      1184.3
+     ],
+     [
+      2113.1,
+      1060.4
+     ],
+     [
+      2444.8,
+      977.8
+     ],
+     [
+      2361.1,
+      1401.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Quartiere della Rocca",
+   "descrizione": "La rocca imperiale che sorveglia l'ingresso della foresta magica.",
+   "poligoni": [
+    [
+     [
+      1798.1,
+      1483.7
+     ],
+     [
+      1917.7,
+      1426.9
+     ],
+     [
+      1996.9,
+      1528.0
+     ],
+     [
+      2142.2,
+      1407.6
+     ],
+     [
+      2361.1,
+      1401.4
+     ],
+     [
+      2444.8,
+      977.8
+     ],
+     [
+      2571.4,
+      1193.6
+     ],
+     [
+      2645.6,
+      1460.2
+     ],
+     [
+      2647.5,
+      1729.7
+     ],
+     [
+      2592.4,
+      1982.7
+     ],
+     [
+      2526.1,
+      2351.6
+     ],
+     [
+      2201.6,
+      2379.3
+     ],
+     [
+      2101.2,
+      2101.4
+     ],
+     [
+      1832.3,
+      2165.1
+     ],
+     [
+      1815.9,
+      1849.6
+     ],
+     [
+      1800.0,
+      1632.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Tempio del Sale",
+   "descrizione": "Tempio dove si benedice il sale usato contro le creature della foresta.",
+   "poligoni": [
+    [
+     [
+      823.3,
+      1449.3
+     ],
+     [
+      879.3,
+      1280.1
+     ],
+     [
+      1010.5,
+      1120.8
+     ],
+     [
+      1148.3,
+      930.8
+     ],
+     [
+      1681.8,
+      725.6
+     ],
+     [
+      1710.3,
+      876.5
+     ],
+     [
+      1750.4,
+      1011.6
+     ],
+     [
+      1801.4,
+      1123.2
+     ],
+     [
+      1610.0,
+      1352.9
+     ],
+     [
+      1552.2,
+      1538.0
+     ],
+     [
+      1460.9,
+      1714.5
+     ],
+     [
+      1325.5,
+      1890.7
+     ],
+     [
+      1161.2,
+      2074.8
+     ],
+     [
+      992.7,
+      1872.6
+     ],
+     [
+      908.0,
+      1660.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Nera",
+   "descrizione": "La porta verso la foresta, sempre sorvegliata.",
+   "poligoni": [
+    [
+     [
+      1148.3,
+      930.8
+     ],
+     [
+      1276.8,
+      724.8
+     ],
+     [
+      1444.4,
+      574.5
+     ],
+     [
+      1786.0,
+      146.0
+     ],
+     [
+      1906.0,
+      569.2
+     ],
+     [
+      2116.3,
+      668.3
+     ],
+     [
+      1945.4,
+      796.1
+     ],
+     [
+      1710.3,
+      876.5
+     ],
+     [
+      1681.8,
+      725.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Punta dei Fuochi Fatui",
+   "descrizione": "Quartiere ai margini della palude, illuminato di notte da fuochi fatui.",
+   "poligoni": [
+    [
+     [
+      1567.7,
+      2237.7
+     ],
+     [
+      1832.3,
+      2165.1
+     ],
+     [
+      2101.2,
+      2101.4
+     ],
+     [
+      2201.6,
+      2379.3
+     ],
+     [
+      2001.9,
+      2480.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Roccia Bianca",
+   "descrizione": "Una roccia bianca dove si riuniscono i cacciatori prima di partire a caccia delle bestie e delle aberrazioni della foresta magica: qui si dividono le squadre, si affilano le armi e si lascia un'offerta di sale per tornare vivi.",
+   "poligoni": [
+    [
+     [
+      121.2,
+      1850.6
+     ],
+     [
+      443.5,
+      1730.0
+     ],
+     [
+      823.3,
+      1449.3
+     ],
+     [
+      908.0,
+      1660.9
+     ],
+     [
+      992.7,
+      1872.6
+     ],
+     [
+      588.8,
+      2192.9
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Tempio del Sale",
+   "icona": "🧂",
+   "immagine": "",
+   "quartiere": "Tempio del Sale",
+   "descrizione": "Il tempio dove si benedice il sale contro le creature della foresta magica.",
+   "posizione": [
+    1134.0,
+    1503.0
+   ]
+  }
+ ]
+}

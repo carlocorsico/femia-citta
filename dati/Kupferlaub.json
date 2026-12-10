@@ -1,0 +1,87 @@
+{
+ "versione": 1,
+ "nome": "Kupferlaub",
+ "abitanti": "300 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Kupferlaub.webp",
+  "larghezza": 2689,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Kupferlaub&population=300&size=8&seed=6389366960382&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Kupfermarkt",
+   "descrizione": "Il mercato del rame.",
+   "poligoni": [
+    [
+     [
+      1047.7,
+      567.3
+     ],
+     [
+      1481.2,
+      447.7
+     ],
+     [
+      1907.6,
+      427.8
+     ],
+     [
+      2065.9,
+      761.3
+     ],
+     [
+      2281.3,
+      589.3
+     ],
+     [
+      2217.2,
+      1051.5
+     ],
+     [
+      1905.6,
+      1396.3
+     ],
+     [
+      1614.3,
+      1673.8
+     ],
+     [
+      1379.5,
+      1333.6
+     ],
+     [
+      1218.1,
+      920.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Brughiera Heide",
+   "descrizione": "La brughiera.",
+   "poligoni": [
+    [
+     [
+      1379.5,
+      1333.6
+     ],
+     [
+      1185.7,
+      1507.3
+     ],
+     [
+      979.6,
+      1083.5
+     ],
+     [
+      1218.1,
+      920.8
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

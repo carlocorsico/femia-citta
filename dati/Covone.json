@@ -1,0 +1,135 @@
+{
+ "versione": 1,
+ "nome": "Covone",
+ "abitanti": "500 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Covone.webp",
+  "larghezza": 2231,
+  "altezza": 2544
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Covone&population=500&size=10&seed=6389366960379&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Covone",
+   "descrizione": "Villaggio di contadini e covoni.",
+   "poligoni": [
+    [
+     [
+      402.0,
+      633.5
+     ],
+     [
+      850.8,
+      391.1
+     ],
+     [
+      924.0,
+      728.0
+     ],
+     [
+      949.5,
+      1031.1
+     ],
+     [
+      1311.5,
+      1157.3
+     ],
+     [
+      1669.3,
+      1295.4
+     ],
+     [
+      1434.9,
+      1401.8
+     ],
+     [
+      1697.4,
+      1789.7
+     ],
+     [
+      1362.0,
+      2182.9
+     ],
+     [
+      1039.8,
+      2136.7
+     ],
+     [
+      1036.8,
+      1813.6
+     ],
+     [
+      803.3,
+      1475.0
+     ],
+     [
+      604.5,
+      1552.2
+     ],
+     [
+      407.5,
+      1217.4
+     ],
+     [
+      630.6,
+      1028.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Mulini",
+   "descrizione": "Ce ne sono tanti, ed è normale: molti contadini dei dintorni vengono qui a macinare il proprio grano.",
+   "poligoni": [
+    [
+     [
+      850.8,
+      391.1
+     ],
+     [
+      1449.9,
+      407.5
+     ],
+     [
+      1538.0,
+      557.8
+     ],
+     [
+      1866.1,
+      667.3
+     ],
+     [
+      1948.5,
+      1221.6
+     ],
+     [
+      1697.4,
+      1789.7
+     ],
+     [
+      1434.9,
+      1401.8
+     ],
+     [
+      1669.3,
+      1295.4
+     ],
+     [
+      1311.5,
+      1157.3
+     ],
+     [
+      949.5,
+      1031.1
+     ],
+     [
+      924.0,
+      728.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

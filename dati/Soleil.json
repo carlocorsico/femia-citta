@@ -1,0 +1,729 @@
+{
+ "versione": 1,
+ "nome": "Soleil",
+ "abitanti": "100.000 abitanti",
+ "descrizione": "Capitale del Regno Solare e capoluogo della Regione di Aura\n\nUna città immensa che ospita quasi 100.000 cittadini tra nobili, mercanti, artigiani e viaggiatori. Le sue imponenti mura di pietra cingono e difendono la Città Alta, dove risiedono il Re e le casate nobiliari più antiche del regno.\n\nAttorno alla Città Alta si estende un dedalo di vie e piazze dove vive la popolazione comune, tra mercati affollati, botteghe di ogni tipo, taverne ridenti e piazze animate da spettacoli, banditori e pellegrini.\n\nSoleil non è solo capitale amministrativa e religiosa: è anche cuore commerciale e culturale. Ogni giorno, tra le sue mura, si incrociano lingue, spezie, monete e racconti provenienti da ogni angolo di Femia.",
+ "immagine": {
+  "file": "img/Soleil.webp",
+  "larghezza": 3522,
+  "altezza": 4762
+ },
+ "watabou": "",
+ "quartieri": [
+  {
+   "nome": "Val Candela",
+   "descrizione": "Il quartiere più prestigioso della Città Alta, noto per le vie lastricate in pietra chiara e i palazzi affacciati su terrazze luminose. Val Candela non è un distretto nobiliare in senso formale, ma nei fatti ospita i mercanti più ricchi, i banchieri e i casati minori che orbitano attorno alla corte. Le dimore sono ornate da logge, giardini pensili e vetrate dorate che catturano ogni raggio di sole. Le strade sono costantemente pattugliate e illuminate da lanterne arcane che non si spengono mai. È qui che si trattano gli affari più importanti della città e si stringono gli accordi che influenzano l'intero regno.",
+   "poligoni": [
+    [
+     [
+      1408.0,
+      1432.0
+     ],
+     [
+      1728.0,
+      1408.0
+     ],
+     [
+      1728.0,
+      1680.0
+     ],
+     [
+      1880.0,
+      1880.0
+     ],
+     [
+      2000.0,
+      1880.0
+     ],
+     [
+      2240.0,
+      1840.0
+     ],
+     [
+      2340.0,
+      1920.0
+     ],
+     [
+      2360.0,
+      2240.0
+     ],
+     [
+      2240.0,
+      2400.0
+     ],
+     [
+      2080.0,
+      2560.0
+     ],
+     [
+      1880.0,
+      2620.0
+     ],
+     [
+      1680.0,
+      2600.0
+     ],
+     [
+      1520.0,
+      2520.0
+     ],
+     [
+      1460.0,
+      2240.0
+     ],
+     [
+      1420.0,
+      1920.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Ombra Bianca",
+   "descrizione": "Il distretto più esteso della Città Alta, caratterizzato dai celebri tetti dorati che conferiscono a Soleil l’aspetto di un faro visibile da chilometri. Qui vive la popolazione di ceto medio–alto: funzionari, artigiani prestigiosi, studiosi e famiglie benestanti che non appartengono alla nobiltà. Le case sono ordinate, costruite in pietra bianca e legno chiaro, mentre cortili interni e piccole piazze offrono spazi di quiete. L’atmosfera è elegante ma meno pomposa di Val Candela: Ombra Bianca rappresenta il cuore produttivo e affidabile della città alta.",
+   "poligoni": [
+    [
+     [
+      1160.0,
+      1960.0
+     ],
+     [
+      1420.0,
+      1920.0
+     ],
+     [
+      1460.0,
+      2240.0
+     ],
+     [
+      1520.0,
+      2520.0
+     ],
+     [
+      1680.0,
+      2600.0
+     ],
+     [
+      1880.0,
+      2620.0
+     ],
+     [
+      2080.0,
+      2560.0
+     ],
+     [
+      2240.0,
+      2400.0
+     ],
+     [
+      2360.0,
+      2240.0
+     ],
+     [
+      2400.0,
+      2480.0
+     ],
+     [
+      2300.0,
+      2760.0
+     ],
+     [
+      2180.0,
+      3040.0
+     ],
+     [
+      2000.0,
+      3180.0
+     ],
+     [
+      1760.0,
+      3200.0
+     ],
+     [
+      1580.0,
+      3160.0
+     ],
+     [
+      1320.0,
+      3040.0
+     ],
+     [
+      1160.0,
+      2900.0
+     ],
+     [
+      1140.0,
+      2560.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Sant'Ossa",
+   "descrizione": "Il distretto religioso della Città Alta, sede di monasteri, scuole teologiche e istituti liturgici. Sebbene distante dalla grande Cattedrale dei Sei, Sant’Ossa funge da polo formativo per frati, chierici, inquisitori e studiosi dei Sei Dei. Le sue strade sono tranquille, percorse da cortei di novizi e da sacerdoti impegnati in rituali e studi. Le biblioteche sacre e i chiostri ospitano testi antichissimi, mentre i dormitori monastici accolgono fedeli provenienti da tutto il Regno Solare. È un luogo di disciplina, meditazione e rigore spirituale.",
+   "poligoni": [
+    [
+     [
+      960.0,
+      1920.0
+     ],
+     [
+      1160.0,
+      1960.0
+     ],
+     [
+      1140.0,
+      2560.0
+     ],
+     [
+      1160.0,
+      2900.0
+     ],
+     [
+      1080.0,
+      2860.0
+     ],
+     [
+      980.0,
+      2720.0
+     ],
+     [
+      880.0,
+      2400.0
+     ],
+     [
+      872.0,
+      2160.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Viale Occidentale",
+   "descrizione": "Grande arteria che collega Città Alta e Città Bassa, considerata la spina dorsale commerciale di Soleil. Qui si trovano mercati semi-permanenti, botteghe raffinate, bancarelle di artigiani e sedi di numerose gilde cittadine. Tra le più influenti, spiccano la Gilda degli Artigiani e la Gilda degli Avventurieri, che reclutano membri e gestiscono contratti nelle loro sedi lungo il viale. Durante il giorno l’area è affollata di compratori, carretti e fattorini; la sera si anima di musicisti, taverne e lampade appese a corde che illuminano l’intero tratto.  \nIl Viale Occidentale è il punto in cui la vita di Soleil si intreccia davvero: commerci, affari, pettegolezzi e opportunità passano tutti da qui.",
+   "poligoni": [
+    [
+     [
+      1080.0,
+      1640.0
+     ],
+     [
+      1300.0,
+      1480.0
+     ],
+     [
+      1408.0,
+      1440.0
+     ],
+     [
+      1420.0,
+      1920.0
+     ],
+     [
+      1160.0,
+      1960.0
+     ],
+     [
+      960.0,
+      1920.0
+     ],
+     [
+      940.0,
+      1880.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Montefondo",
+   "descrizione": "Il grande quartiere settentrionale di Soleil, dove la densità abitativa cresce e le condizioni diventano più popolari. Qui vivono la maggior parte degli abitanti comuni della capitale: contadini che lavorano nei sobborghi, manovali, soldati semplici, cuochi, facchini e apprendisti di ogni mestiere. La vita è brulicante e rumorosa, i mercati sono affollati e il tono delle conversazioni più ruvido ma sincero. Montefondo rappresenta la quotidianità più autentica di Soleil.",
+   "poligoni": [
+    [
+     [
+      1728.0,
+      1408.0
+     ],
+     [
+      1728.0,
+      480.0
+     ],
+     [
+      2080.0,
+      420.0
+     ],
+     [
+      2400.0,
+      360.0
+     ],
+     [
+      2720.0,
+      400.0
+     ],
+     [
+      3040.0,
+      680.0
+     ],
+     [
+      3200.0,
+      960.0
+     ],
+     [
+      3220.0,
+      1200.0
+     ],
+     [
+      2560.0,
+      1520.0
+     ],
+     [
+      2212.0,
+      1608.0
+     ],
+     [
+      2000.0,
+      1480.0
+     ]
+    ],
+    [
+     [
+      1728.0,
+      1408.0
+     ],
+     [
+      2000.0,
+      1480.0
+     ],
+     [
+      2212.0,
+      1608.0
+     ],
+     [
+      2240.0,
+      1840.0
+     ],
+     [
+      2000.0,
+      1880.0
+     ],
+     [
+      1880.0,
+      1880.0
+     ],
+     [
+      1728.0,
+      1680.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Cuorverde",
+   "descrizione": "Quartiere orientale della capitale, è considerato la zona più agiata della Città Bassa. Pur non possedendo lo sfarzo della Città Alta, ospita artigiani qualificati, funzionari cittadini e mercanti di medio rango. Le strade sono curate, le piazze vivaci e i vicoli animati da taverne, piccole botteghe e case a schiera ben tenute. È un quartiere ordinato, dove la vita scorre tranquilla e la presenza della guardia cittadina è discreta ma costante.",
+   "poligoni": [
+    [
+     [
+      2212.0,
+      1608.0
+     ],
+     [
+      2560.0,
+      1520.0
+     ],
+     [
+      3220.0,
+      1200.0
+     ],
+     [
+      3320.0,
+      1680.0
+     ],
+     [
+      3320.0,
+      1960.0
+     ],
+     [
+      3200.0,
+      2240.0
+     ],
+     [
+      3160.0,
+      2560.0
+     ],
+     [
+      2620.0,
+      2440.0
+     ],
+     [
+      2560.0,
+      2160.0
+     ],
+     [
+      2432.0,
+      1880.0
+     ]
+    ],
+    [
+     [
+      2212.0,
+      1608.0
+     ],
+     [
+      2432.0,
+      1880.0
+     ],
+     [
+      2560.0,
+      2160.0
+     ],
+     [
+      2620.0,
+      2440.0
+     ],
+     [
+      2520.0,
+      2760.0
+     ],
+     [
+      2300.0,
+      2760.0
+     ],
+     [
+      2400.0,
+      2480.0
+     ],
+     [
+      2360.0,
+      2240.0
+     ],
+     [
+      2340.0,
+      1920.0
+     ],
+     [
+      2240.0,
+      1840.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Strada Rossa",
+   "descrizione": "Esteso sul lato sud-est della città, questo quartiere è un ponte tra la vita urbana e le campagne circostanti. Qui si concentrano lavoratori della terra, allevatori, macellai e commercianti di bestiame. Le case sono più sparse e intervallate da granai, stalle e cortili polverosi. All’alba il quartiere si anima di carri carichi di prodotti agricoli diretti ai mercati del Viale Occidentale.",
+   "poligoni": [
+    [
+     [
+      2620.0,
+      2440.0
+     ],
+     [
+      3160.0,
+      2560.0
+     ],
+     [
+      3120.0,
+      2800.0
+     ],
+     [
+      3200.0,
+      3040.0
+     ],
+     [
+      3160.0,
+      3280.0
+     ],
+     [
+      2880.0,
+      3360.0
+     ],
+     [
+      2800.0,
+      3600.0
+     ],
+     [
+      2760.0,
+      4000.0
+     ],
+     [
+      2800.0,
+      4400.0
+     ],
+     [
+      2640.0,
+      4520.0
+     ],
+     [
+      2480.0,
+      4240.0
+     ],
+     [
+      2360.0,
+      3840.0
+     ],
+     [
+      2160.0,
+      3600.0
+     ],
+     [
+      1880.0,
+      3520.0
+     ],
+     [
+      1720.0,
+      3440.0
+     ],
+     [
+      1580.0,
+      3160.0
+     ],
+     [
+      1760.0,
+      3200.0
+     ],
+     [
+      2000.0,
+      3180.0
+     ],
+     [
+      2240.0,
+      3040.0
+     ],
+     [
+      2520.0,
+      2760.0
+     ]
+    ],
+    [
+     [
+      2520.0,
+      2760.0
+     ],
+     [
+      2240.0,
+      3040.0
+     ],
+     [
+      2180.0,
+      3040.0
+     ],
+     [
+      2300.0,
+      2760.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Nuova",
+   "descrizione": "Situata a nord-ovest, Porta Nuova è simile per struttura e popolazione a Porta Cuorverde, ma con un tenore di vita leggermente più modesto. Le abitazioni sono più semplici e le strade meno curate, soprattutto verso il confine meridionale, dove il quartiere si stringe contro il margine della Baraccopoli di Soleil. Nonostante ciò, è una zona operosa, frequentata da piccoli commercianti, garzoni e famiglie di lavoratori.",
+   "poligoni": [
+    [
+     [
+      1728.0,
+      1408.0
+     ],
+     [
+      1728.0,
+      480.0
+     ],
+     [
+      1480.0,
+      560.0
+     ],
+     [
+      1360.0,
+      680.0
+     ],
+     [
+      1200.0,
+      880.0
+     ],
+     [
+      1000.0,
+      1120.0
+     ],
+     [
+      720.0,
+      1320.0
+     ],
+     [
+      520.0,
+      1600.0
+     ],
+     [
+      440.0,
+      1760.0
+     ],
+     [
+      940.0,
+      1880.0
+     ],
+     [
+      1080.0,
+      1640.0
+     ],
+     [
+      1300.0,
+      1480.0
+     ],
+     [
+      1540.0,
+      1408.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Baraccopoli",
+   "descrizione": "All’estremo limite sud-ovest della capitale sorge una vasta baraccopoli, un intricato agglomerato di catapecchie, teli logori e assi riciclate. Qui vive la parte più povera e disperata della popolazione: mendicanti, orfani, lavoratori senza contratto e piccoli criminali trovano rifugio in un luogo dove la legge fatica a essere applicata. La zona è evitata dalla maggior parte dei cittadini, ma rappresenta una realtà inevitabile per una capitale così grande: un’ombra costante sotto la luce dorata del sole.\n \n Capita di imbattersi certe notti nel viale del Mercato Nero di Soleil",
+   "poligoni": [
+    [
+     [
+      440.0,
+      1760.0
+     ],
+     [
+      940.0,
+      1880.0
+     ],
+     [
+      872.0,
+      2160.0
+     ],
+     [
+      880.0,
+      2400.0
+     ],
+     [
+      980.0,
+      2720.0
+     ],
+     [
+      1080.0,
+      2860.0
+     ],
+     [
+      1320.0,
+      3040.0
+     ],
+     [
+      1580.0,
+      3160.0
+     ],
+     [
+      1720.0,
+      3440.0
+     ],
+     [
+      1360.0,
+      3280.0
+     ],
+     [
+      1040.0,
+      3240.0
+     ],
+     [
+      720.0,
+      3120.0
+     ],
+     [
+      400.0,
+      2880.0
+     ],
+     [
+      280.0,
+      2560.0
+     ],
+     [
+      360.0,
+      2240.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Distretto Reale",
+   "descrizione": "A pochi isolati dal Palazzo Reale, nel cuore pulsante della Città Alta, si trova la Base della Guardia Reale, sempre vigile, pronta a difendere il sovrano e le mura della capitale con disciplina e fierezza. Non lontano da lì, la Gilda degli Avventurieri di Soleil accoglie esploratori, mercenari, cacciatori di mostri ed eroi in cerca di gloria, onore o semplicemente d’un ingaggio ben pagato. Attorno alla gilda si sviluppa un quartiere vivace, dove locande prestigiose offrono alloggio agli avventurieri più facoltosi e dove le taverne echeggiano di racconti epici e brindisi roboanti. Le strade acciottolate sono ornate da palazzi nobiliari e residenze\n\ndi ricchi mercanti, testimoni della ricchezza e del fermento che anima la capitale.\n\nNel cuore della città si erge anche la Cattedrale dei Sei, il più grande edificio sacro di tutto il continente. La sua struttura imponente svetta con un campanile che domina il cielo, mentre le sue vetrate colorate diffondono giochi di luce divina all’interno, creando un’atmosfera quasi ultraterrena.",
+   "poligoni": [
+    [
+     [
+      1817.0,
+      1937.0
+     ],
+     [
+      1915.0,
+      2020.0
+     ],
+     [
+      1847.0,
+      2110.0
+     ],
+     [
+      1735.0,
+      2087.0
+     ],
+     [
+      1727.0,
+      2005.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Palazzo Reale",
+   "icona": "🏰",
+   "immagine": "",
+   "quartiere": "Distretto Reale",
+   "descrizione": "Al centro del Distretto Reale si erge il Palazzo Reale di Soleil, un castello luminoso e sontuoso che riflette la luce del sole come fosse fatto d’oro vivo. Le sue torri eleganti e le cupole decorate dominano l’orizzonte, simbolo indiscusso della stabilità e della gloria del Regno Solare. Al suo interno, sale dai soffitti affrescati, arazzi secolari ed antiche statue rendono ogni stanza un tributo all’arte e alla storia del regno, più simile a un museo che a una dimora. Qui risiede Re Jamail Penin, sovrano dal cuore saldo e dallo sguardo severo, noto per la sua intransigenza e il suo profondo amore per la giustizia e la sua terra. Dopo la tragica morte della figlia Celia Penin, il suo animo si è indurito, e molti raccontano che le ombre nei saloni del palazzo siano più scure da allora.",
+   "posizione": [
+    1825.0,
+    2025.0
+   ]
+  },
+  {
+   "nome": "Cattedrale dei Sei",
+   "icona": "⛪",
+   "immagine": "",
+   "quartiere": "Val Candela",
+   "descrizione": "Al vertice spirituale e simbolico del culto si erge la Cattedrale dei Sei, nel cuore di Soleil, la più imponente struttura religiosa del Regno Solare e di tutte le terre di Femia. Rivestita interamente di marmo bianco e scolpita con decori che riprendono i simboli dei Sei Dei, domina la città come una montagna artificiale di luce. I grandi rosoni in vetro battuto, opera dei maestri vetrai di Pluto, proiettano all’interno fasci di luce policroma che danzano sui pavimenti e sulle colonne, trasformando ogni celebrazione in un’esperienza quasi mistica.\n\nAl suo interno, navate altissime sorrette da archi dorati ospitano altari dedicati a ciascuna delle Divinità. Le voci dei cori monastici, addestrati nelle scuole del distretto di Sant'Ossa, si fondono con il suono degli organi a canne arcani, capaci di modulare la Trama e creare armonie che sfiorano il sovrannaturale.\n\nA presiedere i riti è il Vescovo di Soleil, figura rispettata e autorevole ma non infallibile né ritenuta divina.",
+   "posizione": [
+    1690.0,
+    2235.0
+   ]
+  },
+  {
+   "nome": "Mercato Nero di Soleil",
+   "icona": "🕯",
+   "immagine": "",
+   "quartiere": "Baraccopoli",
+   "descrizione": "Nella Baraccopoli di Soleil del margine sud-occidentale si svolge uno dei mercati neri più attivi del Regno Solare. A differenza di molte altre città, qui l’illegalità non è nascosta in sotterranei o retrobottega: si mescola alla vita quotidiana del quartiere, celata appena dietro la facciata dei banconi “regolari”. Di notte, per chi sa dove guardare, i venditori mostrano la loro vera merce: ninnoli e refurtiva, pozioni proibite, oggetti magici trafugati e perfino schiavi acquistati nelle rotte più oscure del continente. Tutto avviene rapidamente, con un linguaggio di cenni e parole in codice, mentre le guardie raramente osano addentrarsi nel cuore del quartiere.\n\nIl mercato nero vero e proprio si estende inoltre nel dedalo di catapecchie che costituisce il viale principale della baraccopoli. Da lì si dirama come una ragnatela, con passerelle di legno instabili, assi gettate tra un tetto e l’altro e corridoi improvvisati che fanno perdere l’orientamento anche ai più esperti.",
+   "posizione": [
+    640.0,
+    2480.0
+   ]
+  },
+  {
+   "nome": "Gilda degli Avventurieri",
+   "icona": "⚔",
+   "immagine": "",
+   "quartiere": "Viale Occidentale",
+   "descrizione": "Sede della Gilda degli Avventurieri di Soleil, lungo il Viale Occidentale: esploratori, mercenari e cacciatori di mostri in cerca d'ingaggio.",
+   "posizione": [
+    1200.0,
+    1788.0
+   ]
+  },
+  {
+   "nome": "Base della Guardia Reale",
+   "icona": "🛡",
+   "immagine": "",
+   "quartiere": "Val Candela",
+   "descrizione": "A pochi isolati dal Palazzo Reale, la base della Guardia Reale: sempre vigile, pronta a difendere il sovrano e le mura della capitale.",
+   "posizione": [
+    1690.0,
+    1910.0
+   ]
+  }
+ ]
+}

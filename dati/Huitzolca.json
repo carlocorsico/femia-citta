@@ -1,0 +1,151 @@
+{
+ "versione": 1,
+ "nome": "Huitzolca",
+ "abitanti": "400 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Huitzolca.webp",
+  "larghezza": 2123,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Huitzolca&population=400&size=9&seed=6389366960392&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Huitzolca",
+   "descrizione": "Il villaggio.",
+   "poligoni": [
+    [
+     [
+      954.8,
+      2092.6
+     ],
+     [
+      1127.3,
+      2067.3
+     ],
+     [
+      1277.0,
+      1988.5
+     ],
+     [
+      1406.9,
+      1882.9
+     ],
+     [
+      1516.6,
+      1758.5
+     ],
+     [
+      1794.5,
+      1821.2
+     ],
+     [
+      1806.9,
+      2184.4
+     ],
+     [
+      1719.4,
+      2533.5
+     ],
+     [
+      1514.2,
+      2536.0
+     ],
+     [
+      1321.5,
+      2404.6
+     ],
+     [
+      1282.5,
+      2476.3
+     ],
+     [
+      1220.0,
+      2614.7
+     ],
+     [
+      983.0,
+      2388.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Punta di Mixtli",
+   "descrizione": "La punta delle nuvole.",
+   "poligoni": [
+    [
+     [
+      983.0,
+      2388.5
+     ],
+     [
+      850.8,
+      2504.2
+     ],
+     [
+      664.3,
+      2156.9
+     ],
+     [
+      755.1,
+      2053.1
+     ],
+     [
+      954.8,
+      2092.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Telai del Cotone",
+   "descrizione": "I telai del cotone.",
+   "poligoni": [
+    [
+     [
+      718.2,
+      1845.3
+     ],
+     [
+      1094.4,
+      1814.1
+     ],
+     [
+      1094.3,
+      1653.3
+     ],
+     [
+      1450.0,
+      1603.0
+     ],
+     [
+      1516.6,
+      1758.5
+     ],
+     [
+      1406.9,
+      1882.9
+     ],
+     [
+      1277.0,
+      1988.5
+     ],
+     [
+      1127.3,
+      2067.3
+     ],
+     [
+      954.8,
+      2092.6
+     ],
+     [
+      755.1,
+      2053.1
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

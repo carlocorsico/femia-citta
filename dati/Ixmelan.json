@@ -1,0 +1,127 @@
+{
+ "versione": 1,
+ "nome": "Ixmelán",
+ "abitanti": "350 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Ixmelan.webp",
+  "larghezza": 2788,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Ixmel%C3%A1n&population=350&size=9&seed=6389366960393&river=1&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Ixmelán",
+   "descrizione": "Il villaggio.",
+   "poligoni": [
+    [
+     [
+      1079.7,
+      1791.6
+     ],
+     [
+      1226.1,
+      1724.3
+     ],
+     [
+      1383.2,
+      1694.0
+     ],
+     [
+      1541.5,
+      1628.1
+     ],
+     [
+      1707.4,
+      1532.0
+     ],
+     [
+      1919.8,
+      1441.3
+     ],
+     [
+      1992.6,
+      1697.1
+     ],
+     [
+      2172.0,
+      1911.1
+     ],
+     [
+      2368.6,
+      1834.2
+     ],
+     [
+      2396.5,
+      2204.0
+     ],
+     [
+      2091.6,
+      2244.8
+     ],
+     [
+      1895.5,
+      2580.5
+     ],
+     [
+      1696.8,
+      2549.3
+     ],
+     [
+      1548.4,
+      2194.1
+     ],
+     [
+      1462.3,
+      2193.9
+     ],
+     [
+      1340.1,
+      2241.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Acqua Chiara",
+   "descrizione": "Il ruscello.",
+   "poligoni": [
+    [
+     [
+      1183.2,
+      1447.2
+     ],
+     [
+      1559.7,
+      1303.9
+     ],
+     [
+      2131.2,
+      1360.5
+     ],
+     [
+      1919.8,
+      1441.3
+     ],
+     [
+      1707.4,
+      1532.0
+     ],
+     [
+      1541.5,
+      1628.1
+     ],
+     [
+      1383.2,
+      1694.0
+     ],
+     [
+      1226.1,
+      1724.3
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

@@ -1,0 +1,95 @@
+{
+ "versione": 1,
+ "nome": "Kesh-Daer",
+ "abitanti": "200 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Kesh-Daer.webp",
+  "larghezza": 2541,
+  "altezza": 2150
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Kesh-Daer&population=200&size=7&seed=6389366960401&river=1&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Kesh-Daer",
+   "descrizione": "Villaggio di pastori del Daer.",
+   "poligoni": [
+    [
+     [
+      999.1,
+      1082.6
+     ],
+     [
+      1382.7,
+      793.6
+     ],
+     [
+      1557.1,
+      991.9
+     ],
+     [
+      2081.1,
+      1072.4
+     ],
+     [
+      2305.5,
+      1001.5
+     ],
+     [
+      2050.3,
+      1448.4
+     ],
+     [
+      1740.3,
+      1743.3
+     ],
+     [
+      1476.2,
+      1375.2
+     ],
+     [
+      1286.5,
+      1459.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Gradini Bassi",
+   "descrizione": "Le case a gradoni.",
+   "poligoni": [
+    [
+     [
+      1182.8,
+      641.2
+     ],
+     [
+      1582.6,
+      407.2
+     ],
+     [
+      2108.7,
+      283.8
+     ],
+     [
+      2133.7,
+      603.2
+     ],
+     [
+      2081.1,
+      1072.4
+     ],
+     [
+      1557.1,
+      991.9
+     ],
+     [
+      1382.7,
+      793.6
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

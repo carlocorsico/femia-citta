@@ -1,0 +1,143 @@
+{
+ "versione": 1,
+ "nome": "Zagara",
+ "abitanti": "650 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Zagara.webp",
+  "larghezza": 2341,
+  "altezza": 2525
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Zagara&population=650&size=11&seed=6389366960380&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural&sea=1.03",
+ "quartieri": [
+  {
+   "nome": "Zagara",
+   "descrizione": "Villaggio di pescatori tra gli aranci.",
+   "poligoni": [
+    [
+     [
+      536.9,
+      680.2
+     ],
+     [
+      982.7,
+      405.6
+     ],
+     [
+      1464.1,
+      265.8
+     ],
+     [
+      1625.5,
+      709.9
+     ],
+     [
+      1409.3,
+      931.8
+     ],
+     [
+      1401.9,
+      1128.7
+     ],
+     [
+      1305.9,
+      1281.4
+     ],
+     [
+      1123.8,
+      1304.7
+     ],
+     [
+      919.7,
+      1133.1
+     ],
+     [
+      730.8,
+      811.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Scalinata del Pozzo Rosso",
+   "descrizione": "Scalinata verso il pozzo.",
+   "poligoni": [
+    [
+     [
+      405.6,
+      1097.5
+     ],
+     [
+      730.8,
+      811.1
+     ],
+     [
+      919.7,
+      1133.1
+     ],
+     [
+      1123.8,
+      1304.7
+     ],
+     [
+      1305.9,
+      1281.4
+     ],
+     [
+      1401.9,
+      1128.7
+     ],
+     [
+      1409.3,
+      931.8
+     ],
+     [
+      1625.5,
+      709.9
+     ],
+     [
+      1888.9,
+      513.8
+     ],
+     [
+      1918.7,
+      1053.0
+     ],
+     [
+      2067.2,
+      1188.8
+     ],
+     [
+      1935.0,
+      1628.2
+     ],
+     [
+      1721.0,
+      1678.9
+     ],
+     [
+      1458.3,
+      2020.7
+     ],
+     [
+      1125.3,
+      1967.7
+     ],
+     [
+      869.0,
+      2119.2
+     ],
+     [
+      454.2,
+      1813.8
+     ],
+     [
+      638.0,
+      1465.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

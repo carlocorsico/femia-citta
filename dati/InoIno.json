@@ -1,0 +1,143 @@
+{
+ "versione": 1,
+ "nome": "InoIno",
+ "abitanti": "256 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/InoIno.webp",
+  "larghezza": 2423,
+  "altezza": 1932
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=InoIno&population=256&size=8&seed=6389366960338&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "InoIno",
+   "descrizione": "Il villaggio ai margini del deserto dove fu ritrovato il Taccuino dell'Eroe.",
+   "poligoni": [
+    [
+     [
+      848.9,
+      1036.2
+     ],
+     [
+      932.3,
+      838.3
+     ],
+     [
+      1018.6,
+      800.6
+     ],
+     [
+      1089.1,
+      874.6
+     ],
+     [
+      1172.6,
+      1050.6
+     ],
+     [
+      1363.9,
+      1063.1
+     ],
+     [
+      1327.1,
+      1426.1
+     ],
+     [
+      976.7,
+      1536.5
+     ],
+     [
+      785.3,
+      1348.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Fiera d'Argento",
+   "descrizione": "La piazza della fiera, dove le carovane vendono argento e sale.",
+   "poligoni": [
+    [
+     [
+      343.4,
+      1049.4
+     ],
+     [
+      511.7,
+      860.9
+     ],
+     [
+      395.8,
+      528.6
+     ],
+     [
+      862.7,
+      395.8
+     ],
+     [
+      893.4,
+      203.3
+     ],
+     [
+      1350.5,
+      148.6
+     ],
+     [
+      1378.7,
+      585.9
+     ],
+     [
+      1609.4,
+      1047.8
+     ],
+     [
+      1947.3,
+      1038.9
+     ],
+     [
+      1714.7,
+      1646.1
+     ],
+     [
+      1327.1,
+      1426.1
+     ],
+     [
+      1363.9,
+      1063.1
+     ],
+     [
+      1172.6,
+      1050.6
+     ],
+     [
+      1089.1,
+      874.6
+     ],
+     [
+      1018.6,
+      800.6
+     ],
+     [
+      932.3,
+      838.3
+     ],
+     [
+      848.9,
+      1036.2
+     ],
+     [
+      785.3,
+      1348.7
+     ],
+     [
+      573.3,
+      1526.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

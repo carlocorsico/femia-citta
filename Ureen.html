@@ -1,43 +1,5 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ureen — Femia</title>
-<style>
-html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
-#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
-#tela{position:absolute;left:0;top:0;transform-origin:0 0}
-#tela img{display:block;user-select:none;-webkit-user-drag:none}
-#tela svg{position:absolute;left:0;top:0}
-.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
-.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
-.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
-#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
-#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
-#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
-#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
-#scheda p{line-height:1.45;font-size:15px}
-body.anteprima #barra,body.anteprima #scheda{display:none!important}
-</style></head><body>
-<div id="vista"><div id="tela"><img src="img/Ureen.webp" width="2510" height="3000" alt="Ureen"><svg width="2510" height="3000" viewBox="0 0 2510 3000"><polygon class="q" data-i="0" points="642.1,2000.8 872.4,1657.1 1124.5,1860.2 1159.1,1722.0 1175.8,1598.5 993.0,1562.2 1089.1,1349.8 1243.2,1308.6 1221.1,1231.3 1355.8,1296.4 1485.2,1415.3 1607.2,1423.9 1697.8,1253.4 1826.7,1115.0 1993.4,1008.0 2051.6,1219.9 2046.0,1431.8 2009.8,1621.4 1931.0,1755.6 1852.2,1889.7 1718.6,1968.5 1573.0,2050.8 1427.4,2133.1 1243.1,2235.2 1022.1,2206.5 801.1,2177.8"/><polygon class="q" data-i="1" points="461.6,1448.9 468.1,1272.9 504.9,1101.9 594.4,953.7 744.2,828.2 932.7,723.6 1131.5,658.5 1322.1,660.2 1512.7,661.8 1694.1,717.6 1863.8,831.1 1993.4,1008.0 1826.7,1115.0 1697.8,1253.4 1607.2,1423.9 1485.2,1415.3 1355.8,1296.4 1221.1,1231.3 1243.2,1308.6 1089.1,1349.8 993.0,1562.2 1175.8,1598.5 1159.1,1722.0 1124.5,1860.2 872.4,1657.1 642.1,2000.8 539.3,1803.2 481.5,1621.1"/><polygon class="q" data-i="2" points="1382.1,1015.6 1144.6,1039.3 1168.4,922.1 1244.5,794.2 1406.3,915.3"/><polygon class="q" data-i="3" points="1131.5,658.5 1211.9,282.4 1391.3,214.5 1512.7,661.8 1322.1,660.2"/><polygon class="q" data-i="4" points="1243.1,2235.2 1427.4,2133.1 1573.0,2050.8 1718.6,1968.5 1757.9,2261.6"/><polygon class="q" data-i="5" points="669.2,2706.2 801.1,2177.8 1022.1,2206.5 1243.1,2235.2 1459.7,2664.1 1027.8,2851.9 1027.4,2559.7"/><polygon class="q" data-i="6" points="1852.2,1889.7 1931.0,1755.6 2009.8,1621.4 2359.5,1676.9 2370.6,2029.0 2128.7,1915.0"/><g class="l" data-i="0"><circle cx="769" cy="1219" r="26"/><text x="769" y="1219">🏛</text></g><g class="l" data-i="1"><circle cx="1481" cy="1795" r="26"/><text x="1481" y="1795">🛒</text></g><g class="l" data-i="2"><circle cx="1386" cy="570" r="26"/><text x="1386" y="570">🎪</text></g></svg></div></div>
-<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Ureen&amp;population=12000&amp;size=33&amp;seed=6389366960323&amp;river=1&amp;coast=0&amp;farms=1&amp;citadel=0&amp;urban_castle=0&amp;hub=0&amp;plaza=1&amp;greens=1&amp;temple=1&amp;walls=1&amp;shantytown=0&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
-<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
-<script>
-const Q={"q": [{"nome": "Piazza del Mercato", "desc": "Ogni settimana il grande mercato di Ureen anima la piazza: bestiame, stoffe e prodotti delle campagne, menestrelli e ciarlatani."}, {"nome": "Palazzo del Ponte", "desc": "Il vecchio palazzo affacciato sul fiume da cui lo sceriffo amministra la giustizia."}, {"nome": "Il Verde", "desc": "Il parco dove sorgeva l'antico mulino fortificato attorno al quale nacque Ureen. Oggi è stato demolito: ne restano le fondamenta tra l'erba, un laghetto e i salici."}, {"nome": "Fiera Azzurra", "desc": "La piazza della fiera mensile, così chiamata per le tende azzurre dei mercanti."}, {"nome": "L'Arco", "desc": "Quartiere attorno al grande arco di pietra che segna l'ingresso alla città."}, {"nome": "Ureen di Sotto", "desc": "Il quartiere basso lungo il fiume, di pescatori, conciatori e birrai."}, {"nome": "Baracche d'Oriente", "desc": "Le baracche lungo la strada est, verso il Mulino Rosso."}], "l": [{"nome": "Palazzo del Ponte", "icona": "🏛", "desc": "Il vecchio palazzo affacciato sul fiume da cui lo sceriffo amministra la giustizia.", "quartiere": "Palazzo del Ponte"}, {"nome": "Piazza del Mercato", "icona": "🛒", "desc": "Ogni settimana il grande mercato di Ureen anima la piazza: bestiame, stoffe e prodotti delle campagne, menestrelli e ciarlatani.", "quartiere": "Piazza del Mercato"}, {"nome": "Fiera Azzurra", "icona": "🎪", "desc": "La fiera mensile sotto le tende azzurre, dove arrivano mercanti da tutto il Regno.", "quartiere": "Fiera Azzurra"}]};
-const V=document.getElementById('vista'),T=document.getElementById('tela'),W=2510,H=3000;
-let s=1,x=0,y=0;
-function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
-function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
-adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
-if(window.top!==window.self) document.body.classList.add('anteprima');
-V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
-let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
-addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
-addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
-const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
-function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
-document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
-document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
- const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
-document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
-document.getElementById('lista').onclick=()=>scheda('<h2>Ureen</h2><p>12.000 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
-document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
-</script></body></html>
+<link rel="stylesheet" href="visore/visore.css"></head>
+<body data-citta="Ureen"><noscript>Per vedere la pianta serve JavaScript.</noscript>
+<script src="visore/visore.js"></script></body></html>

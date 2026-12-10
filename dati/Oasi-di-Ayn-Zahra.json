@@ -1,0 +1,135 @@
+{
+ "versione": 1,
+ "nome": "Oasi di Ayn Zahra",
+ "abitanti": "250 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Oasi-di-Ayn-Zahra.webp",
+  "larghezza": 2724,
+  "altezza": 1940
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Oasi+di+Ayn+Zahra&population=250&size=8&seed=6389366960397&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Ponte delle Palme",
+   "descrizione": "Il ponte tra le palme.",
+   "poligoni": [
+    [
+     [
+      1148.6,
+      1194.4
+     ],
+     [
+      1576.9,
+      975.7
+     ],
+     [
+      1679.0,
+      727.7
+     ],
+     [
+      1897.2,
+      1154.7
+     ],
+     [
+      2105.4,
+      1347.2
+     ],
+     [
+      1583.7,
+      1515.4
+     ],
+     [
+      1236.8,
+      1464.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Torre Nuova",
+   "descrizione": "La torre di guardia.",
+   "poligoni": [
+    [
+     [
+      1515.3,
+      206.2
+     ],
+     [
+      2030.9,
+      225.9
+     ],
+     [
+      2112.2,
+      461.7
+     ],
+     [
+      2298.7,
+      968.4
+     ],
+     [
+      2473.5,
+      1011.0
+     ],
+     [
+      2349.1,
+      1576.6
+     ],
+     [
+      2105.4,
+      1347.2
+     ],
+     [
+      1897.2,
+      1154.7
+     ],
+     [
+      1679.0,
+      727.7
+     ],
+     [
+      1640.7,
+      467.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Pozzi Neri",
+   "descrizione": "I pozzi dell'oasi.",
+   "poligoni": [
+    [
+     [
+      973.3,
+      973.6
+     ],
+     [
+      1207.1,
+      746.3
+     ],
+     [
+      1061.6,
+      605.8
+     ],
+     [
+      1640.7,
+      467.4
+     ],
+     [
+      1679.0,
+      727.7
+     ],
+     [
+      1576.9,
+      975.7
+     ],
+     [
+      1148.6,
+      1194.4
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

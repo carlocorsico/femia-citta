@@ -1,0 +1,147 @@
+{
+ "versione": 1,
+ "nome": "Bahrat",
+ "abitanti": "500 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Bahrat.webp",
+  "larghezza": 2639,
+  "altezza": 2142
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Bahrat&population=500&size=10&seed=6389366960396&river=0&coast=1&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural&sea=1.65",
+ "quartieri": [
+  {
+   "nome": "Bahrat",
+   "descrizione": "Il villaggio.",
+   "poligoni": [
+    [
+     [
+      663.6,
+      799.5
+     ],
+     [
+      1275.4,
+      364.9
+     ],
+     [
+      1736.6,
+      279.9
+     ],
+     [
+      1853.4,
+      588.7
+     ],
+     [
+      2191.9,
+      660.8
+     ],
+     [
+      2391.3,
+      1318.5
+     ],
+     [
+      2059.1,
+      1210.8
+     ],
+     [
+      1633.5,
+      1227.1
+     ],
+     [
+      1712.6,
+      1393.2
+     ],
+     [
+      1758.8,
+      1649.7
+     ],
+     [
+      1533.3,
+      1830.9
+     ],
+     [
+      980.9,
+      1524.7
+     ],
+     [
+      1186.2,
+      1407.4
+     ],
+     [
+      952.5,
+      1022.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Moli",
+   "descrizione": "I moli.",
+   "poligoni": [
+    [
+     [
+      1712.6,
+      1393.2
+     ],
+     [
+      1633.5,
+      1227.1
+     ],
+     [
+      2059.1,
+      1210.8
+     ],
+     [
+      2391.3,
+      1318.5
+     ],
+     [
+      2050.0,
+      1485.0
+     ],
+     [
+      1758.8,
+      1649.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Ras al-Ali",
+   "descrizione": "Il promontorio.",
+   "poligoni": [
+    [
+     [
+      330.1,
+      1574.8
+     ],
+     [
+      416.7,
+      1200.7
+     ],
+     [
+      775.8,
+      1082.5
+     ],
+     [
+      952.5,
+      1022.7
+     ],
+     [
+      1186.2,
+      1407.4
+     ],
+     [
+      980.9,
+      1524.7
+     ],
+     [
+      686.9,
+      1575.1
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

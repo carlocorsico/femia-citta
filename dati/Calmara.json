@@ -1,0 +1,279 @@
+{
+ "versione": 1,
+ "nome": "Calmara",
+ "abitanti": "2.000 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Calmara.webp",
+  "larghezza": 2849,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Calmara&population=2000&size=17&seed=6389366960406&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=0&walls=1&shantytown=0&style=natural&sea=1.31",
+ "quartieri": [
+  {
+   "nome": "Rio del Ferro",
+   "descrizione": "Quartiere che prende il nome dal ruscello che lo attraversa.",
+   "poligoni": [
+    [
+     [
+      949.3,
+      1551.8
+     ],
+     [
+      1044.2,
+      1325.0
+     ],
+     [
+      1162.7,
+      1443.1
+     ],
+     [
+      1442.3,
+      1153.5
+     ],
+     [
+      1810.1,
+      940.7
+     ],
+     [
+      2084.4,
+      983.8
+     ],
+     [
+      2343.1,
+      939.1
+     ],
+     [
+      2469.9,
+      1207.3
+     ],
+     [
+      2476.5,
+      1474.8
+     ],
+     [
+      2369.6,
+      1727.9
+     ],
+     [
+      2189.5,
+      1960.9
+     ],
+     [
+      1913.2,
+      2133.4
+     ],
+     [
+      1636.8,
+      2305.8
+     ],
+     [
+      1238.7,
+      2398.3
+     ],
+     [
+      1307.5,
+      2099.4
+     ],
+     [
+      1350.8,
+      1809.3
+     ],
+     [
+      1147.3,
+      1781.0
+     ],
+     [
+      988.5,
+      1706.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rione del Porto",
+   "descrizione": "Il porto peschereccio.",
+   "poligoni": [
+    [
+     [
+      595.8,
+      1578.9
+     ],
+     [
+      949.3,
+      1551.8
+     ],
+     [
+      988.5,
+      1706.3
+     ],
+     [
+      1147.3,
+      1781.0
+     ],
+     [
+      1350.8,
+      1809.3
+     ],
+     [
+      1307.5,
+      2099.4
+     ],
+     [
+      1238.7,
+      2398.3
+     ],
+     [
+      956.2,
+      2100.2
+     ],
+     [
+      601.9,
+      1896.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Bianca",
+   "descrizione": "La porta di pietra bianca.",
+   "poligoni": [
+    [
+     [
+      26.0,
+      1192.6
+     ],
+     [
+      619.8,
+      673.6
+     ],
+     [
+      366.2,
+      422.9
+     ],
+     [
+      775.0,
+      146.1
+     ],
+     [
+      1037.7,
+      194.5
+     ],
+     [
+      1104.7,
+      772.6
+     ],
+     [
+      1440.4,
+      651.9
+     ],
+     [
+      1442.3,
+      1153.5
+     ],
+     [
+      1162.7,
+      1443.1
+     ],
+     [
+      1044.2,
+      1325.0
+     ],
+     [
+      949.3,
+      1551.8
+     ],
+     [
+      595.8,
+      1578.9
+     ],
+     [
+      652.7,
+      1263.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta delle Nubi",
+   "descrizione": "La porta verso le colline nebbiose.",
+   "poligoni": [
+    [
+     [
+      1442.3,
+      1153.5
+     ],
+     [
+      1440.4,
+      651.9
+     ],
+     [
+      1775.2,
+      687.9
+     ],
+     [
+      2109.9,
+      723.8
+     ],
+     [
+      2343.1,
+      939.1
+     ],
+     [
+      2084.4,
+      983.8
+     ],
+     [
+      1810.1,
+      940.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Riva Chiara",
+   "descrizione": "Quartiere a sud-est della città, fondato su una spiaggia.",
+   "poligoni": [
+    [
+     [
+      1636.8,
+      2305.8
+     ],
+     [
+      1913.2,
+      2133.4
+     ],
+     [
+      2189.5,
+      1960.9
+     ],
+     [
+      2391.2,
+      2238.5
+     ],
+     [
+      2282.5,
+      2642.9
+     ],
+     [
+      1927.8,
+      2670.2
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Porto di Calmara",
+   "icona": "⚓",
+   "immagine": "",
+   "quartiere": "Rione del Porto",
+   "descrizione": "Il porto peschereccio dell'Impero sulla costa orientale.",
+   "posizione": [
+    732.0,
+    1840.0
+   ]
+  }
+ ]
+}

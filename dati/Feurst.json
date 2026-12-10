@@ -1,0 +1,367 @@
+{
+ "versione": 1,
+ "nome": "Feurst",
+ "abitanti": "8.000 abitanti",
+ "descrizione": "Feurst è una lunga isola montuosa situata a sud delle coste orientali del Granducato di Grezia. Per la sua posizione strategica rappresenta il più importante avamposto marittimo greziano e il principale collegamento tra le città interne del Granducato e le rotte oceaniche.\n\nLe sue coste orientali ospitano numerosi porti commerciali e cantieri navali, mentre l'entroterra è caratterizzato da colline rocciose, foreste di pini e fertili vallate coltivate. La popolazione mantiene forti legami culturali con Grezia e molti considerano Feurst una naturale estensione della patria continentale.\n\nNel corso dei secoli l'isola ha assunto un'enorme importanza militare. Fortezze costiere, fari armati e torri di segnalazione controllano gli accessi marittimi e permettono al Granducato di proteggere i propri traffici.\n\nNonostante il suo ruolo strategico, Feurst conserva un carattere sorprendentemente tranquillo. I villaggi di pescatori e le piccole comunità agricole continuano a vivere secondo tradizioni antiche, lontano dalle tensioni politiche del continente.",
+ "immagine": {
+  "file": "img/Feurst.webp",
+  "larghezza": 2857,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Feurst&population=8000&size=28&seed=6389366960316&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural&sea=0.07",
+ "quartieri": [
+  {
+   "nome": "Feurst Vecchia",
+   "descrizione": "Il nucleo antico attorno al porto, protetto dalla Fortezza di Capo Feurst.",
+   "poligoni": [
+    [
+     [
+      2085.1,
+      1116.6
+     ],
+     [
+      2129.5,
+      1083.2
+     ],
+     [
+      2110.3,
+      1068.2
+     ],
+     [
+      2174.5,
+      921.4
+     ],
+     [
+      2232.3,
+      1016.0
+     ],
+     [
+      2265.9,
+      1110.3
+     ],
+     [
+      2263.6,
+      1195.6
+     ],
+     [
+      2245.9,
+      1272.3
+     ],
+     [
+      2113.5,
+      1213.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rione dei Tetti Bianchi",
+   "descrizione": "Il quartiere principale, dove vive la maggior parte degli abitanti: pescatori, salatori e lavoratori del pesce. I tetti delle case sono coperti da un sottile strato di sale portato dal vento delle saline, e da lontano il rione sembra innevato.",
+   "poligoni": [
+    [
+     [
+      1426.3,
+      1441.0
+     ],
+     [
+      1523.2,
+      1263.6
+     ],
+     [
+      1616.2,
+      1103.6
+     ],
+     [
+      1704.2,
+      959.7
+     ],
+     [
+      1889.9,
+      734.5
+     ],
+     [
+      1953.6,
+      778.3
+     ],
+     [
+      2032.4,
+      802.8
+     ],
+     [
+      2107.1,
+      845.7
+     ],
+     [
+      2174.5,
+      921.4
+     ],
+     [
+      2110.3,
+      1068.2
+     ],
+     [
+      2129.5,
+      1083.2
+     ],
+     [
+      2085.1,
+      1116.6
+     ],
+     [
+      2113.5,
+      1213.8
+     ],
+     [
+      2245.9,
+      1272.3
+     ],
+     [
+      2249.3,
+      1342.4
+     ],
+     [
+      2278.1,
+      1410.8
+     ],
+     [
+      2309.2,
+      1487.5
+     ],
+     [
+      2342.1,
+      1570.6
+     ],
+     [
+      2403.5,
+      1640.7
+     ],
+     [
+      2506.2,
+      1685.3
+     ],
+     [
+      2635.1,
+      1712.1
+     ],
+     [
+      2382.6,
+      1839.4
+     ],
+     [
+      2210.5,
+      1934.8
+     ],
+     [
+      2038.4,
+      2030.2
+     ],
+     [
+      1916.8,
+      2075.5
+     ],
+     [
+      1793.7,
+      2061.2
+     ],
+     [
+      1675.6,
+      1986.1
+     ],
+     [
+      1584.2,
+      1867.0
+     ],
+     [
+      1529.0,
+      1721.4
+     ],
+     [
+      1477.7,
+      1581.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Capo del Vespro",
+   "descrizione": "Il capo meridionale, con la torre di segnalazione.",
+   "poligoni": [
+    [
+     [
+      2038.4,
+      2030.2
+     ],
+     [
+      2210.5,
+      1934.8
+     ],
+     [
+      2382.6,
+      1839.4
+     ],
+     [
+      2528.7,
+      2222.8
+     ],
+     [
+      2391.0,
+      2305.3
+     ],
+     [
+      2253.1,
+      2354.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Cresta d'Osso",
+   "descrizione": "Una cresta di rocce bianche come ossa, con le case dei soldati.",
+   "poligoni": [
+    [
+     [
+      1312.2,
+      1025.9
+     ],
+     [
+      1336.2,
+      884.9
+     ],
+     [
+      1402.8,
+      744.2
+     ],
+     [
+      1469.4,
+      603.5
+     ],
+     [
+      1570.0,
+      477.7
+     ],
+     [
+      1686.1,
+      357.2
+     ],
+     [
+      1808.9,
+      230.6
+     ],
+     [
+      1845.8,
+      383.5
+     ],
+     [
+      1862.1,
+      522.8
+     ],
+     [
+      1863.2,
+      646.3
+     ],
+     [
+      1889.9,
+      734.5
+     ],
+     [
+      1704.2,
+      959.7
+     ],
+     [
+      1616.2,
+      1103.6
+     ],
+     [
+      1523.2,
+      1263.6
+     ],
+     [
+      1426.3,
+      1441.0
+     ],
+     [
+      1361.3,
+      1311.8
+     ],
+     [
+      1320.2,
+      1170.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Grande Palude",
+   "descrizione": "La palude salmastra a nord della città, piena di uccelli e zanzare.",
+   "poligoni": [
+    [
+     [
+      1069.2,
+      571.0
+     ],
+     [
+      1294.5,
+      417.9
+     ],
+     [
+      1469.4,
+      603.5
+     ],
+     [
+      1402.8,
+      744.2
+     ],
+     [
+      1336.2,
+      884.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Saline",
+   "descrizione": "Le vasche delle saline, la ricchezza di Feurst insieme al porto.",
+   "poligoni": [
+    [
+     [
+      1166.4,
+      1698.1
+     ],
+     [
+      1299.8,
+      1592.3
+     ],
+     [
+      1361.3,
+      1311.8
+     ],
+     [
+      1426.3,
+      1441.0
+     ],
+     [
+      1477.7,
+      1581.2
+     ],
+     [
+      1529.0,
+      1721.4
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Saline di Feurst",
+   "icona": "🧂",
+   "immagine": "",
+   "quartiere": "Saline",
+   "descrizione": "Le saline che danno il sale a mezzo Granducato.",
+   "posizione": [
+    1321.0,
+    1677.0
+   ]
+  }
+ ]
+}

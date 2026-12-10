@@ -1,0 +1,159 @@
+{
+ "versione": 1,
+ "nome": "Kurgana",
+ "abitanti": "300 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Kurgana.webp",
+  "larghezza": 2274,
+  "altezza": 2017
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Kurgana&population=300&size=8&seed=6389366960402&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Suq di Kurgana",
+   "descrizione": "Il mercato.",
+   "poligoni": [
+    [
+     [
+      943.6,
+      1107.7
+     ],
+     [
+      1147.5,
+      1013.2
+     ],
+     [
+      1105.1,
+      834.5
+     ],
+     [
+      1324.1,
+      1033.6
+     ],
+     [
+      1533.2,
+      1260.6
+     ],
+     [
+      1448.4,
+      1548.8
+     ],
+     [
+      977.9,
+      1635.9
+     ],
+     [
+      1036.9,
+      1309.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Gradini",
+   "descrizione": "Le case a gradoni.",
+   "poligoni": [
+    [
+     [
+      381.4,
+      1227.6
+     ],
+     [
+      614.2,
+      910.8
+     ],
+     [
+      446.3,
+      761.6
+     ],
+     [
+      1017.9,
+      623.8
+     ],
+     [
+      774.9,
+      1033.3
+     ],
+     [
+      943.6,
+      1107.7
+     ],
+     [
+      1036.9,
+      1309.1
+     ],
+     [
+      977.9,
+      1635.9
+     ],
+     [
+      800.8,
+      1569.2
+     ],
+     [
+      585.5,
+      1590.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Nodo della Seta",
+   "descrizione": "Il crocevia dei mercanti di seta.",
+   "poligoni": [
+    [
+     [
+      774.9,
+      1033.3
+     ],
+     [
+      1017.9,
+      623.8
+     ],
+     [
+      890.8,
+      339.6
+     ],
+     [
+      1402.2,
+      381.4
+     ],
+     [
+      1502.5,
+      657.8
+     ],
+     [
+      1892.6,
+      709.2
+     ],
+     [
+      1892.8,
+      1149.0
+     ],
+     [
+      1533.2,
+      1260.6
+     ],
+     [
+      1324.1,
+      1033.6
+     ],
+     [
+      1105.1,
+      834.5
+     ],
+     [
+      1147.5,
+      1013.2
+     ],
+     [
+      943.6,
+      1107.7
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

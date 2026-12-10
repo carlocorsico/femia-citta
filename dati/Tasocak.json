@@ -1,0 +1,151 @@
+{
+ "versione": 1,
+ "nome": "Taşocak",
+ "abitanti": "1.500 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Tasocak.webp",
+  "larghezza": 3000,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Ta%C5%9Focak&population=1500&size=15&seed=6389366960411&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Taşocak",
+   "descrizione": "Il nucleo antico, case di pietra attorno al focolare comune.",
+   "poligoni": [
+    [
+     [
+      1213.7,
+      1951.9
+     ],
+     [
+      1317.3,
+      1849.1
+     ],
+     [
+      1416.1,
+      1738.2
+     ],
+     [
+      1507.3,
+      1602.4
+     ],
+     [
+      1592.5,
+      1439.2
+     ],
+     [
+      1511.7,
+      1320.1
+     ],
+     [
+      1452.2,
+      1146.8
+     ],
+     [
+      1804.0,
+      1147.4
+     ],
+     [
+      1852.6,
+      1253.5
+     ],
+     [
+      2024.0,
+      1311.1
+     ],
+     [
+      2026.7,
+      1596.8
+     ],
+     [
+      2158.8,
+      1617.8
+     ],
+     [
+      2054.4,
+      1934.4
+     ],
+     [
+      1839.3,
+      1961.3
+     ],
+     [
+      1847.7,
+      2134.6
+     ],
+     [
+      1528.7,
+      2125.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Corte delle Pietre",
+   "descrizione": "Cortili chiusi dove si lavora la pietra delle cave vicine.",
+   "poligoni": [
+    [
+     [
+      841.2,
+      1364.1
+     ],
+     [
+      996.3,
+      1169.9
+     ],
+     [
+      1344.4,
+      902.1
+     ],
+     [
+      1726.9,
+      865.4
+     ],
+     [
+      1820.7,
+      959.7
+     ],
+     [
+      1804.0,
+      1147.4
+     ],
+     [
+      1452.2,
+      1146.8
+     ],
+     [
+      1511.7,
+      1320.1
+     ],
+     [
+      1592.5,
+      1439.2
+     ],
+     [
+      1507.3,
+      1602.4
+     ],
+     [
+      1416.1,
+      1738.2
+     ],
+     [
+      1317.3,
+      1849.1
+     ],
+     [
+      1213.7,
+      1951.9
+     ],
+     [
+      936.7,
+      1657.1
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

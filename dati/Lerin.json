@@ -1,0 +1,367 @@
+{
+ "versione": 1,
+ "nome": "Lerin",
+ "abitanti": "3.000 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Lerin.webp",
+  "larghezza": 3000,
+  "altezza": 2320
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Lerin&population=3000&size=20&seed=6389366960405&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Rione dei Mercanti",
+   "descrizione": "Il rione dei mercanti che commerciano lungo la costa.",
+   "poligoni": [
+    [
+     [
+      1058.1,
+      987.7
+     ],
+     [
+      1188.4,
+      671.1
+     ],
+     [
+      1093.2,
+      416.6
+     ],
+     [
+      1349.4,
+      362.3
+     ],
+     [
+      1580.7,
+      385.9
+     ],
+     [
+      1557.8,
+      543.2
+     ],
+     [
+      1524.9,
+      683.7
+     ],
+     [
+      1466.5,
+      808.7
+     ],
+     [
+      1382.0,
+      928.7
+     ],
+     [
+      1477.3,
+      1117.6
+     ],
+     [
+      1386.6,
+      1320.7
+     ],
+     [
+      1218.0,
+      1518.7
+     ],
+     [
+      1201.5,
+      1327.8
+     ],
+     [
+      1184.5,
+      1227.5
+     ],
+     [
+      1137.1,
+      1046.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Prato della Palude",
+   "descrizione": "Prati umidi ai margini della città.",
+   "poligoni": [
+    [
+     [
+      1188.4,
+      671.1
+     ],
+     [
+      860.8,
+      765.7
+     ],
+     [
+      714.3,
+      693.2
+     ],
+     [
+      865.7,
+      532.7
+     ],
+     [
+      1093.2,
+      416.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Corte Nera",
+   "descrizione": "Corte di case di pietra scura.",
+   "poligoni": [
+    [
+     [
+      641.6,
+      1097.5
+     ],
+     [
+      645.5,
+      886.2
+     ],
+     [
+      714.3,
+      693.2
+     ],
+     [
+      860.8,
+      765.7
+     ],
+     [
+      1188.4,
+      671.1
+     ],
+     [
+      1058.1,
+      987.7
+     ],
+     [
+      1137.1,
+      1046.6
+     ],
+     [
+      1184.5,
+      1227.5
+     ],
+     [
+      1201.5,
+      1327.8
+     ],
+     [
+      1218.0,
+      1518.7
+     ],
+     [
+      1223.2,
+      1821.0
+     ],
+     [
+      1020.8,
+      1845.6
+     ],
+     [
+      854.3,
+      1814.5
+     ],
+     [
+      759.9,
+      1692.1
+     ],
+     [
+      717.3,
+      1500.8
+     ],
+     [
+      674.6,
+      1309.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Lerin d'Occidente",
+   "descrizione": "Il quartiere ovest, di pescatori.",
+   "poligoni": [
+    [
+     [
+      369.9,
+      1332.1
+     ],
+     [
+      674.6,
+      1309.4
+     ],
+     [
+      717.3,
+      1500.8
+     ],
+     [
+      759.9,
+      1692.1
+     ],
+     [
+      383.2,
+      1641.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Forgia delle Spezie",
+   "descrizione": "Laboratori dove si essiccano e macinano le spezie.",
+   "poligoni": [
+    [
+     [
+      1218.0,
+      1518.7
+     ],
+     [
+      1386.6,
+      1320.7
+     ],
+     [
+      1477.3,
+      1117.6
+     ],
+     [
+      1382.0,
+      928.7
+     ],
+     [
+      1466.5,
+      808.7
+     ],
+     [
+      1524.9,
+      683.7
+     ],
+     [
+      1557.8,
+      543.2
+     ],
+     [
+      1580.7,
+      385.9
+     ],
+     [
+      1774.0,
+      488.4
+     ],
+     [
+      1940.4,
+      656.9
+     ],
+     [
+      2068.4,
+      872.1
+     ],
+     [
+      2066.8,
+      1111.1
+     ],
+     [
+      2065.3,
+      1350.0
+     ],
+     [
+      1936.4,
+      1564.3
+     ],
+     [
+      1777.4,
+      1720.9
+     ],
+     [
+      1607.9,
+      1788.0
+     ],
+     [
+      1425.6,
+      1796.4
+     ],
+     [
+      1223.2,
+      1821.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Passo Porpora",
+   "descrizione": "Il passo che porta all'interno, tra i fiori viola.",
+   "poligoni": [
+    [
+     [
+      2065.3,
+      1350.0
+     ],
+     [
+      2066.8,
+      1111.1
+     ],
+     [
+      2068.4,
+      872.1
+     ],
+     [
+      2407.4,
+      512.0
+     ],
+     [
+      2591.8,
+      1014.5
+     ],
+     [
+      2782.0,
+      1553.5
+     ],
+     [
+      2357.6,
+      1722.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Campo del Pozzo Gelato",
+   "descrizione": "Campo con un pozzo la cui acqua è gelida anche d'estate.",
+   "poligoni": [
+    [
+     [
+      1020.8,
+      1845.6
+     ],
+     [
+      1223.2,
+      1821.0
+     ],
+     [
+      1425.6,
+      1796.4
+     ],
+     [
+      1607.9,
+      1788.0
+     ],
+     [
+      1398.9,
+      2069.8
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Forgia delle Spezie",
+   "icona": "🌶️",
+   "immagine": "",
+   "quartiere": "Forgia delle Spezie",
+   "descrizione": "Dove si essiccano e macinano le spezie dell'Impero.",
+   "posizione": [
+    1750.0,
+    960.0
+   ]
+  }
+ ]
+}

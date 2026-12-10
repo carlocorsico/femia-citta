@@ -1,43 +1,5 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sandwood — Femia</title>
-<style>
-html,body{margin:0;height:100%;background:#2b2622;font-family:Georgia,"Times New Roman",serif;color:#2d2118;overflow:hidden}
-#vista{position:absolute;inset:0;overflow:hidden;cursor:grab}
-#tela{position:absolute;left:0;top:0;transform-origin:0 0}
-#tela img{display:block;user-select:none;-webkit-user-drag:none}
-#tela svg{position:absolute;left:0;top:0}
-.q{fill:transparent;stroke:transparent;stroke-width:6;cursor:pointer}
-.q:hover,.q.sel{fill:rgba(255,236,190,.28);stroke:#7a3b1e}
-.l circle{fill:#fff8e6;stroke:#7a3b1e;stroke-width:4} .l text{font-size:34px;dominant-baseline:central;text-anchor:middle}
-#barra{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
-#barra a,#barra button{background:#f4ecd8;border:1px solid #8a6a48;border-radius:6px;padding:5px 10px;font:inherit;font-size:14px;color:#2d2118;text-decoration:none;cursor:pointer}
-#scheda{position:absolute;right:10px;top:10px;bottom:10px;width:min(380px,90vw);background:#f4ecd8;border:1px solid #8a6a48;border-radius:8px;padding:14px 16px;overflow:auto;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
-#scheda h2{margin:0 0 6px;color:#7a3b1e} #scheda .x{float:right;cursor:pointer;font-size:20px}
-#scheda p{line-height:1.45;font-size:15px}
-body.anteprima #barra,body.anteprima #scheda{display:none!important}
-</style></head><body>
-<div id="vista"><div id="tela"><img src="img/Sandwood.webp" width="3000" height="2650" alt="Sandwood"><svg width="3000" height="2650" viewBox="0 0 3000 2650"><polygon class="q" data-i="0" points="944.8,846.3 1348.7,683.0 1758.4,528.2 1852.9,351.5 1982.7,202.6 2219.9,628.7 1972.7,866.4 2200.4,1027.7 2067.1,1547.1 2301.7,1613.3 2120.9,2013.9 1932.8,2061.4 1563.5,1814.1 1889.3,1474.6 1764.7,1375.6 1673.0,1267.8 1575.0,1178.0 1446.1,1247.2 1383.6,1130.8 1236.2,1104.4 1092.4,1117.5"/><polygon class="q" data-i="1" points="475.5,955.6 713.9,569.0 1202.4,349.7 1659.9,102.7 1852.9,351.5 1758.4,528.2 1348.7,683.0 944.8,846.3 1092.4,1117.5 1236.2,1104.4 1383.6,1130.8 1446.1,1247.2 1575.0,1178.0 1673.0,1267.8 1764.7,1375.6 1889.3,1474.6 1563.5,1814.1 1503.8,1893.2 1425.5,2035.6 950.0,1717.4 648.4,1505.0 760.2,1106.4"/><g class="l" data-i="0"><circle cx="1600" cy="946" r="26"/><text x="1600" y="946">🪦</text></g></svg></div></div>
-<div id="barra"><a href="index.html">← Città</a><button id="adatta">⤢ Adatta</button><button id="lista">Quartieri</button><a href="https://watabou.github.io/city-generator/?name=Sandwood&amp;population=2200&amp;size=17&amp;seed=6389366960339&amp;river=1&amp;coast=0&amp;farms=1&amp;citadel=0&amp;urban_castle=0&amp;hub=1&amp;plaza=1&amp;greens=1&amp;temple=0&amp;walls=0&amp;shantytown=0&amp;style=natural" target="_blank">✏ Apri in watabou</a></div>
-<div id="scheda"><span class="x" id="chiudi">×</span><div id="cont"></div></div>
-<script>
-const Q={"q": [{"nome": "Borgo dei Mastri", "desc": "Qui la sera si radunavano a bere i primi minatori della cava poco più a nord. Il borgo è cresciuto attorno alla loro vecchia locanda di strada."}, {"nome": "Lucelupo", "desc": "Il quartiere dei cacciatori di lupi delle dune."}], "l": [{"nome": "Municipio", "icona": "🏛", "desc": "La vecchia locanda di strada dove i minatori della cava si ritrovavano la sera a bere; oggi è il municipio.", "quartiere": "Borgo dei Mastri"}]};
-const V=document.getElementById('vista'),T=document.getElementById('tela'),W=3000,H=2650;
-let s=1,x=0,y=0;
-function ap(){T.style.transform=`translate(${x}px,${y}px) scale(${s})`;}
-function adatta(){s=Math.min(innerWidth/W,innerHeight/H);x=(innerWidth-W*s)/2;y=(innerHeight-H*s)/2;ap();}
-adatta();addEventListener('resize',adatta);document.getElementById('adatta').onclick=adatta;
-if(window.top!==window.self) document.body.classList.add('anteprima');
-V.addEventListener('wheel',e=>{e.preventDefault();const k=Math.exp(-e.deltaY*0.0015),ns=Math.max(0.05,Math.min(4,s*k));x=e.clientX-(e.clientX-x)*ns/s;y=e.clientY-(e.clientY-y)*ns/s;s=ns;ap();},{passive:false});
-let tr=null;V.addEventListener('pointerdown',e=>{tr=[e.clientX,e.clientY,x,y,false];});
-addEventListener('pointermove',e=>{if(!tr)return;const dx=e.clientX-tr[0],dy=e.clientY-tr[1];if(Math.abs(dx)+Math.abs(dy)>4)tr[4]=true;x=tr[2]+dx;y=tr[3]+dy;ap();});
-addEventListener('pointerup',()=>{setTimeout(()=>tr=null,0);});
-const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const par=t=>esc(t||'').split(/\n\s*\n|\n/).filter(Boolean).map(p=>'<p>'+p+'</p>').join('');
-function scheda(h){document.getElementById('cont').innerHTML=h;document.getElementById('scheda').style.display='block';}
-document.getElementById('chiudi').onclick=()=>{document.getElementById('scheda').style.display='none';document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));};
-document.querySelectorAll('.q').forEach(el=>el.addEventListener('click',()=>{if(tr&&tr[4])return;const q=Q.q[+el.dataset.i];document.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));document.querySelectorAll('.q[data-i="'+el.dataset.i+'"]').forEach(e=>e.classList.add('sel'));
- const L=Q.l.filter(l=>l.quartiere===q.nome);scheda('<h2>'+esc(q.nome)+'</h2>'+(par(q.desc)||'<p><i>Nessuna descrizione.</i></p>')+(L.length?'<h3>Luoghi</h3>'+L.map(l=>'<b>'+esc(l.icona||'')+' '+esc(l.nome)+'</b>'+par(l.desc)).join(''):''));}));
-document.querySelectorAll('.l').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const l=Q.l[+el.dataset.i];scheda('<h2>'+esc(l.icona||'')+' '+esc(l.nome)+'</h2>'+par(l.desc));}));
-document.getElementById('lista').onclick=()=>scheda('<h2>Sandwood</h2><p>2.200 abitanti</p>'+Q.q.map((q,i)=>'<div><a href="#" data-i="'+i+'" class="vai">'+esc(q.nome)+'</a></div>').join(''));
-document.addEventListener('click',e=>{const a=e.target.closest('.vai');if(!a)return;e.preventDefault();document.querySelector('.q[data-i="'+a.dataset.i+'"]').dispatchEvent(new Event('click'));});
-</script></body></html>
+<link rel="stylesheet" href="visore/visore.css"></head>
+<body data-citta="Sandwood"><noscript>Per vedere la pianta serve JavaScript.</noscript>
+<script src="visore/visore.js"></script></body></html>

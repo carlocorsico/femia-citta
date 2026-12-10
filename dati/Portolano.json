@@ -1,0 +1,143 @@
+{
+ "versione": 1,
+ "nome": "Portolano",
+ "abitanti": "400 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Portolano.webp",
+  "larghezza": 1983,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Portolano&population=400&size=9&seed=6389366960390&river=0&coast=1&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural&sea=0.57",
+ "quartieri": [
+  {
+   "nome": "Rione dei Mercanti",
+   "descrizione": "Il rione dei mercanti.",
+   "poligoni": [
+    [
+     [
+      360.5,
+      902.7
+     ],
+     [
+      533.9,
+      786.2
+     ],
+     [
+      877.9,
+      851.8
+     ],
+     [
+      1229.8,
+      932.3
+     ],
+     [
+      1160.8,
+      510.6
+     ],
+     [
+      1372.6,
+      450.8
+     ],
+     [
+      1555.0,
+      291.0
+     ],
+     [
+      1462.9,
+      918.3
+     ],
+     [
+      1174.3,
+      1203.8
+     ],
+     [
+      881.7,
+      1482.1
+     ],
+     [
+      591.6,
+      1281.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Il Porto",
+   "descrizione": "Il porto.",
+   "poligoni": [
+    [
+     [
+      452.5,
+      427.3
+     ],
+     [
+      712.0,
+      450.8
+     ],
+     [
+      941.1,
+      495.3
+     ],
+     [
+      1160.8,
+      510.6
+     ],
+     [
+      1229.8,
+      932.3
+     ],
+     [
+      877.9,
+      851.8
+     ],
+     [
+      533.9,
+      786.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Cresta Chiara",
+   "descrizione": "La cresta chiara.",
+   "poligoni": [
+    [
+     [
+      881.7,
+      1482.1
+     ],
+     [
+      1174.3,
+      1203.8
+     ],
+     [
+      1462.9,
+      918.3
+     ],
+     [
+      1714.5,
+      944.9
+     ],
+     [
+      1590.0,
+      1415.4
+     ],
+     [
+      1402.9,
+      1414.4
+     ],
+     [
+      1234.6,
+      1756.8
+     ],
+     [
+      905.5,
+      1652.5
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

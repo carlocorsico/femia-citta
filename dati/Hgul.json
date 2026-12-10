@@ -1,0 +1,383 @@
+{
+ "versione": 1,
+ "nome": "Hgul",
+ "abitanti": "8.000 abitanti",
+ "descrizione": "Capoluogo della Regione di Seksen\n\nPosta all’estremo limite occidentale del Regno Solare, Hgul guarda il mare con occhio severo. È una città battuta dai venti, costruita su promontori rocciosi che precipitano a picco sull’oceano. Le sue case, in pietra scura e legno rinforzato da catrame e corde, sembrano aggrapparsi alla scogliera stessa, resistendo alle mareggiate che si abbattono sul Fiordo dei Giganti.\n\nIl popolo di Hgul vive di pesca, commercio marittimo e delle storie che il mare restituisce. Le taverne affacciate sul porto pullulano di marinai e viandanti, e ogni notte le onde si mescolano ai canti di chi torna o parte verso terre lontane. Si dice che i marinai Hguliani riescano a prevedere le tempeste semplicemente ascoltando il suono del vento tra le vele, e che considerino ogni viaggio un’offerta al mare, non una sfida ad esso.\n\nTra i luoghi più noti, il maestoso Faro di Ventofermo domina la scogliera. Acceso giorno e notte, la sua fiamma magica azzurrastra, regalo della sorella di mare Pluto non si spegne mai.\n\nPoco lontano sorge il Tempio del Mare Profondo, costruito in parte sulla terra e in parte sotto la superficie dell’acqua. Durante le tempeste, i sacerdoti di Aqua e delle semidivinità marine vi celebrano riti solenni, immergendosi nelle vasche sacre mentre l’oceano ulula contro le pareti di pietra. Gli Hguliani credono che, nei giorni in cui il mare infuria, le preghiere del tempio mantengano a bada gli abissi.",
+ "immagine": {
+  "file": "img/Hgul.webp",
+  "larghezza": 3000,
+  "altezza": 2273
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Hgul&population=8000&size=28&seed=6389366960325&river=0&coast=1&farms=1&citadel=1&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural&sea=0.41",
+ "quartieri": [
+  {
+   "nome": "Porto di Hgul",
+   "descrizione": "Taverne affacciate sul porto piene di marinai e viandanti: ogni notte le onde si mescolano ai canti di chi torna o parte.",
+   "poligoni": [
+    [
+     [
+      1393.7,
+      396.2
+     ],
+     [
+      1515.6,
+      406.8
+     ],
+     [
+      1619.1,
+      441.6
+     ],
+     [
+      1709.6,
+      474.0
+     ],
+     [
+      1754.5,
+      670.1
+     ],
+     [
+      1636.3,
+      726.4
+     ],
+     [
+      1591.3,
+      631.9
+     ],
+     [
+      1531.0,
+      694.6
+     ],
+     [
+      1455.8,
+      555.4
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Uncino dello Spettro",
+   "descrizione": "Il promontorio ad uncino dove, nelle notti di nebbia, si vede camminare un marinaio che nessuno conosce.",
+   "poligoni": [
+    [
+     [
+      1754.5,
+      670.1
+     ],
+     [
+      1709.6,
+      474.0
+     ],
+     [
+      1794.8,
+      482.5
+     ],
+     [
+      1820.9,
+      621.0
+     ],
+     [
+      1802.7,
+      736.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Marearossa",
+   "descrizione": "La porta del porto, che al tramonto si tinge di rosso.",
+   "poligoni": [
+    [
+     [
+      547.0,
+      207.3
+     ],
+     [
+      710.8,
+      322.2
+     ],
+     [
+      847.3,
+      406.3
+     ],
+     [
+      974.1,
+      445.3
+     ],
+     [
+      1111.1,
+      441.0
+     ],
+     [
+      1255.6,
+      413.9
+     ],
+     [
+      1393.7,
+      396.2
+     ],
+     [
+      1455.8,
+      555.4
+     ],
+     [
+      1531.0,
+      694.6
+     ],
+     [
+      1591.3,
+      631.9
+     ],
+     [
+      1636.3,
+      726.4
+     ],
+     [
+      1754.5,
+      670.1
+     ],
+     [
+      1802.7,
+      736.7
+     ],
+     [
+      1866.1,
+      817.6
+     ],
+     [
+      1970.5,
+      906.6
+     ],
+     [
+      1897.7,
+      1091.6
+     ],
+     [
+      1839.9,
+      1271.7
+     ],
+     [
+      1792.8,
+      1451.7
+     ],
+     [
+      1745.7,
+      1636.9
+     ],
+     [
+      1974.7,
+      1680.1
+     ],
+     [
+      1942.2,
+      1989.4
+     ],
+     [
+      1713.9,
+      2200.0
+     ],
+     [
+      1552.4,
+      1833.7
+     ],
+     [
+      1195.5,
+      1798.3
+     ],
+     [
+      1198.5,
+      1443.0
+     ],
+     [
+      990.4,
+      1302.2
+     ],
+     [
+      851.3,
+      1127.5
+     ],
+     [
+      742.0,
+      942.5
+     ],
+     [
+      659.1,
+      720.3
+     ],
+     [
+      576.2,
+      498.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Casino dei Ciliegi",
+   "descrizione": "La villa di caccia di una famiglia nobile, oggi locanda per i viaggiatori di riguardo.",
+   "poligoni": [
+    [
+     [
+      379.6,
+      1001.6
+     ],
+     [
+      576.2,
+      498.2
+     ],
+     [
+      659.1,
+      720.3
+     ],
+     [
+      742.0,
+      942.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Quartiere della Guarnigione",
+   "descrizione": "Le caserme della guarnigione che sorveglia la costa.",
+   "poligoni": [
+    [
+     [
+      1745.7,
+      1636.9
+     ],
+     [
+      1792.8,
+      1451.7
+     ],
+     [
+      1839.9,
+      1271.7
+     ],
+     [
+      1897.7,
+      1091.6
+     ],
+     [
+      1970.5,
+      906.6
+     ],
+     [
+      1866.1,
+      817.6
+     ],
+     [
+      1802.7,
+      736.7
+     ],
+     [
+      1820.9,
+      621.0
+     ],
+     [
+      1794.8,
+      482.5
+     ],
+     [
+      1879.8,
+      487.4
+     ],
+     [
+      1968.9,
+      525.0
+     ],
+     [
+      2070.2,
+      588.3
+     ],
+     [
+      2196.6,
+      639.6
+     ],
+     [
+      2347.4,
+      677.6
+     ],
+     [
+      2500.6,
+      735.6
+     ],
+     [
+      2641.6,
+      830.0
+     ],
+     [
+      2813.4,
+      873.5
+     ],
+     [
+      2825.5,
+      1217.3
+     ],
+     [
+      2648.3,
+      1364.8
+     ],
+     [
+      2476.5,
+      1264.4
+     ],
+     [
+      2310.8,
+      1448.0
+     ],
+     [
+      2147.1,
+      1617.1
+     ],
+     [
+      1974.7,
+      1680.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Baracche del Sud",
+   "descrizione": "Le baracche dei pescatori più poveri, verso l'entroterra, lontano dalla spiaggia.",
+   "poligoni": [
+    [
+     [
+      2147.1,
+      1617.1
+     ],
+     [
+      2310.8,
+      1448.0
+     ],
+     [
+      2476.5,
+      1264.4
+     ],
+     [
+      2648.3,
+      1364.8
+     ],
+     [
+      2597.7,
+      1647.4
+     ],
+     [
+      2481.4,
+      1876.7
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Porto di Hgul",
+   "icona": "⚓",
+   "immagine": "",
+   "quartiere": "Porto di Hgul",
+   "descrizione": "Taverne affacciate sul porto piene di marinai e viandanti: ogni notte le onde si mescolano ai canti di chi torna o parte.",
+   "posizione": [
+    1492.0,
+    592.0
+   ]
+  }
+ ]
+}

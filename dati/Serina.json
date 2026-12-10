@@ -1,0 +1,159 @@
+{
+ "versione": 1,
+ "nome": "Serina",
+ "abitanti": "244 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Serina.webp",
+  "larghezza": 1716,
+  "altezza": 3000
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Serina&population=244&size=8&seed=6389366960340&river=1&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Serina",
+   "descrizione": "Villaggio sul fiume.",
+   "poligoni": [
+    [
+     [
+      407.0,
+      1931.0
+     ],
+     [
+      517.9,
+      1798.4
+     ],
+     [
+      487.3,
+      1538.8
+     ],
+     [
+      799.1,
+      1421.8
+     ],
+     [
+      804.9,
+      1612.0
+     ],
+     [
+      769.8,
+      1797.4
+     ],
+     [
+      835.3,
+      1861.9
+     ],
+     [
+      1002.9,
+      1838.8
+     ],
+     [
+      1131.5,
+      1900.6
+     ],
+     [
+      766.9,
+      2203.4
+     ],
+     [
+      630.2,
+      2297.8
+     ],
+     [
+      495.9,
+      2081.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Ansa Bianca",
+   "descrizione": "L'ansa del fiume.",
+   "poligoni": [
+    [
+     [
+      769.8,
+      1797.4
+     ],
+     [
+      804.9,
+      1612.0
+     ],
+     [
+      799.1,
+      1421.8
+     ],
+     [
+      1182.6,
+      1405.8
+     ],
+     [
+      1268.8,
+      1599.5
+     ],
+     [
+      1377.4,
+      1920.3
+     ],
+     [
+      1196.3,
+      2027.2
+     ],
+     [
+      1131.5,
+      1900.6
+     ],
+     [
+      1002.9,
+      1838.8
+     ],
+     [
+      835.3,
+      1861.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Cresta di Perla",
+   "descrizione": "La cresta.",
+   "poligoni": [
+    [
+     [
+      766.9,
+      2203.4
+     ],
+     [
+      1131.5,
+      1900.6
+     ],
+     [
+      1196.3,
+      2027.2
+     ],
+     [
+      1245.6,
+      2178.6
+     ],
+     [
+      1275.5,
+      2364.4
+     ],
+     [
+      1257.5,
+      2593.0
+     ],
+     [
+      918.2,
+      2465.4
+     ],
+     [
+      850.7,
+      2164.3
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

@@ -1,0 +1,155 @@
+{
+ "versione": 1,
+ "nome": "Fleurac",
+ "abitanti": "450 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Fleurac.webp",
+  "larghezza": 3000,
+  "altezza": 2716
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Fleurac&population=450&size=10&seed=6389366960378&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Rue dei Mercanti",
+   "descrizione": "La via dei mercanti.",
+   "poligoni": [
+    [
+     [
+      317.9,
+      1033.2
+     ],
+     [
+      521.0,
+      890.5
+     ],
+     [
+      430.2,
+      610.7
+     ],
+     [
+      743.2,
+      430.2
+     ],
+     [
+      786.1,
+      642.4
+     ],
+     [
+      1183.7,
+      708.1
+     ],
+     [
+      1065.0,
+      940.6
+     ],
+     [
+      1051.9,
+      1135.9
+     ],
+     [
+      1128.8,
+      1257.7
+     ],
+     [
+      1292.9,
+      1309.3
+     ],
+     [
+      1296.2,
+      1560.0
+     ],
+     [
+      1312.2,
+      1829.8
+     ],
+     [
+      856.7,
+      1652.6
+     ],
+     [
+      555.9,
+      1378.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Acque d'Ambre",
+   "descrizione": "Il ruscello dalle acque ambrate.",
+   "poligoni": [
+    [
+     [
+      1051.9,
+      1135.9
+     ],
+     [
+      1065.0,
+      940.6
+     ],
+     [
+      1183.7,
+      708.1
+     ],
+     [
+      1304.4,
+      507.6
+     ],
+     [
+      1586.1,
+      606.5
+     ],
+     [
+      1635.1,
+      991.8
+     ],
+     [
+      1539.2,
+      1522.1
+     ],
+     [
+      1296.2,
+      1560.0
+     ],
+     [
+      1292.9,
+      1309.3
+     ],
+     [
+      1128.8,
+      1257.7
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Sottobois",
+   "descrizione": "Le case nel bosco.",
+   "poligoni": [
+    [
+     [
+      786.1,
+      642.4
+     ],
+     [
+      743.2,
+      430.2
+     ],
+     [
+      1235.6,
+      364.1
+     ],
+     [
+      1304.4,
+      507.6
+     ],
+     [
+      1183.7,
+      708.1
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

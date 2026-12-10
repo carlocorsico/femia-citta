@@ -1,0 +1,405 @@
+{
+ "versione": 1,
+ "nome": "Genn",
+ "abitanti": "12.000 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Genn.webp",
+  "larghezza": 3000,
+  "altezza": 2067
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Genn&population=12000&size=33&seed=6389366960329&river=1&coast=1&farms=0&citadel=1&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural&sea=0.55",
+ "quartieri": [
+  {
+   "nome": "Arco di Genn",
+   "descrizione": "L'arco di pietra che dà il nome alla città, porta dell'Impero verso il mare del sud.",
+   "poligoni": [
+    [
+     [
+      782.2,
+      1062.1
+     ],
+     [
+      874.3,
+      1010.6
+     ],
+     [
+      961.9,
+      963.1
+     ],
+     [
+      1043.6,
+      932.7
+     ],
+     [
+      1121.6,
+      938.8
+     ],
+     [
+      1218.3,
+      838.1
+     ],
+     [
+      1321.0,
+      768.5
+     ],
+     [
+      1412.2,
+      771.1
+     ],
+     [
+      1477.6,
+      849.8
+     ],
+     [
+      1574.2,
+      849.3
+     ],
+     [
+      1522.4,
+      1019.9
+     ],
+     [
+      1613.1,
+      1066.9
+     ],
+     [
+      1739.2,
+      1117.5
+     ],
+     [
+      1902.9,
+      1184.5
+     ],
+     [
+      1858.1,
+      1306.3
+     ],
+     [
+      1827.5,
+      1413.5
+     ],
+     [
+      1761.8,
+      1500.1
+     ],
+     [
+      1655.9,
+      1553.1
+     ],
+     [
+      1543.7,
+      1584.1
+     ],
+     [
+      1447.7,
+      1619.8
+     ],
+     [
+      1350.5,
+      1668.9
+     ],
+     [
+      1215.0,
+      1715.2
+     ],
+     [
+      938.2,
+      1749.0
+     ],
+     [
+      975.8,
+      1571.0
+     ],
+     [
+      841.8,
+      1444.9
+     ],
+     [
+      820.1,
+      1313.5
+     ],
+     [
+      950.5,
+      1222.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Moli degli Esploratori",
+   "descrizione": "Il quartiere dei porti, il primo pezzo di terra calpestato dagli umani moderni sull'Isola Primeva. Quando gli umani fondarono l'Impero ZACM partirono a esplorare l'isola, da cui nessuno era più tornato perché infestata da mostri e piena di rovine e dungeon delle razze primeve: Genn nacque qui, attorno ai moli dove sbarcarono, ed è tuttora il punto di partenza di ogni spedizione.",
+   "poligoni": [
+    [
+     [
+      109.7,
+      921.9
+     ],
+     [
+      649.2,
+      978.2
+     ],
+     [
+      688.4,
+      795.9
+     ],
+     [
+      804.4,
+      831.5
+     ],
+     [
+      905.2,
+      783.0
+     ],
+     [
+      993.3,
+      743.5
+     ],
+     [
+      1068.1,
+      693.2
+     ],
+     [
+      1145.3,
+      627.1
+     ],
+     [
+      1297.9,
+      596.5
+     ],
+     [
+      1463.5,
+      541.3
+     ],
+     [
+      1569.3,
+      428.6
+     ],
+     [
+      1719.4,
+      338.0
+     ],
+     [
+      1712.4,
+      524.6
+     ],
+     [
+      1698.4,
+      697.0
+     ],
+     [
+      1678.5,
+      856.4
+     ],
+     [
+      1574.2,
+      849.3
+     ],
+     [
+      1477.6,
+      849.8
+     ],
+     [
+      1412.2,
+      771.1
+     ],
+     [
+      1321.0,
+      768.5
+     ],
+     [
+      1218.3,
+      838.1
+     ],
+     [
+      1121.6,
+      938.8
+     ],
+     [
+      1043.6,
+      932.7
+     ],
+     [
+      961.9,
+      963.1
+     ],
+     [
+      874.3,
+      1010.6
+     ],
+     [
+      782.2,
+      1062.1
+     ],
+     [
+      950.5,
+      1222.9
+     ],
+     [
+      820.1,
+      1313.5
+     ],
+     [
+      841.8,
+      1444.9
+     ],
+     [
+      721.9,
+      1649.4
+     ],
+     [
+      460.3,
+      1547.8
+     ],
+     [
+      345.9,
+      1280.1
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Via del Pozzo d'Ambra",
+   "descrizione": "La via che porta al pozzo d'ambra, il cui fondo brilla di una luce calda.",
+   "poligoni": [
+    [
+     [
+      1522.4,
+      1019.9
+     ],
+     [
+      1574.2,
+      849.3
+     ],
+     [
+      1678.5,
+      856.4
+     ],
+     [
+      1698.4,
+      697.0
+     ],
+     [
+      1712.4,
+      524.6
+     ],
+     [
+      1719.4,
+      338.0
+     ],
+     [
+      1918.7,
+      316.4
+     ],
+     [
+      2128.7,
+      389.5
+     ],
+     [
+      2089.0,
+      572.7
+     ],
+     [
+      2055.6,
+      749.9
+     ],
+     [
+      2289.6,
+      754.9
+     ],
+     [
+      2309.6,
+      1011.7
+     ],
+     [
+      2209.0,
+      1231.5
+     ],
+     [
+      2135.4,
+      1359.1
+     ],
+     [
+      1827.5,
+      1413.5
+     ],
+     [
+      1858.1,
+      1306.3
+     ],
+     [
+      1902.9,
+      1184.5
+     ],
+     [
+      1739.2,
+      1117.5
+     ],
+     [
+      1613.1,
+      1066.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rocca del Porto",
+   "descrizione": "La rocca imperiale che controlla il porto e le rotte verso l'Isola Primeva.",
+   "poligoni": [
+    [
+     [
+      975.8,
+      1571.0
+     ],
+     [
+      938.2,
+      1749.0
+     ],
+     [
+      721.9,
+      1649.4
+     ],
+     [
+      841.8,
+      1444.9
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Arco di Genn",
+   "icona": "🏛️",
+   "immagine": "",
+   "quartiere": "Arco di Genn",
+   "descrizione": "L'arco monumentale che dà il nome alla città.",
+   "posizione": [
+    1228.0,
+    1358.0
+   ]
+  },
+  {
+   "nome": "Pozzo d'Ambra",
+   "icona": "✨",
+   "immagine": "",
+   "quartiere": "Via del Pozzo d'Ambra",
+   "descrizione": "Un pozzo il cui fondo brilla di luce calda; i maghi dell'Impero lo studiano da anni.",
+   "posizione": [
+    2051.0,
+    1053.0
+   ]
+  },
+  {
+   "nome": "Porta Infestata",
+   "icona": "👻",
+   "immagine": "",
+   "quartiere": "Moli degli Esploratori",
+   "descrizione": "La porta murata da cui, di notte, si sente bussare.",
+   "posizione": [
+    661.0,
+    1283.0
+   ]
+  }
+ ]
+}

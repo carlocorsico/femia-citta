@@ -1,0 +1,395 @@
+{
+ "versione": 1,
+ "nome": "Sitia",
+ "abitanti": "3.000 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Sitia.webp",
+  "larghezza": 3000,
+  "altezza": 2917
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Sitia&population=3000&size=20&seed=6389366960332&river=0&coast=0&farms=0&citadel=1&urban_castle=1&hub=0&plaza=1&greens=1&temple=1&walls=1&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Scala di Cenere",
+   "descrizione": "Una scalinata di pietra scura salita dai pellegrini.",
+   "poligoni": [
+    [
+     [
+      732.3,
+      1401.6
+     ],
+     [
+      756.9,
+      1176.8
+     ],
+     [
+      1026.7,
+      1099.3
+     ],
+     [
+      1251.5,
+      972.8
+     ],
+     [
+      1420.8,
+      1087.6
+     ],
+     [
+      1555.1,
+      835.6
+     ],
+     [
+      1653.2,
+      899.5
+     ],
+     [
+      1658.1,
+      1065.8
+     ],
+     [
+      1715.4,
+      1187.5
+     ],
+     [
+      1824.5,
+      1326.9
+     ],
+     [
+      1945.9,
+      1512.1
+     ],
+     [
+      2106.2,
+      1755.9
+     ],
+     [
+      1869.9,
+      1875.7
+     ],
+     [
+      1593.2,
+      1969.9
+     ],
+     [
+      1292.6,
+      1979.6
+     ],
+     [
+      1046.5,
+      1810.5
+     ],
+     [
+      800.4,
+      1641.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Il Bosco Sacro",
+   "descrizione": "Bosco sacro dentro le mura, con alberi che sussurrano.",
+   "poligoni": [
+    [
+     [
+      1653.2,
+      899.5
+     ],
+     [
+      1906.0,
+      747.6
+     ],
+     [
+      1986.8,
+      1049.1
+     ],
+     [
+      2301.7,
+      1133.6
+     ],
+     [
+      2106.2,
+      1755.9
+     ],
+     [
+      1945.9,
+      1512.1
+     ],
+     [
+      1824.5,
+      1326.9
+     ],
+     [
+      1715.4,
+      1187.5
+     ],
+     [
+      1658.1,
+      1065.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rocca di Sitia",
+   "descrizione": "La rocca dei custodi della foresta magica.",
+   "poligoni": [
+    [
+     [
+      1986.8,
+      1049.1
+     ],
+     [
+      1906.0,
+      747.6
+     ],
+     [
+      2307.3,
+      738.9
+     ],
+     [
+      2301.7,
+      1133.6
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Corte Nuova",
+   "descrizione": "La corte del mercato.",
+   "poligoni": [
+    [
+     [
+      1099.0,
+      845.7
+     ],
+     [
+      1332.9,
+      618.6
+     ],
+     [
+      1474.7,
+      369.1
+     ],
+     [
+      1707.5,
+      393.1
+     ],
+     [
+      1921.5,
+      433.4
+     ],
+     [
+      2147.1,
+      477.9
+     ],
+     [
+      2409.0,
+      621.7
+     ],
+     [
+      2307.3,
+      738.9
+     ],
+     [
+      1906.0,
+      747.6
+     ],
+     [
+      1653.2,
+      899.5
+     ],
+     [
+      1555.1,
+      835.6
+     ],
+     [
+      1420.8,
+      1087.6
+     ],
+     [
+      1251.5,
+      972.8
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Porta Verde",
+   "descrizione": "La porta che si apre sulla foresta.",
+   "poligoni": [
+    [
+     [
+      397.4,
+      815.0
+     ],
+     [
+      748.0,
+      361.5
+     ],
+     [
+      1065.0,
+      519.9
+     ],
+     [
+      1251.0,
+      401.4
+     ],
+     [
+      1474.7,
+      369.1
+     ],
+     [
+      1332.9,
+      618.6
+     ],
+     [
+      1099.0,
+      845.7
+     ],
+     [
+      1251.5,
+      972.8
+     ],
+     [
+      1026.7,
+      1099.3
+     ],
+     [
+      756.9,
+      1176.8
+     ],
+     [
+      824.5,
+      951.0
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Borgo della Luce",
+   "descrizione": "Borgo dove gli alberi brillano di notte.",
+   "poligoni": [
+    [
+     [
+      2106.2,
+      1755.9
+     ],
+     [
+      2301.7,
+      1133.6
+     ],
+     [
+      2307.3,
+      738.9
+     ],
+     [
+      2409.0,
+      621.7
+     ],
+     [
+      2584.3,
+      853.5
+     ],
+     [
+      2637.7,
+      1084.4
+     ],
+     [
+      2610.2,
+      1301.4
+     ],
+     [
+      2510.5,
+      1491.0
+     ],
+     [
+      2342.5,
+      1636.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Rione degli Archi",
+   "descrizione": "Rione di archi elfici antichi.",
+   "poligoni": [
+    [
+     [
+      1869.9,
+      1875.7
+     ],
+     [
+      2106.2,
+      1755.9
+     ],
+     [
+      2342.5,
+      1636.2
+     ],
+     [
+      2333.4,
+      2091.0
+     ],
+     [
+      2040.6,
+      2235.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Stella dei Ladri",
+   "descrizione": "Incrocio di vicoli dove si radunano i bracconieri di creature magiche.",
+   "poligoni": [
+    [
+     [
+      130.2,
+      2089.4
+     ],
+     [
+      800.4,
+      1641.5
+     ],
+     [
+      1046.5,
+      1810.5
+     ],
+     [
+      1292.6,
+      1979.6
+     ],
+     [
+      1425.6,
+      2414.9
+     ],
+     [
+      1113.1,
+      2829.8
+     ],
+     [
+      664.7,
+      2505.5
+     ],
+     [
+      248.2,
+      2411.9
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Bosco Sacro",
+   "icona": "🌳",
+   "immagine": "",
+   "quartiere": "Il Bosco Sacro",
+   "descrizione": "Alberi antichi che sussurrano: i custodi della foresta li ascoltano per avere presagi.",
+   "posizione": [
+    1969.0,
+    1338.0
+   ]
+  }
+ ]
+}

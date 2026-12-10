@@ -1,0 +1,219 @@
+{
+ "versione": 1,
+ "nome": "Sarmenza",
+ "abitanti": "3.000 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Sarmenza.webp",
+  "larghezza": 3000,
+  "altezza": 2675
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Sarmenza&population=3000&size=20&seed=6389366960343&river=0&coast=0&farms=1&citadel=0&urban_castle=0&hub=0&plaza=1&greens=1&temple=1&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Sarmenza Vecchia",
+   "descrizione": "Il nucleo antico attorno alla piazza.",
+   "poligoni": [
+    [
+     [
+      300.9,
+      845.4
+     ],
+     [
+      529.2,
+      631.0
+     ],
+     [
+      610.5,
+      669.0
+     ],
+     [
+      820.4,
+      613.0
+     ],
+     [
+      976.4,
+      784.2
+     ],
+     [
+      1054.1,
+      928.3
+     ],
+     [
+      1124.0,
+      1074.2
+     ],
+     [
+      1228.6,
+      1203.8
+     ],
+     [
+      1069.5,
+      1298.2
+     ],
+     [
+      911.1,
+      1384.5
+     ],
+     [
+      753.8,
+      1464.0
+     ],
+     [
+      549.8,
+      1341.8
+     ],
+     [
+      571.9,
+      1221.3
+     ],
+     [
+      333.8,
+      1014.3
+     ],
+     [
+      431.3,
+      897.2
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Forgia del Latte",
+   "descrizione": "Il caseificio che rifornisce mezza regione.",
+   "poligoni": [
+    [
+     [
+      753.8,
+      1464.0
+     ],
+     [
+      911.1,
+      1384.5
+     ],
+     [
+      1069.5,
+      1298.2
+     ],
+     [
+      1228.6,
+      1203.8
+     ],
+     [
+      1124.0,
+      1074.2
+     ],
+     [
+      1054.1,
+      928.3
+     ],
+     [
+      976.4,
+      784.2
+     ],
+     [
+      820.4,
+      613.0
+     ],
+     [
+      842.8,
+      505.4
+     ],
+     [
+      756.1,
+      372.8
+     ],
+     [
+      1023.6,
+      175.1
+     ],
+     [
+      1122.3,
+      372.1
+     ],
+     [
+      1354.2,
+      299.6
+     ],
+     [
+      1401.1,
+      601.6
+     ],
+     [
+      1511.8,
+      634.0
+     ],
+     [
+      1601.1,
+      906.4
+     ],
+     [
+      1491.8,
+      1223.5
+     ],
+     [
+      1345.9,
+      1353.7
+     ],
+     [
+      1470.4,
+      1525.0
+     ],
+     [
+      1155.6,
+      1645.5
+     ],
+     [
+      762.7,
+      1565.9
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Il Colle",
+   "descrizione": "Le case sul colle, con vista sui campi.",
+   "poligoni": [
+    [
+     [
+      610.5,
+      669.0
+     ],
+     [
+      529.2,
+      631.0
+     ],
+     [
+      505.5,
+      536.2
+     ],
+     [
+      756.1,
+      372.8
+     ],
+     [
+      842.8,
+      505.4
+     ],
+     [
+      820.4,
+      613.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Caseificio di Sarmenza",
+   "icona": "🧀",
+   "immagine": "",
+   "quartiere": "Forgia del Latte",
+   "descrizione": "Il caseificio che rifornisce mezza regione.",
+   "posizione": [
+    1237.0,
+    912.0
+   ]
+  }
+ ]
+}

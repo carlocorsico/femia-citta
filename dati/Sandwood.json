@@ -1,0 +1,215 @@
+{
+ "versione": 1,
+ "nome": "Sandwood",
+ "abitanti": "2.200 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Sandwood.webp",
+  "larghezza": 3000,
+  "altezza": 2650
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Sandwood&population=2200&size=17&seed=6389366960339&river=1&coast=0&farms=1&citadel=0&urban_castle=0&hub=1&plaza=1&greens=1&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Borgo dei Mastri",
+   "descrizione": "Qui la sera si radunavano a bere i primi minatori della cava poco più a nord. Il borgo è cresciuto attorno alla loro vecchia locanda di strada.",
+   "poligoni": [
+    [
+     [
+      944.8,
+      846.3
+     ],
+     [
+      1348.7,
+      683.0
+     ],
+     [
+      1758.4,
+      528.2
+     ],
+     [
+      1852.9,
+      351.5
+     ],
+     [
+      1982.7,
+      202.6
+     ],
+     [
+      2219.9,
+      628.7
+     ],
+     [
+      1972.7,
+      866.4
+     ],
+     [
+      2200.4,
+      1027.7
+     ],
+     [
+      2067.1,
+      1547.1
+     ],
+     [
+      2301.7,
+      1613.3
+     ],
+     [
+      2120.9,
+      2013.9
+     ],
+     [
+      1932.8,
+      2061.4
+     ],
+     [
+      1563.5,
+      1814.1
+     ],
+     [
+      1889.3,
+      1474.6
+     ],
+     [
+      1764.7,
+      1375.6
+     ],
+     [
+      1673.0,
+      1267.8
+     ],
+     [
+      1575.0,
+      1178.0
+     ],
+     [
+      1446.1,
+      1247.2
+     ],
+     [
+      1383.6,
+      1130.8
+     ],
+     [
+      1236.2,
+      1104.4
+     ],
+     [
+      1092.4,
+      1117.5
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Lucelupo",
+   "descrizione": "Il quartiere dei cacciatori di lupi delle dune.",
+   "poligoni": [
+    [
+     [
+      475.5,
+      955.6
+     ],
+     [
+      713.9,
+      569.0
+     ],
+     [
+      1202.4,
+      349.7
+     ],
+     [
+      1659.9,
+      102.7
+     ],
+     [
+      1852.9,
+      351.5
+     ],
+     [
+      1758.4,
+      528.2
+     ],
+     [
+      1348.7,
+      683.0
+     ],
+     [
+      944.8,
+      846.3
+     ],
+     [
+      1092.4,
+      1117.5
+     ],
+     [
+      1236.2,
+      1104.4
+     ],
+     [
+      1383.6,
+      1130.8
+     ],
+     [
+      1446.1,
+      1247.2
+     ],
+     [
+      1575.0,
+      1178.0
+     ],
+     [
+      1673.0,
+      1267.8
+     ],
+     [
+      1764.7,
+      1375.6
+     ],
+     [
+      1889.3,
+      1474.6
+     ],
+     [
+      1563.5,
+      1814.1
+     ],
+     [
+      1503.8,
+      1893.2
+     ],
+     [
+      1425.5,
+      2035.6
+     ],
+     [
+      950.0,
+      1717.4
+     ],
+     [
+      648.4,
+      1505.0
+     ],
+     [
+      760.2,
+      1106.4
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "nome": "Municipio",
+   "icona": "🏛",
+   "immagine": "",
+   "quartiere": "Borgo dei Mastri",
+   "descrizione": "La vecchia locanda di strada dove i minatori della cava si ritrovavano la sera a bere; oggi è il municipio.",
+   "posizione": [
+    1600.0,
+    946.0
+   ]
+  }
+ ]
+}

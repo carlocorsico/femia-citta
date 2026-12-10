@@ -1,0 +1,95 @@
+{
+ "versione": 1,
+ "nome": "Oasi di Bir Qasim",
+ "abitanti": "200 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Oasi-di-Bir-Qasim.webp",
+  "larghezza": 2136,
+  "altezza": 2828
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Oasi+di+Bir+Qasim&population=200&size=7&seed=6389366960398&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Bir Qasim",
+   "descrizione": "L'oasi.",
+   "poligoni": [
+    [
+     [
+      435.0,
+      745.6
+     ],
+     [
+      1050.2,
+      435.0
+     ],
+     [
+      1617.0,
+      317.3
+     ],
+     [
+      1700.6,
+      518.0
+     ],
+     [
+      1594.6,
+      687.1
+     ],
+     [
+      1641.6,
+      1002.1
+     ],
+     [
+      1878.7,
+      898.6
+     ],
+     [
+      1627.2,
+      1501.3
+     ],
+     [
+      1443.2,
+      1462.4
+     ],
+     [
+      1196.0,
+      1708.0
+     ],
+     [
+      941.4,
+      1407.2
+     ],
+     [
+      748.5,
+      837.3
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Duna Bianca",
+   "descrizione": "La duna bianca.",
+   "poligoni": [
+    [
+     [
+      941.4,
+      1407.2
+     ],
+     [
+      780.9,
+      1488.5
+     ],
+     [
+      460.7,
+      1109.2
+     ],
+     [
+      748.5,
+      837.3
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}

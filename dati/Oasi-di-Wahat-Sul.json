@@ -1,0 +1,75 @@
+{
+ "versione": 1,
+ "nome": "Oasi di Wahat Sul",
+ "abitanti": "180 abitanti",
+ "descrizione": "",
+ "immagine": {
+  "file": "img/Oasi-di-Wahat-Sul.webp",
+  "larghezza": 3000,
+  "altezza": 2219
+ },
+ "watabou": "https://watabou.github.io/city-generator/?name=Oasi+di+Wahat+Sul&population=180&size=7&seed=6389366960399&river=0&coast=0&farms=0&citadel=0&urban_castle=0&hub=0&plaza=0&greens=0&temple=0&walls=0&shantytown=0&style=natural",
+ "quartieri": [
+  {
+   "nome": "Wahat Sul",
+   "descrizione": "Piccola oasi sulla rotta delle carovane.",
+   "poligoni": [
+    [
+     [
+      420.8,
+      980.2
+     ],
+     [
+      497.0,
+      881.9
+     ],
+     [
+      423.0,
+      570.3
+     ],
+     [
+      849.7,
+      420.8
+     ],
+     [
+      1277.4,
+      370.4
+     ],
+     [
+      1362.8,
+      547.7
+     ],
+     [
+      1251.3,
+      862.4
+     ],
+     [
+      1331.0,
+      871.2
+     ],
+     [
+      1462.9,
+      843.2
+     ],
+     [
+      1234.8,
+      1358.6
+     ],
+     [
+      966.7,
+      1614.7
+     ],
+     [
+      772.6,
+      1260.2
+     ],
+     [
+      608.6,
+      1398.7
+     ]
+    ]
+   ]
+  }
+ ],
+ "luoghi": []
+}
